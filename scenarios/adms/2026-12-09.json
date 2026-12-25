@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-09",
+  "title": "返事の試飲会 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "返事の試飲会",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-09_返事の試飲会",
+      "entry": "standalone_start",
+      "summary": "グラスに注いだ返事を味わう。"
+    },
+    {
+      "id": "turn",
+      "title": "舌の上の一節",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-09_返事の試飲会",
+      "entry": "turn",
+      "summary": "口の中で説明が続く。"
+    },
+    {
+      "id": "choose",
+      "title": "開けたての質問",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-09_返事の試飲会",
+      "entry": "choose",
+      "summary": "別の質問が抜栓を待つ。"
+    },
+    {
+      "id": "END_A",
+      "title": "水をひと口",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-09_返事の試飲会",
+      "entry": "END_A",
+      "summary": "水を足して短い言葉に出会う。"
+    },
+    {
+      "id": "END_B",
+      "title": "空いたグラス",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-09_返事の試飲会",
+      "entry": "END_B",
+      "summary": "瓶のほうから聞かれる。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "水差しを傾ける",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "グラスを相手に差し出す",
+      "style": "kenkai"
+    }
+  ]
+}

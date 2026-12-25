@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-10",
+  "title": "煙の出席簿 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "煙の出席簿",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-10_煙の出席簿",
+      "entry": "standalone_start",
+      "summary": "窓から煙の文字が見える。"
+    },
+    {
+      "id": "turn",
+      "title": "消し忘れた空",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-10_煙の出席簿",
+      "entry": "turn",
+      "summary": "先月の伝言まで残っている。"
+    },
+    {
+      "id": "choose",
+      "title": "遅刻のしるし",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-10_煙の出席簿",
+      "entry": "choose",
+      "summary": "雲の端で返事を待つ。"
+    },
+    {
+      "id": "END_A",
+      "title": "雨天決行",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-10_煙の出席簿",
+      "entry": "END_A",
+      "summary": "長い紙で全員の傘を作る。"
+    },
+    {
+      "id": "END_B",
+      "title": "伝言の丘",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-10_煙の出席簿",
+      "entry": "END_B",
+      "summary": "走って届けに行く。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "屋根から紙を広げる",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "鉄筆を持って走る",
+      "style": "kenkai"
+    }
+  ]
+}

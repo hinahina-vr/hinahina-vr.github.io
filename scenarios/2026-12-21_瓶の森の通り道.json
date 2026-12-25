@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-21_瓶の森の通り道",
+  "title": "瓶の森の通り道",
+  "date": "2026-12-21",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "瓶の森の通り道",
+    "turn": "ひとつ分の空き地",
+    "choose": "ふすまの音",
+    "END_A": "座布団の港",
+    "END_B": "森の引っ越し"
+  },
+  "mapSummaries": {
+    "standalone_start": "畳から瓶が生えてくる。",
+    "turn": "床の空き地を動かす。",
+    "choose": "奥から呼ぶ者がいる。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "畳の上に瓶が何十本も生えている。ラベルに見覚えがあって、どれも抜く気にならない。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "ほら、奥の子が見えない。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "向こうからは、あんたの眉毛だけ見えてるよ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "手前の瓶を持ち上げると、丸い空き地ができた。隣の瓶を滑らせる。空き地がひとつ向こうへ行った。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "これ、俺の通り道を作るんじゃなかったっけ。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "奥でふすまがすっと開いた。白い指がちょいちょいと俺を呼んでいる。手の届くところに座布団があった。"
+    },
+    {
+      "choices": [
+        {
+          "text": "座布団を押し出す",
+          "goto": "END_A"
+        },
+        {
+          "text": "畳の縁を引く",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "瓶の口の高さが次々に変わって、波ができた。座布団は俺を乗せ、かたかたと小さな音を立てて進む。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ふすまの前で人形がちゃんと両手で受け止めてくれた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "ねえ、その子の下にも敷いてあげて。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "帰りの船は満員だった。\n── END：座布団の港"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "畳ごと瓶の森が横へ動いた。隣の部屋から、あっ、と声がする。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "すまん、場所借りるぞ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "入れ替わりに運ばれてきたのは、よく似た瓶の森と、よく似た俺だった。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ふすまの奥で、人形が笑い出した。\n── END：森の引っ越し"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

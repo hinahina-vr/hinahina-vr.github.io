@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-05",
+  "title": "走馬灯の臨時席 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "走馬灯の臨時席",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-05_走馬灯の臨時席",
+      "entry": "standalone_start",
+      "summary": "走馬灯の周りに色違いの椅子が並ぶ。"
+    },
+    {
+      "id": "turn",
+      "title": "遅れてきた影",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-05_走馬灯の臨時席",
+      "entry": "turn",
+      "summary": "影に先に座られてしまう。"
+    },
+    {
+      "id": "choose",
+      "title": "立ち見の列",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-05_走馬灯の臨時席",
+      "entry": "choose",
+      "summary": "新しい席を用意する。"
+    },
+    {
+      "id": "END_A",
+      "title": "俺の背もたれ",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-05_走馬灯の臨時席",
+      "entry": "END_A",
+      "summary": "相席すると自分の背中が見える。"
+    },
+    {
+      "id": "END_B",
+      "title": "昼間の星座",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-05_走馬灯の臨時席",
+      "entry": "END_B",
+      "summary": "灯りを消すと観客が光りだす。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "影にちょっと詰めてもらう",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "灯りの芯を吹き消す",
+      "style": "kenkai"
+    }
+  ]
+}

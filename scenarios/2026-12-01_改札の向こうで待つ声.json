@@ -1,0 +1,140 @@
+{
+  "id": "2026-12-01_改札の向こうで待つ声",
+  "title": "改札の向こうで待つ声",
+  "date": "2026-12-01",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "改札の向こうで待つ声",
+    "turn": "発車待ちの駅",
+    "choose": "切符の穴",
+    "END_A": "小さな終点",
+    "END_B": "いってらっしゃい"
+  },
+  "mapSummaries": {
+    "standalone_start": "駅の改札から声がする。",
+    "turn": "列車を追い越して駅が走る。",
+    "choose": "切符の穴が広がっていく。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "改札に切符を入れようとしたら、細い口がぽそっと喋った。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "お忘れ物ございませんか。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "おい。お前、そこで何してる。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "わたしここ、結構気に入ってんだよねえ。あったかいし。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "列車はまだ橋の上だというのに、ホームの端のほうから順に景色が流れ始めた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "動いてるの、こっちか。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "次は終点、終点。列車を追い抜きます。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺の切符に丸い穴が開いて、じわじわ大きくなった。穴の向こうにホームが見える。さっきまで俺が立っていた場所だ。"
+    },
+    {
+      "choices": [
+        {
+          "text": "切符を小さく畳む",
+          "goto": "END_A"
+        },
+        {
+          "text": "穴の向こうへ手を振る",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "端からせっせと切符を畳む。ホームも橋も一緒に折れて、改札の声がうんと小さくなった。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "そこの角、ちょっと痛い。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺は1か所だけ折り返してポケットに入れた。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "腹が減ると、今もそこから駅弁を売る声がする。\n── END：小さな終点"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "向こうの俺が手を振り返す。右手を上げたら右手で返す。左手を上げたら、両手で返す。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "おい、そんなにうれしいか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "足の裏にこつんと硬いものが当たった。ホームだ。遠ざかる駅が、俺の声で、いってらっしゃいと叫んだ。\n── END：いってらっしゃい"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

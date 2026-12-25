@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-16",
+  "title": "地下茎の通学路 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "地下茎の通学路",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-16_地下茎の通学路",
+      "entry": "standalone_start",
+      "summary": "土をこぼすと校舎が芽を出す。"
+    },
+    {
+      "id": "turn",
+      "title": "根の先の教室",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-16_地下茎の通学路",
+      "entry": "turn",
+      "summary": "地中でチャイムが鳴る。"
+    },
+    {
+      "id": "choose",
+      "title": "校庭の真下",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-16_地下茎の通学路",
+      "entry": "choose",
+      "summary": "根が2本に分かれる。"
+    },
+    {
+      "id": "END_A",
+      "title": "遅刻しない井戸",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-16_地下茎の通学路",
+      "entry": "END_A",
+      "summary": "懐かしい井戸から登校する。"
+    },
+    {
+      "id": "END_B",
+      "title": "教室の挿し木",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-16_地下茎の通学路",
+      "entry": "END_B",
+      "summary": "窓の下に教室を植える。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "水の音をたどる",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "根をひと節もらう",
+      "style": "kenkai"
+    }
+  ]
+}

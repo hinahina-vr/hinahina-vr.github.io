@@ -1,0 +1,140 @@
+{
+  "id": "2026-12-15_ふたつの朝のスイッチ",
+  "title": "ふたつの朝のスイッチ",
+  "date": "2026-12-15",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "ふたつの朝のスイッチ",
+    "turn": "まだ眠い町",
+    "choose": "つまみの途中",
+    "END_A": "店先に星",
+    "END_B": "洗い上がった空"
+  },
+  "mapSummaries": {
+    "standalone_start": "小さなレバーで朝を選ぶ。",
+    "turn": "半分眠った商店街が現れる。",
+    "choose": "つまみが真ん中で止まる。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "目覚ましの横にレバーがあった。片方に星の絵、もう片方に魚の絵。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "魚のほう、押し間違いだろ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "今朝はそっち特売だよ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "倒しかけたら窓の下が商店街になった。魚屋の親父が目を閉じたまま、いいの入ったよ、と言う。氷の上で銀色の星がぴちぴち跳ねていた。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "真ん中でつまみが固まった。部屋の隅から洗濯の終わった音がする。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "今、何時？"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "まだ寝てていいけど、干すなら今。"
+    },
+    {
+      "choices": [
+        {
+          "text": "商店街に降りる",
+          "goto": "END_A"
+        },
+        {
+          "text": "物干し竿を伸ばす",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "星を1匹ください、と言ったら、親父が新聞紙に包んでくれた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "何にして食ったらいい？"
+    },
+    {
+      "speaker": "narrator",
+      "text": "親父はそこで初めて目を開けた。俺の頭の上にも、親父の頭の上にも、値札のついた三日月が浮いていた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "次、うちらの番だねえ。\n── END：店先に星"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "夜がずっしり重かった。ふたりがかりで竿に渡す。星が流れ落ちないように、端をちょっと折り返した。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "昼過ぎに乾き具合を見に行った。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "あの、魚屋さん。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "竿の下で親父が待っていた。今日はいいのが干せたね、と言って、ざるを差し出した。\n── END：洗い上がった空"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

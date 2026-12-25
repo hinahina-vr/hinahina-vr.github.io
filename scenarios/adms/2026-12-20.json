@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-20",
+  "title": "伸びる伊豆半島 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "伸びる伊豆半島",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-20_伸びる伊豆半島",
+      "entry": "standalone_start",
+      "summary": "列車の前に線路が伸びていく。"
+    },
+    {
+      "id": "turn",
+      "title": "逃げる終点",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-20_伸びる伊豆半島",
+      "entry": "turn",
+      "summary": "終点がどんどん遠くなる。"
+    },
+    {
+      "id": "choose",
+      "title": "海まであと少し",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-20_伸びる伊豆半島",
+      "entry": "choose",
+      "summary": "みかんが座席を滑り出す。"
+    },
+    {
+      "id": "END_A",
+      "title": "途中の宴会",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-20_伸びる伊豆半島",
+      "entry": "END_A",
+      "summary": "降りた場所にみんなが揃う。"
+    },
+    {
+      "id": "END_B",
+      "title": "前から来た列車",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-20_伸びる伊豆半島",
+      "entry": "END_B",
+      "summary": "最後尾から先頭に乗り込む。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "ここで降りる",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "最後尾まで歩く",
+      "style": "kenkai"
+    }
+  ]
+}

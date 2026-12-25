@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-17",
+  "title": "年を越す輪切りの月 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "年を越す輪切りの月",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-17_年を越す輪切りの月",
+      "entry": "standalone_start",
+      "summary": "機械が月を薄く重ねる。"
+    },
+    {
+      "id": "turn",
+      "title": "未完成のあくび",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-17_年を越す輪切りの月",
+      "entry": "turn",
+      "summary": "半分の顔があくびする。"
+    },
+    {
+      "id": "choose",
+      "title": "年の境の薄い層",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-17_年を越す輪切りの月",
+      "entry": "choose",
+      "summary": "今年の材料が尽きる。"
+    },
+    {
+      "id": "END_A",
+      "title": "日の出の口もと",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-17_年を越す輪切りの月",
+      "entry": "END_A",
+      "summary": "笑った口から初日が昇る。"
+    },
+    {
+      "id": "END_B",
+      "title": "耳から先に春",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-17_年を越す輪切りの月",
+      "entry": "END_B",
+      "summary": "後ろを向くと春の音がする。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "みかんの皮を足す",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "台座を半回転させる",
+      "style": "kenkai"
+    }
+  ]
+}

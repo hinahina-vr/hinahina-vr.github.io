@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-25_泡の降る卓上",
+  "title": "泡の降る卓上",
+  "date": "2026-12-25",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "泡の降る卓上",
+    "turn": "赤い客席",
+    "choose": "4文字の幕",
+    "END_A": "拍手の雨",
+    "END_B": "まだ0時"
+  },
+  "mapSummaries": {
+    "standalone_start": "机の上に泡の雪が降る。",
+    "turn": "小さな観客と席を替える。",
+    "choose": "日付の変わる瞬間に幕が下りる。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "水色のキーの隙間に泡が積もっている。細長いグラスの口からあふれて、机の上だけ雪になった。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "これ、日付が変わるまでに片づくかな。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ミニトマトが3個並んで客席になっていた。座っていた子が、今日は代わってくれ、と膝をたたく。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "見てるだけって、けっこう忙しいんだよねえ。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "いちばん端の赤い実に腰を下ろす。0時。4文字ぶんの小さな幕が目の前にすとんと下りた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "短いなあ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "このあと、あんたの出番。"
+    },
+    {
+      "choices": [
+        {
+          "text": "客席へ挨拶する",
+          "goto": "END_A"
+        },
+        {
+          "text": "グラスを逆さに置く",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "めりくり。小声で言ったら、右隣からも、めりくり。皿の端を回ってキーボードの奥からも、めりくり。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "最後の声が背中をつついた。振り向くと、いつもの椅子に座った小さな子たちが、指の先を鳴らして拍手していた。\n── END：拍手の雨"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "泡をひとつ、時計と一緒に閉じ込めた。グラスの内側だけ、いつまでたっても0時だ。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "もうちょっと座ってていいか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "隣が少し沈んだ。ひなひなが赤い実をもう1個持ってきて、俺の隣に並べていた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "うん。まだ始まったばっかりだし。\n── END：まだ0時"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

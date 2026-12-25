@@ -4628,3 +4628,178 @@ E: mii ana astarotte nemurin rizel tama
 ## 2026年11月末の公開対象
 
 10月29日から11月30日までの25日分をまとめて公開する。日記本編25本と住人825本、扉絵25枚、各日2つの結末を持つ夢、10月の月別ページを含む。[秋の日記](./diary-autumn-2026.html)から各日の本編と声の束を選べる。資料不足の8日分は保留。
+
+## 2026年12月の日記の話題分担
+
+ワディーの本編で扱う出来事や発想を、住人ごとに別の暮らしの場面に置き換える。みとらは各日とも32人の本文と所見を読んでから神託を記す。
+
+### 2026-12-01　ひなた行き超特急
+
+- A　行き先を決める　ayu、kotomi、kukuri、nemurin、sharo
+- B　見送りの声　ana、hazuki、kud、mayuki、multi、ruriko
+- C　最後のひと言　dejiko、hina、kyoko、mitsuba、rin
+- D　知った顔　astarotte、hinako、mint、moegami、rem、tsumugi
+- E　列車の時刻　ecoko、kiku8、minagi、oji、roju
+- F　モードを変える　feiris、hinahina、mii、rizel、tama
+
+### 2026-12-05　108人目の指定席
+
+- A　記憶の順番　ana、hinahina、kud、nemurin、rin、ruriko
+- B　席を増やす　astarotte、hina、mayuki、mint、rem、sharo
+- C　剣をもらう　ayu、hazuki、kukuri、rizel、tama
+- D　5分で作る　ecoko、kiku8、kyoko、multi、oji
+- E　寝癖　dejiko、hinako、mii、mitsuba
+- F　最後の観客　feiris、kotomi、minagi、moegami、roju、tsumugi
+
+### 2026-12-06　樽の年齢確認
+
+- A　年齢を聞く　dejiko、hina、kiku8、mii、rizel
+- B　長い熟成　ecoko、hazuki、kyoko、nemurin、oji、roju
+- C　開店準備　ayu、hinako、mayuki、multi、sharo
+- D　札の読み違い　ana、hinahina、kud、mint、rin
+- E　古い木の香り　kotomi、minagi、moegami、rem、ruriko、tsumugi
+- F　店主になる　astarotte、feiris、kukuri、mitsuba、tama
+
+### 2026-12-07　着ぐるみを抱えて西へ
+
+- A　行き先は未定　feiris、kukuri、multi、rizel、tsumugi
+- B　かさばる荷物　astarotte、hazuki、hinako、mii、moegami、sharo
+- C　遠さ　ayu、hinahina、kiku8、mitsuba、nemurin、roju
+- D　着替え　ecoko、kud、mayuki、mint、rem
+- E　地図を広げる　ana、kotomi、minagi、oji、ruriko
+- F　行く気にさせるもの　dejiko、hina、kyoko、rin、tama
+
+### 2026-12-08　同じ判子が100個
+
+- A　同じ仕様　feiris、hazuki、kiku8、moegami、oji、tama
+- B　作り手を選ぶ　astarotte、hinako、kyoko、mint、rem
+- C　値札　ayu、kukuri、mitsuba、rizel、sharo
+- D　まとめて配る　dejiko、hina、kud、mii、rin
+- E　役所の窓口　ana、hinahina、minagi、nemurin、roju
+- F　余った手間　ecoko、kotomi、mayuki、multi、ruriko、tsumugi
+
+### 2026-12-09　渋みの長い言い訳
+
+- A　言い訳　ayu、hazuki、kukuri、mitsuba、multi
+- B　舌に残る　ana、kud、kyoko、rizel、ruriko
+- C　年ごとの違い　astarotte、kotomi、minagi、nemurin、roju
+- D　期待外れ　dejiko、hina、kiku8、mint、oji、tama
+- E　もう1杯　ecoko、hinako、mii、rem、sharo
+- F　心を揺らす　feiris、hinahina、mayuki、moegami、rin、tsumugi
+
+### 2026-12-10　竹槍同好会の連絡網
+
+- A　ガリ版　ana、kotomi、kyoko、multi、roju
+- B　伝言板　dejiko、hinahina、mayuki、minagi、rin、tsumugi
+- C　手渡し　feiris、hina、mii、moegami、rem、tama
+- D　のろし　ecoko、hinako、kukuri、rizel、ruriko
+- E　連絡の遅れ　ayu、hazuki、kiku8、nemurin、oji
+- F　入会の条件　astarotte、kud、mint、mitsuba、sharo
+
+### 2026-12-12　あの頃の更新ボタン
+
+- A　小さな更新　ana、feiris、kiku8、rin、sharo
+- B　感動の基準　ayu、hinahina、kyoko、mint、rizel
+- C　奥行き　ecoko、hina、kotomi、mii、nemurin、ruriko
+- D　自作　hazuki、hinako、kukuri、multi、oji
+- E　見比べる　dejiko、kud、minagi、mitsuba、tama
+- F　使い続ける道具　astarotte、mayuki、moegami、rem、roju、tsumugi
+
+### 2026-12-13　ひなたの存在を示せ
+
+- A　存在の手がかり　ayu、hina、kud、minagi、rem、tsumugi
+- B　仮定を置く　astarotte、kiku8、kyoko、nemurin、oji
+- C　手順をたどる　feiris、hazuki、multi、roju、sharo
+- D　見えない場所　ecoko、hinako、mayuki、moegami、ruriko
+- E　反例を探す　dejiko、kotomi、mii、mitsuba、rin、tama
+- F　名前を呼ぶ　ana、hinahina、kukuri、mint、rizel
+
+### 2026-12-15　浮世に切り替える
+
+- A　切り替え　astarotte、hazuki、kiku8、mii、nemurin
+- B　ふだんの生活　ana、hinahina、mayuki、multi、oji、sharo
+- C　もう片方　ecoko、hinako、kyoko、mint、rizel
+- D　境目を越える　dejiko、hina、kukuri、moegami、rin
+- E　選び直す　feiris、kotomi、mitsuba、roju、tama
+- F　置いてきた物　ayu、kud、minagi、rem、ruriko、tsumugi
+
+### 2026-12-16　母校が生えた
+
+- A　学校の思い出　ana、hinahina、kotomi、moegami、rin、tsumugi
+- B　地下に伸びる　ecoko、kiku8、kukuri、mii、nemurin
+- C　作り直す　ayu、hazuki、kud、multi、rizel
+- D　揃いすぎる　dejiko、mayuki、mitsuba、oji、sharo
+- E　妙な好み　feiris、kyoko、mint、roju、tama
+- F　教室の席　astarotte、hina、hinako、minagi、rem、ruriko
+
+### 2026-12-17　来年の顔
+
+- A　来年の予定　ana、hinako、kyoko、nemurin、rizel
+- B　顔を作る　dejiko、hina、mayuki、moegami、rin
+- C　積み重ね　ecoko、kiku8、minagi、oji、ruriko
+- D　かぶり物　astarotte、hinahina、kud、mii、rem、tama
+- E　最初の試作　ayu、hazuki、kukuri、mint、roju、tsumugi
+- F　道具を選ぶ　feiris、kotomi、mitsuba、multi、sharo
+
+### 2026-12-18　頭を荷物にする会議
+
+- A　形を変える　ecoko、hinahina、kukuri、nemurin、roju
+- B　運びやすさ　ayu、hinako、kiku8、mii、multi、sharo
+- C　分け目　ana、hazuki、mayuki、mitsuba、rem
+- D　企画会議　astarotte、hina、kyoko、mint、oji
+- E　次の催し　dejiko、kud、rin、ruriko、tsumugi
+- F　作り方を開く　feiris、kotomi、minagi、moegami、rizel、tama
+
+### 2026-12-19　窓枠の中の海
+
+- A　潮の色　ecoko、kukuri、minagi、roju、tsumugi
+- B　窓辺　ana、hina、mayuki、moegami、sharo
+- C　休んでみる　astarotte、hazuki、hinahina、kyoko、nemurin、oji
+- D　雲の切れ間　dejiko、hinako、kiku8、mii、rin
+- E　手すり　ayu、kud、mitsuba、rem、ruriko
+- F　グラスの向こう　feiris、kotomi、mint、multi、rizel、tama
+
+### 2026-12-20　熱海で降りたらあかんのか
+
+- A　道のり　ecoko、hina、kud、mitsuba、roju
+- B　世代の好み　astarotte、hinako、mayuki、mint、rem、tama
+- C　集まる場所　feiris、kotomi、mii、nemurin、rin
+- D　組み立て　dejiko、hazuki、kyoko、multi、sharo
+- E　引き返しどころ　ayu、kiku8、minagi、oji、ruriko
+- F　わざわざ行く　ana、hinahina、kukuri、moegami、rizel、tsumugi
+
+### 2026-12-21　床に生えた棚
+
+- A　床の瓶　ecoko、kyoko、minagi、oji、roju
+- B　空いた通路　ana、hazuki、kud、multi、rin
+- C　部屋の主　astarotte、hinahina、mayuki、moegami、rizel、tsumugi
+- D　奥にいる人形　feiris、hinako、kukuri、mint、nemurin、tama
+- E　片づけの順番　dejiko、hina、kotomi、mitsuba、sharo
+- F　置き場所　ayu、kiku8、mii、rem、ruriko
+
+### 2026-12-22　小さくする練習
+
+- A　縮める　ecoko、hina、kukuri、nemurin、sharo
+- B　手に乗せる　astarotte、hinako、mii、multi、ruriko、tsumugi
+- C　省くところ　dejiko、kotomi、kyoko、moegami、rin
+- D　練習台　ana、hazuki、kud、mitsuba、rem
+- E　自分の限界　feiris、kiku8、minagi、oji、roju
+- F　置いて眺める　ayu、hinahina、mayuki、mint、rizel、tama
+
+### 2026-12-24　初心者の棚
+
+- A　棚に並べる　astarotte、ecoko、kotomi、mint、rem
+- B　初心者　hazuki、kud、mayuki、multi、sharo
+- C　自由な夜　ana、hinahina、mii、nemurin、rizel
+- D　道順　ayu、hina、kiku8、kukuri、oji
+- E　いつもの番組　feiris、kyoko、mitsuba、rin、ruriko、tama
+- F　年末の決まり　dejiko、hinako、minagi、moegami、roju、tsumugi
+
+### 2026-12-25　0時のミニトマト
+
+- A　0時　astarotte、hinahina、kiku8、multi、rizel、ruriko
+- B　赤い実　ayu、hina、kukuri、mii、roju
+- C　グラス　ecoko、mayuki、minagi、rem、sharo
+- D　小さな観客　dejiko、hinako、kyoko、mint、nemurin、tama
+- E　机の上　hazuki、kotomi、mitsuba、oji、tsumugi
+- F　短い挨拶　ana、feiris、kud、moegami、rin

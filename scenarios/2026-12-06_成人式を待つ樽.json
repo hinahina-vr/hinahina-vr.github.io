@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-06_成人式を待つ樽",
+  "title": "成人式を待つ樽",
+  "date": "2026-12-06",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "成人式を待つ樽",
+    "turn": "木目の身分証",
+    "choose": "最後の年輪",
+    "END_A": "満席の森",
+    "END_B": "ひと口目の仕事"
+  },
+  "mapSummaries": {
+    "standalone_start": "店の外に樽が列を作る。",
+    "turn": "樽の年齢は底にある。",
+    "choose": "ひとつだけ輪が足りない。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "バーの開店前に樽が並んでいた。みんな首に細長いネクタイを巻いている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "本日は貸し切りとなっております。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "うん。この人たちが貸し切ったの。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "樽が寝転んで底をこちらに向ける。年輪を数えて扉を開けるのが俺の仕事らしい。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "転がって入るたびに、奥から、かんぱあい、と木のぶつかる音がする。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "最後の樽は何回数えても輪が19本。どうにか通ろうとして腹をへこませると、底がぽこんと抜けてしまった。"
+    },
+    {
+      "choices": [
+        {
+          "text": "底板を庭に埋める",
+          "goto": "END_A"
+        },
+        {
+          "text": "自分の指紋を貸す",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "丸い板を土に寝かせた。芽が出たと思ったら、俺の髪を梳くほどの高さに枝が伸びた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "ああ、今年の分。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "今度は木の根元に、ぐるっと店が生えた。カウンターの中で樽が俺のネクタイを直してくれた。\n── END：満席の森"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "人差し指を端っこにぎゅっと押しつける。小さい渦巻きがくっついた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "サービスしすぎたか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "店の奥がどっと沸く。いちばん年寄りになった最後の樽が、壇上へ転がり出て挨拶を始めた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "あれ、声まであんたなんだけど。\n── END：ひと口目の仕事"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

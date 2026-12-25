@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-05_走馬灯の臨時席",
+  "title": "走馬灯の臨時席",
+  "date": "2026-12-05",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "走馬灯の臨時席",
+    "turn": "遅れてきた影",
+    "choose": "立ち見の列",
+    "END_A": "俺の背もたれ",
+    "END_B": "昼間の星座"
+  },
+  "mapSummaries": {
+    "standalone_start": "走馬灯の周りに色違いの椅子が並ぶ。",
+    "turn": "影に先に座られてしまう。",
+    "choose": "新しい席を用意する。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "灯りのまわりに椅子が108脚ある。端から順に座面を押して歩くと、ひとつずつ、違う年の夏の匂いがした。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "これ、プールの帰りだわ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "じゃ、そこにする？"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "振り向いたらどの椅子にも人影がある。ついさっきまで俺が押して歩いた、そのときの俺の影だ。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "あのう、お連れの方いらっしゃいますか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "影はひとつ残らず首を縦に振った。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "背中で咳払いがする。俺の後ろにずいぶん長い列ができていた。みんな濡れたタオルを首に巻いている。"
+    },
+    {
+      "choices": [
+        {
+          "text": "影にちょっと詰めてもらう",
+          "goto": "END_A"
+        },
+        {
+          "text": "灯りの芯を吹き消す",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "いちばん濃い影の隣に尻をねじ込む。途端に背もたれの向こうが見えた。丸くて、日に焼けて、皮がむけかけた小さな背中。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "クリーム塗ってあげれば？"
+    },
+    {
+      "speaker": "narrator",
+      "text": "手を伸ばしたら、影が先に、ひやっとした手のひらを俺の背中に当てた。\n── END：俺の背もたれ"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ふう、とやる。影が消え、椅子が空いた。それでも誰も座らない。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "背後でちかちかと明滅するものがある。首にかけたタオルから、みんな、星みたいに水を滴らせていた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "ああ、上向きに寝るやつか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "並んで床にごろんと横になった。\n── END：昼間の星座"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

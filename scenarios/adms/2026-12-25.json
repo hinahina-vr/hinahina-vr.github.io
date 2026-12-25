@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-25",
+  "title": "泡の降る卓上 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "泡の降る卓上",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-25_泡の降る卓上",
+      "entry": "standalone_start",
+      "summary": "机の上に泡の雪が降る。"
+    },
+    {
+      "id": "turn",
+      "title": "赤い客席",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-25_泡の降る卓上",
+      "entry": "turn",
+      "summary": "小さな観客と席を替える。"
+    },
+    {
+      "id": "choose",
+      "title": "4文字の幕",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-25_泡の降る卓上",
+      "entry": "choose",
+      "summary": "日付の変わる瞬間に幕が下りる。"
+    },
+    {
+      "id": "END_A",
+      "title": "拍手の雨",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-25_泡の降る卓上",
+      "entry": "END_A",
+      "summary": "小さな挨拶が机を一周する。"
+    },
+    {
+      "id": "END_B",
+      "title": "まだ0時",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-25_泡の降る卓上",
+      "entry": "END_B",
+      "summary": "夜をグラスに閉じ込める。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "客席へ挨拶する",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "グラスを逆さに置く",
+      "style": "kenkai"
+    }
+  ]
+}

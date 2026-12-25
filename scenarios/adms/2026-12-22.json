@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-22",
+  "title": "親指の美術館 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "親指の美術館",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-22_親指の美術館",
+      "entry": "standalone_start",
+      "summary": "指先に小さな美術館が開く。"
+    },
+    {
+      "id": "turn",
+      "title": "耳の先の部屋",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-22_親指の美術館",
+      "entry": "turn",
+      "summary": "うさぎが展示室を案内する。"
+    },
+    {
+      "id": "choose",
+      "title": "ちいさな入場券",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-22_親指の美術館",
+      "entry": "choose",
+      "summary": "入口で自分の寸法を聞かれる。"
+    },
+    {
+      "id": "END_A",
+      "title": "机の上の開館日",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-22_親指の美術館",
+      "entry": "END_A",
+      "summary": "原寸のまま庭になる。"
+    },
+    {
+      "id": "END_B",
+      "title": "虫眼鏡の客",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-22_親指の美術館",
+      "entry": "END_B",
+      "summary": "入場券の中に入り込む。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "手のひらを開く",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "入場券を拡大してみる",
+      "style": "kenkai"
+    }
+  ]
+}

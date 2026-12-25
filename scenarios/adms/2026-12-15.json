@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-15",
+  "title": "ふたつの朝のスイッチ A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "ふたつの朝のスイッチ",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-15_ふたつの朝のスイッチ",
+      "entry": "standalone_start",
+      "summary": "小さなレバーで朝を選ぶ。"
+    },
+    {
+      "id": "turn",
+      "title": "まだ眠い町",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-15_ふたつの朝のスイッチ",
+      "entry": "turn",
+      "summary": "半分眠った商店街が現れる。"
+    },
+    {
+      "id": "choose",
+      "title": "つまみの途中",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-15_ふたつの朝のスイッチ",
+      "entry": "choose",
+      "summary": "つまみが真ん中で止まる。"
+    },
+    {
+      "id": "END_A",
+      "title": "店先に星",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-15_ふたつの朝のスイッチ",
+      "entry": "END_A",
+      "summary": "夜の魚を朝市で買う。"
+    },
+    {
+      "id": "END_B",
+      "title": "洗い上がった空",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-15_ふたつの朝のスイッチ",
+      "entry": "END_B",
+      "summary": "物干しの上に夜を返す。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "商店街に降りる",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "物干し竿を伸ばす",
+      "style": "kenkai"
+    }
+  ]
+}

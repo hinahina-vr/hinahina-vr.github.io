@@ -1,0 +1,140 @@
+{
+  "id": "2026-12-13_証明の足りない体育館",
+  "title": "証明の足りない体育館",
+  "date": "2026-12-13",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "証明の足りない体育館",
+    "turn": "消える線",
+    "choose": "転がる白墨",
+    "END_A": "弾んだところ",
+    "END_B": "最後の余白"
+  },
+  "mapSummaries": {
+    "standalone_start": "体育館の床に長い式がある。",
+    "turn": "ボールの通ったところが消える。",
+    "choose": "消え残った線を拾う。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "床板の継ぎ目に沿って、白い字で、ここに誰かいる、とある。そこから先がずいぶん長い。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "誰が書いたんだ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "足の裏、白いよ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ボールが転がってきた。字がひとつ、ふたつ、消しゴムをかけたように消えていく。止めようと足を出したら床の線までほどけた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "まだ最後のとこ、読んでないんだけど。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "線の端につながったチョークが俺のつま先で止まった。体育館の向こうで、きゅっ、と靴が鳴る。"
+    },
+    {
+      "choices": [
+        {
+          "text": "両手でパスを待つ",
+          "goto": "END_A"
+        },
+        {
+          "text": "白墨で自分の靴を描く",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "胸の前に両手を広げる。少し待った。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "どん、と手のひらにボールが収まる。向こうで、もう1度床が鳴った。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "行くぞ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "返したボールの下に、今度は消えない小さな点がついた。拾った俺の指にも同じ白い点がある。\n── END：弾んだところ"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺の足をなぞる。立ったまま靴ひもまで描くのは案外難しい。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "描き終えて後ろへ下がると、絵のほうが1歩前に出た。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "これ、誰の靴？"
+    },
+    {
+      "speaker": "waddy",
+      "text": "俺の。いや、待て。今の俺、どっち側だ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "白いほうが先に返事をした。\n── END：最後の余白"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-20_伸びる伊豆半島",
+  "title": "伸びる伊豆半島",
+  "date": "2026-12-20",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "伸びる伊豆半島",
+    "turn": "逃げる終点",
+    "choose": "海まであと少し",
+    "END_A": "途中の宴会",
+    "END_B": "前から来た列車"
+  },
+  "mapSummaries": {
+    "standalone_start": "列車の前に線路が伸びていく。",
+    "turn": "終点がどんどん遠くなる。",
+    "choose": "みかんが座席を滑り出す。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "車窓から海が見えた。半島の先を誰かがつまんで、飴みたいに引っ張っている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "おい、今の駅、見覚えがあるぞ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "また来たんだねえ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "車掌が終点までの時間を黒板に書いて歩く。次の車両まで行くと、また引き返してきて5分足した。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "もう消さなくていいよ。下に書いといて。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "網棚からみかんが降ってきた。座席を転がり、扉が開いたところで器用に止まる。ホームには温泉の湯気が立っていた。"
+    },
+    {
+      "choices": [
+        {
+          "text": "ここで降りる",
+          "goto": "END_A"
+        },
+        {
+          "text": "最後尾まで歩く",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "みかんを拾って降りると、湯気の中に長い座卓があった。親戚がみんな揃っている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "いつからここで？"
+    },
+    {
+      "speaker": "narrator",
+      "text": "みんなが障子を開けてくれた。向こう側のホームに、さっきの駅を折り畳んだ列車が着いたところだった。\n── END：途中の宴会"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "いちばん後ろの窓を開ける。青い列車の先頭がぴたりと俺の顔の前に停まった。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "そっち、先に着いた？"
+    },
+    {
+      "speaker": "waddy",
+      "text": "まだだ。ほら。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "みかんを渡した。前の席の俺の手から、後ろの席へ、むいた皮だけが流れてきた。\n── END：前から来た列車"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-22_親指の美術館",
+  "title": "親指の美術館",
+  "date": "2026-12-22",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "親指の美術館",
+    "turn": "耳の先の部屋",
+    "choose": "ちいさな入場券",
+    "END_A": "机の上の開館日",
+    "END_B": "虫眼鏡の客"
+  },
+  "mapSummaries": {
+    "standalone_start": "指先に小さな美術館が開く。",
+    "turn": "うさぎが展示室を案内する。",
+    "choose": "入口で自分の寸法を聞かれる。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "親指の爪に扉がついた。上から見ると爪の白いところがそのままひさしになっている。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "手、洗うの待って。今日開館だから。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "粘土のうさぎが、来賓用の細い紐を切った。長い耳の先に展示室があるらしい。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "俺も入れる？"
+    },
+    {
+      "speaker": "narrator",
+      "text": "うさぎが目を細めて、俺の身長を目測し始めた。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "渡された切符に、入るときの大きさをお書きください、とある。鉛筆の先が切符より太い。"
+    },
+    {
+      "choices": [
+        {
+          "text": "手のひらを開く",
+          "goto": "END_A"
+        },
+        {
+          "text": "入場券を拡大してみる",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "手を開いたら、指の間に風が吹いた。爪の扉から小さな客が次々出てくる。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "庭園の公開は今日まででーす。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "掌の真ん中で写生会が始まった。俺の生命線を、黄色い帽子が行儀よく列になって渡っていく。\n── END：机の上の開館日"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "切符を虫眼鏡の下へ持っていった。入口まですっと近くなる。額縁の中に大きな俺の目があった。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "これ、いつ描いたの。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "まばたきをしたら、向こうもした。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "うさぎがそっと札を掛け替えた。本日、作者在廊。\n── END：虫眼鏡の客"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

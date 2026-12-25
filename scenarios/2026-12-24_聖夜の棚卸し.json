@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-24_聖夜の棚卸し",
+  "title": "聖夜の棚卸し",
+  "date": "2026-12-24",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "聖夜の棚卸し",
+    "turn": "初心者の列",
+    "choose": "星の指定席",
+    "END_A": "最初の瓶",
+    "END_B": "小さな番組表"
+  },
+  "mapSummaries": {
+    "standalone_start": "棚の瓶が背比べを始める。",
+    "turn": "初めての客を待つ。",
+    "choose": "星の置き場を決める。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "棚の向こうで、こつ、こつ、と音がした。瓶が背伸びをして、隣の瓶より高く見せようとしている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "爪先なんかあったのか、お前ら。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "初めてのお客様を待ってるって。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "俺、初心者だよ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "瓶が全部そっぽを向いた。どうもさっきから、俺の背中に隠れているやつがお目当てらしい。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "振り向いたら小さな星がいた。番組の始まる時刻までに、よく見える席に座りたいそうだ。"
+    },
+    {
+      "choices": [
+        {
+          "text": "いちばん手前の瓶を開ける",
+          "goto": "END_A"
+        },
+        {
+          "text": "棚の後ろの窓を開ける",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "栓を抜いてやる。星がするっと滑り込み、いちばん低いところに腰を下ろした。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "透明な底を通して、天井に星が映る。隣の瓶が順に寝そべり、長い光の尾をつけた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "始まるよ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "毎年見ていたあの流れ星だった。\n── END：最初の瓶"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "窓を開けたら向こうの家の棚が丸見えだ。その向こうも、そのまた向こうも。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "星は窓枠に座って、明かりのつく部屋を順に指さしていく。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "どれ見るの？"
+    },
+    {
+      "speaker": "narrator",
+      "text": "星が指を止めた。ずっと向こうの窓で、俺がこちらへ手を振っていた。\n── END：小さな番組表"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

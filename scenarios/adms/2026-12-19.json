@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-19",
+  "title": "波を数える窓辺 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "波を数える窓辺",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-19_波を数える窓辺",
+      "entry": "standalone_start",
+      "summary": "グラスの底に海が映る。"
+    },
+    {
+      "id": "turn",
+      "title": "追い越される泡",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-19_波を数える窓辺",
+      "entry": "turn",
+      "summary": "動かない泡を見守る。"
+    },
+    {
+      "id": "choose",
+      "title": "曇った硝子",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-19_波を数える窓辺",
+      "entry": "choose",
+      "summary": "曇りの中で波音が変わる。"
+    },
+    {
+      "id": "END_A",
+      "title": "小さな沖合",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-19_波を数える窓辺",
+      "entry": "END_A",
+      "summary": "泡に乗って窓を渡る。"
+    },
+    {
+      "id": "END_B",
+      "title": "大きな呼吸",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-19_波を数える窓辺",
+      "entry": "END_B",
+      "summary": "自分の息で雲を作る。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "グラスを窓にくっつける",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "息で丸を描く",
+      "style": "kenkai"
+    }
+  ]
+}

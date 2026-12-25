@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-24",
+  "title": "聖夜の棚卸し A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "聖夜の棚卸し",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-24_聖夜の棚卸し",
+      "entry": "standalone_start",
+      "summary": "棚の瓶が背比べを始める。"
+    },
+    {
+      "id": "turn",
+      "title": "初心者の列",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-24_聖夜の棚卸し",
+      "entry": "turn",
+      "summary": "初めての客を待つ。"
+    },
+    {
+      "id": "choose",
+      "title": "星の指定席",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-24_聖夜の棚卸し",
+      "entry": "choose",
+      "summary": "星の置き場を決める。"
+    },
+    {
+      "id": "END_A",
+      "title": "最初の瓶",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-24_聖夜の棚卸し",
+      "entry": "END_A",
+      "summary": "空の瓶に最初の星を入れる。"
+    },
+    {
+      "id": "END_B",
+      "title": "小さな番組表",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-24_聖夜の棚卸し",
+      "entry": "END_B",
+      "summary": "窓を開けて町を見る。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "いちばん手前の瓶を開ける",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "棚の後ろの窓を開ける",
+      "style": "kenkai"
+    }
+  ]
+}

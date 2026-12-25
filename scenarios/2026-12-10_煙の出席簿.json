@@ -1,0 +1,128 @@
+{
+  "id": "2026-12-10_煙の出席簿",
+  "title": "煙の出席簿",
+  "date": "2026-12-10",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "煙の出席簿",
+    "turn": "消し忘れた空",
+    "choose": "遅刻のしるし",
+    "END_A": "雨天決行",
+    "END_B": "伝言の丘"
+  },
+  "mapSummaries": {
+    "standalone_start": "窓から煙の文字が見える。",
+    "turn": "先月の伝言まで残っている。",
+    "choose": "雲の端で返事を待つ。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "空に、大きく欠席と書いてある。煙だ。しっぽが窓の外まで伸びて、雨どいに引っかかっている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "うちの部、俺しかいないはずなんだが。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "先月の、まだ消してないからねえ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ひなひなが雑巾で空をひと拭きすると、欠の字の下から、先々月の出が出てきた。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "その下には、たぶん俺が入部するより古い字が透けて見える。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "丘の上で傘が何本も開いた。煙の字を写しにきた連中だ。雨粒が黒く染まってぽつぽつ落ちてくる。"
+    },
+    {
+      "choices": [
+        {
+          "text": "屋根から紙を広げる",
+          "goto": "END_A"
+        },
+        {
+          "text": "鉄筆を持って走る",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "印刷機を回して白い紙を送り出す。煙が紙の上に写って、丘の連中が四隅を掲げた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "出欠とるよ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "屋根の上は大雨だ。紙の下から大勢の声が、晴れ、と答えた。\n── END：雨天決行"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "びしょ濡れになって丘へ着いた。いちばん大きな傘の布に、鉄筆で俺の名をなぞる。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "これでよし。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "雲が切れた。足もとの水たまりが俺の名前の形に光った。丘を下りるときには、もう何人もの名が並んでいた。\n── END：伝言の丘"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

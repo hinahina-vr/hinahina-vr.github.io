@@ -1,0 +1,140 @@
+{
+  "id": "2026-12-09_返事の試飲会",
+  "title": "返事の試飲会",
+  "date": "2026-12-09",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "返事の試飲会",
+    "turn": "舌の上の一節",
+    "choose": "開けたての質問",
+    "END_A": "水をひと口",
+    "END_B": "空いたグラス"
+  },
+  "mapSummaries": {
+    "standalone_start": "グラスに注いだ返事を味わう。",
+    "turn": "口の中で説明が続く。",
+    "choose": "別の質問が抜栓を待つ。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "試飲会の入口で、お好みの返事は、と聞かれた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "さっぱりしたやつ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "赤いのが注がれた。ひと口飲んだら、まずご要望の整理から、と舌の上を小さい字が走り出した。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "これ、後半すごいよ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "飲み込んでもまだ喋っている。喉のところで理由を3つに分け、胃の中でまた合流した。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "げっぷまで丁寧だ。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "テーブルの上には次の質問がコルクを盛り上げて待っている。返事のほうはまだグラスに半分残っていた。"
+    },
+    {
+      "choices": [
+        {
+          "text": "水差しを傾ける",
+          "goto": "END_A"
+        },
+        {
+          "text": "グラスを相手に差し出す",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "水が入ると、細かい字の端から順にほどけていった。底の深いくぼみにひとつだけ、うん、と残っている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "これください。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "そこまで薄めるのに、あと何本お水要るかな。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "帰りの荷物がいちばん重かった。\n── END：水をひと口"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "グラスをそっと瓶の口に近づけた。しゅるしゅると返事を吸い込んで、瓶がきゅっと栓を閉める。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "やがて、ひどく小さい声で、おいしかったですか、と聞いてきた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "その件については、まず前提を整理しておきたい。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺の舌に赤い色が残っていた。\n── END：空いたグラス"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

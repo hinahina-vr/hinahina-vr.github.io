@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-18",
+  "title": "旅する頭の分割線 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "旅する頭の分割線",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-18_旅する頭の分割線",
+      "entry": "standalone_start",
+      "summary": "顔の部品が旅支度を始める。"
+    },
+    {
+      "id": "turn",
+      "title": "先に発つ鼻",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-18_旅する頭の分割線",
+      "entry": "turn",
+      "summary": "鼻だけ鞄に入らない。"
+    },
+    {
+      "id": "choose",
+      "title": "最後の留め具",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-18_旅する頭の分割線",
+      "entry": "choose",
+      "summary": "見送る顔を組み替える。"
+    },
+    {
+      "id": "END_A",
+      "title": "匂いの地図",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-18_旅する頭の分割線",
+      "entry": "END_A",
+      "summary": "鼻に宿まで案内される。"
+    },
+    {
+      "id": "END_B",
+      "title": "こんにちはの取っ手",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-18_旅する頭の分割線",
+      "entry": "END_B",
+      "summary": "鞄に顔ができて挨拶をする。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "鼻を鞄の外につける",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "ふたを裏返す",
+      "style": "kenkai"
+    }
+  ]
+}

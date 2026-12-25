@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-07",
+  "title": "砂漠の手荷物預かり所 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "砂漠の手荷物預かり所",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-07_砂漠の手荷物預かり所",
+      "entry": "standalone_start",
+      "summary": "砂の中で手荷物の札を拾う。"
+    },
+    {
+      "id": "turn",
+      "title": "持ち主の特徴",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-07_砂漠の手荷物預かり所",
+      "entry": "turn",
+      "summary": "鞄から生えた耳が持ち主を探す。"
+    },
+    {
+      "id": "choose",
+      "title": "片耳だけの方角",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-07_砂漠の手荷物預かり所",
+      "entry": "choose",
+      "summary": "遠くの足音が近づく。"
+    },
+    {
+      "id": "END_A",
+      "title": "大きな迎え",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-07_砂漠の手荷物預かり所",
+      "entry": "END_A",
+      "summary": "荷物に乗って空を行く。"
+    },
+    {
+      "id": "END_B",
+      "title": "風の忘れ物",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-07_砂漠の手荷物預かり所",
+      "entry": "END_B",
+      "summary": "耳の間から町が見える。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "取っ手にぶら下がる",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "耳をそっと立てる",
+      "style": "kenkai"
+    }
+  ]
+}

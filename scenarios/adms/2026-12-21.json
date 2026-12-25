@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-21",
+  "title": "瓶の森の通り道 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "瓶の森の通り道",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-21_瓶の森の通り道",
+      "entry": "standalone_start",
+      "summary": "畳から瓶が生えてくる。"
+    },
+    {
+      "id": "turn",
+      "title": "ひとつ分の空き地",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-21_瓶の森の通り道",
+      "entry": "turn",
+      "summary": "床の空き地を動かす。"
+    },
+    {
+      "id": "choose",
+      "title": "ふすまの音",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-21_瓶の森の通り道",
+      "entry": "choose",
+      "summary": "奥から呼ぶ者がいる。"
+    },
+    {
+      "id": "END_A",
+      "title": "座布団の港",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-21_瓶の森の通り道",
+      "entry": "END_A",
+      "summary": "座布団で波に乗る。"
+    },
+    {
+      "id": "END_B",
+      "title": "森の引っ越し",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-21_瓶の森の通り道",
+      "entry": "END_B",
+      "summary": "部屋を動かして隣へ行く。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "座布団を押し出す",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "畳の縁を引く",
+      "style": "kenkai"
+    }
+  ]
+}

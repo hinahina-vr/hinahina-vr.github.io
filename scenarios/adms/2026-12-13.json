@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-13",
+  "title": "証明の足りない体育館 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "証明の足りない体育館",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-13_証明の足りない体育館",
+      "entry": "standalone_start",
+      "summary": "体育館の床に長い式がある。"
+    },
+    {
+      "id": "turn",
+      "title": "消える線",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-13_証明の足りない体育館",
+      "entry": "turn",
+      "summary": "ボールの通ったところが消える。"
+    },
+    {
+      "id": "choose",
+      "title": "転がる白墨",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-13_証明の足りない体育館",
+      "entry": "choose",
+      "summary": "消え残った線を拾う。"
+    },
+    {
+      "id": "END_A",
+      "title": "弾んだところ",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-13_証明の足りない体育館",
+      "entry": "END_A",
+      "summary": "手で受けて足音を聞く。"
+    },
+    {
+      "id": "END_B",
+      "title": "最後の余白",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-13_証明の足りない体育館",
+      "entry": "END_B",
+      "summary": "黒板に自分を描く。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "両手でパスを待つ",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "白墨で自分の靴を描く",
+      "style": "kenkai"
+    }
+  ]
+}

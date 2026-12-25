@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-08",
+  "title": "仕様書の市 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "仕様書の市",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-08_仕様書の市",
+      "entry": "standalone_start",
+      "summary": "露店で家を売っている。"
+    },
+    {
+      "id": "turn",
+      "title": "逆さまの家",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-08_仕様書の市",
+      "entry": "turn",
+      "summary": "判子ひとつで家が建つ。"
+    },
+    {
+      "id": "choose",
+      "title": "小さな欠け",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-08_仕様書の市",
+      "entry": "choose",
+      "summary": "欠けた判子を手にする。"
+    },
+    {
+      "id": "END_A",
+      "title": "まちの犬走り",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-08_仕様書の市",
+      "entry": "END_A",
+      "summary": "小さな道から犬が顔を出す。"
+    },
+    {
+      "id": "END_B",
+      "title": "窓の店番",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-08_仕様書の市",
+      "entry": "END_B",
+      "summary": "自分の指を窓にされる。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "そのまま押す",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "親指で欠けを埋める",
+      "style": "kenkai"
+    }
+  ]
+}

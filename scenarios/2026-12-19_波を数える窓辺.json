@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-19_波を数える窓辺",
+  "title": "波を数える窓辺",
+  "date": "2026-12-19",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "波を数える窓辺",
+    "turn": "追い越される泡",
+    "choose": "曇った硝子",
+    "END_A": "小さな沖合",
+    "END_B": "大きな呼吸"
+  },
+  "mapSummaries": {
+    "standalone_start": "グラスの底に海が映る。",
+    "turn": "動かない泡を見守る。",
+    "choose": "曇りの中で波音が変わる。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ひなひなが波を数えていた。窓の外に背を向けて、まっすぐグラスを見ている。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "今ので7つ。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "何が。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "今ので8つ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "泡が昇るたびに、下の浜へ白い波が打ち寄せる。ひとつだけ、底のほうでぶるぶる震えているやつがいた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "おーい。置いていかれるぞ。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "急に窓が曇った。波の音がすうっと遠のく。泡が底を離れて、俺のほうへ向きを変えた。"
+    },
+    {
+      "choices": [
+        {
+          "text": "グラスを窓にくっつける",
+          "goto": "END_A"
+        },
+        {
+          "text": "息で丸を描く",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "硝子と硝子の当たる小さな音がした。俺は泡の上に座って、白い岬を回り込んでいる。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "今ので9つ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "岬に見えたのはひなひなの指先だった。こんなに近いところに沖があったのか。\n── END：小さな沖合"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "息の跡が窓の外へ抜け、海の上にぽつんと丸い雲が浮いた。泡がひとつ、雨粒になって落ちる。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "今の、数に入る？"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ひなひなが大きく息を吸った。海が端から端まで引いた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "これから、でっかいのいくよ。\n── END：大きな呼吸"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

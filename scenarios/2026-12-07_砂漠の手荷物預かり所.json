@@ -1,0 +1,140 @@
+{
+  "id": "2026-12-07_砂漠の手荷物預かり所",
+  "title": "砂漠の手荷物預かり所",
+  "date": "2026-12-07",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "砂漠の手荷物預かり所",
+    "turn": "持ち主の特徴",
+    "choose": "片耳だけの方角",
+    "END_A": "大きな迎え",
+    "END_B": "風の忘れ物"
+  },
+  "mapSummaries": {
+    "standalone_start": "砂の中で手荷物の札を拾う。",
+    "turn": "鞄から生えた耳が持ち主を探す。",
+    "choose": "遠くの足音が近づく。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "砂丘のてっぺんに番号札が刺さっていた。抜いたら下から大きな鞄が出てきた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "お客さん、特徴を言ってください。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "ええと、耳が出てます。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "お荷物のほうが、お客さんを捜してるんです。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺は手相だの足のサイズだのを鞄に申告した。どれも不満らしい。ふたの間からのぞく片耳がぷるぷる震えた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "くしゃみの前に変な声が出ます。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "耳が立った。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "砂の向こうから、ずしん、ずしんと地響きが近づいてくる。鞄が取っ手を俺のほうに差し出した。"
+    },
+    {
+      "choices": [
+        {
+          "text": "取っ手にぶら下がる",
+          "goto": "END_A"
+        },
+        {
+          "text": "耳をそっと立てる",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ぶら下がったときにはもう地面が遠い。巨大なくしゃみが足の裏を通り抜けた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "この大きさだと、あんたのほうが機内持ち込みだねえ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "鞄の横には小さな透明のポケットがあった。俺の名前が入っていた。\n── END：大きな迎え"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "もう片方の耳をつまんで起こす。両耳の間だけに夕暮れの町が見えた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "ここの地名は？"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "それを聞き取るのに、もうちょっと風が要る。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "鞄をくるっと回す。風上の洗濯物が町の名前をぱたぱたと教えてくれた。\n── END：風の忘れ物"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

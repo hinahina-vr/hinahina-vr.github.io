@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-12",
+  "title": "古い窓の奥行き A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "古い窓の奥行き",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-12_古い窓の奥行き",
+      "entry": "standalone_start",
+      "summary": "起動すると紙の箱が開く。"
+    },
+    {
+      "id": "turn",
+      "title": "方眼の階段",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-12_古い窓の奥行き",
+      "entry": "turn",
+      "summary": "奥に階段が生える。"
+    },
+    {
+      "id": "choose",
+      "title": "マウスの下",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-12_古い窓の奥行き",
+      "entry": "choose",
+      "summary": "手元の矢印が下りたがる。"
+    },
+    {
+      "id": "END_A",
+      "title": "半分だけ新しい朝",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-12_古い窓の奥行き",
+      "entry": "END_A",
+      "summary": "窓枠が深くなる。"
+    },
+    {
+      "id": "END_B",
+      "title": "奥の住人",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-12_古い窓の奥行き",
+      "entry": "END_B",
+      "summary": "最初の机の反対側に出る。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "机のつまみを回す",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "矢印のしっぽをつかむ",
+      "style": "kenkai"
+    }
+  ]
+}

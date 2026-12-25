@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-06",
+  "title": "成人式を待つ樽 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "成人式を待つ樽",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-06_成人式を待つ樽",
+      "entry": "standalone_start",
+      "summary": "店の外に樽が列を作る。"
+    },
+    {
+      "id": "turn",
+      "title": "木目の身分証",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-06_成人式を待つ樽",
+      "entry": "turn",
+      "summary": "樽の年齢は底にある。"
+    },
+    {
+      "id": "choose",
+      "title": "最後の年輪",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-06_成人式を待つ樽",
+      "entry": "choose",
+      "summary": "ひとつだけ輪が足りない。"
+    },
+    {
+      "id": "END_A",
+      "title": "満席の森",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-06_成人式を待つ樽",
+      "entry": "END_A",
+      "summary": "底板を地面に置くと森が育つ。"
+    },
+    {
+      "id": "END_B",
+      "title": "ひと口目の仕事",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-06_成人式を待つ樽",
+      "entry": "END_B",
+      "summary": "主人の年輪を分ける。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "底板を庭に埋める",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "自分の指紋を貸す",
+      "style": "kenkai"
+    }
+  ]
+}

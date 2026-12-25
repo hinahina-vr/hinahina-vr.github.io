@@ -1,0 +1,144 @@
+{
+  "id": "2026-12-17_年を越す輪切りの月",
+  "title": "年を越す輪切りの月",
+  "date": "2026-12-17",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "年を越す輪切りの月",
+    "turn": "未完成のあくび",
+    "choose": "年の境の薄い層",
+    "END_A": "日の出の口もと",
+    "END_B": "耳から先に春"
+  },
+  "mapSummaries": {
+    "standalone_start": "機械が月を薄く重ねる。",
+    "turn": "半分の顔があくびする。",
+    "choose": "今年の材料が尽きる。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "白い糸が小さな輪を描き続けている。隣でひなひなが月を薄く切って、機械の上に1枚ずつ置いていた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "次、なるべく薄くね。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "刺身かよ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "顎ができて、唇ができたあたりで、大きなあくびをされた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "まだ目もできてないだろ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "唇が、そこが眠い、と答えた。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "今年の分の月が尽きた。あとほんの少しで年が変わる。機械の針が宙で行ったり来たりしている。"
+    },
+    {
+      "choices": [
+        {
+          "text": "みかんの皮を足す",
+          "goto": "END_A"
+        },
+        {
+          "text": "台座を半回転させる",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "こたつの上のみかんをむいて、皮を薄く薄く削った。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "あ、口角が上がった。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "朝日が唇の隙間からのぞき、正月の部屋に甘酸っぱい色が広がった。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "起きたか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "目のところには、にこにこした三日月が2枚あった。\n── END：日の出の口もと"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "後ろを向いたら耳だけがもうできていた。耳のくぼみに何か引っかかっている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "これ、花びら？"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ひなひなが顔を寄せた。機械の針の音がすこしずつ、雪解けの水の音に変わった。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "こっち側、だいぶ先まで進んでるね。\n── END：耳から先に春"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

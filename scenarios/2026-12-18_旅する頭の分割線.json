@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-18_旅する頭の分割線",
+  "title": "旅する頭の分割線",
+  "date": "2026-12-18",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "旅する頭の分割線",
+    "turn": "先に発つ鼻",
+    "choose": "最後の留め具",
+    "END_A": "匂いの地図",
+    "END_B": "こんにちはの取っ手"
+  },
+  "mapSummaries": {
+    "standalone_start": "顔の部品が旅支度を始める。",
+    "turn": "鼻だけ鞄に入らない。",
+    "choose": "見送る顔を組み替える。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "長い机の端から順に、右の耳、左の耳、にっこりした口が並んでいた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "会議始めるよ。いない人？"
+    },
+    {
+      "speaker": "narrator",
+      "text": "くしゃみが聞こえた。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "鼻が鞄を内側から押し上げている。閉めるとふたが丸く膨らんで、向こうの景色を嗅ごうとする。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "どうもこいつだけ先に行く気らしいな。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "出発を知らせるベルが鳴った。机に残るのは留め具がひとつ。右の耳と左の耳がこちらの返事を待っている。"
+    },
+    {
+      "choices": [
+        {
+          "text": "鼻を鞄の外につける",
+          "goto": "END_A"
+        },
+        {
+          "text": "ふたを裏返す",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "留め具をかちりとはめる。取っ手がぐいっと手を引いた。駅前のパン屋で少しためらい、湯気の立つ路地を抜けて、宿の前に着く。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "お前、来たことあるのか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "去年なくした手袋が、玄関で片手を上げていた。\n── END：匂いの地図"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ふたを裏返すと、窪みがちょうど鼻の高さに合った。残った部品も全部外につける。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "あ。こっち向いた。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "見送るつもりで両手を振ると、鞄が取っ手を持ち上げて、ずいぶん丁寧にお辞儀した。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺だけホームに置いていかれた。\n── END：こんにちはの取っ手"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

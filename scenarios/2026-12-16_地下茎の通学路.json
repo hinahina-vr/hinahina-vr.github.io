@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-16_地下茎の通学路",
+  "title": "地下茎の通学路",
+  "date": "2026-12-16",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "地下茎の通学路",
+    "turn": "根の先の教室",
+    "choose": "校庭の真下",
+    "END_A": "遅刻しない井戸",
+    "END_B": "教室の挿し木"
+  },
+  "mapSummaries": {
+    "standalone_start": "土をこぼすと校舎が芽を出す。",
+    "turn": "地中でチャイムが鳴る。",
+    "choose": "根が2本に分かれる。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "鉢をひっくり返した拍子に、中から小さな校舎が出てきた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "待て、この窓はもっと小さかったはずだぞ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "土、足してみる？"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "土を足したら窓から机が飛び出し、足もとに潜った。地面のずっと深いところで予鈴が鳴る。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺は慌てて、机の掘った穴に飛び込んだ。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "根っこが廊下の形に広がって、左に理科室、右に見覚えのない教室があった。上のほうでドッジボールの跳ねる音がする。"
+    },
+    {
+      "choices": [
+        {
+          "text": "水の音をたどる",
+          "goto": "END_A"
+        },
+        {
+          "text": "根をひと節もらう",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "理科室の流しの奥に縄が垂れていた。つかまると、するすると引き上げられる。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "おはよう。早いね。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "出たところは校庭の端の井戸だった。頭にバケツをかぶった俺を、並んだ朝顔が口をそろえて出席と呼んだ。\n── END：遅刻しない井戸"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "根を折らないように包んで、自宅の窓の下に植えた。朝、カーテンを開けると目の前に教室がある。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "おっ、これこれ。この窓。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "教卓のほうから先生が指をさした。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "あの窓の向こうにいるのが、育ちすぎた卒業生です。\n── END：教室の挿し木"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

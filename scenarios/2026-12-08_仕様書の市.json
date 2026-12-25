@@ -1,0 +1,140 @@
+{
+  "id": "2026-12-08_仕様書の市",
+  "title": "仕様書の市",
+  "date": "2026-12-08",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "仕様書の市",
+    "turn": "逆さまの家",
+    "choose": "小さな欠け",
+    "END_A": "まちの犬走り",
+    "END_B": "窓の店番"
+  },
+  "mapSummaries": {
+    "standalone_start": "露店で家を売っている。",
+    "turn": "判子ひとつで家が建つ。",
+    "choose": "欠けた判子を手にする。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "役所の前に市が立った。大根の隣で家を売っている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "やけに安いね。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "判子のほうにお金かかるんで。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "試しに紙へ押してみる。窓がはまり、屋根が開いて、どこからか家族が入っていく。2軒目は判子を逆さにした。天井で親父が新聞を読んでいる。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "案外、何とかなるもんだな。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "最後に回ってきた判子は右下が小さく欠けていた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "そこ、まだ決まってないんですって。"
+    },
+    {
+      "choices": [
+        {
+          "text": "そのまま押す",
+          "goto": "END_A"
+        },
+        {
+          "text": "親指で欠けを埋める",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "壁の隅に小さな穴が開いている。隣の家にも同じ穴。俺は勢いづいて町内全部に押して歩いた。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "いちばん端の家から犬が出てきた。嘴のように畳んだ新聞をくわえている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "おい。あの親父のとこまで配れるのか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "犬は器用に逆立ちした。\n── END：まちの犬走り"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "親指で補ってやると、指の腹に小さな窓ができた。向こうから誰かが手を振る。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "お釣り、200円。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "いつの間にそっちへ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "釣り銭が爪の上に置かれた。米粒より小さい。俺はそっと握り、次の店をのぞいた。\n── END：窓の店番"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

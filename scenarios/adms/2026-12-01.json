@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-01",
+  "title": "改札の向こうで待つ声 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "改札の向こうで待つ声",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-01_改札の向こうで待つ声",
+      "entry": "standalone_start",
+      "summary": "駅の改札から声がする。"
+    },
+    {
+      "id": "turn",
+      "title": "発車待ちの駅",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-01_改札の向こうで待つ声",
+      "entry": "turn",
+      "summary": "列車を追い越して駅が走る。"
+    },
+    {
+      "id": "choose",
+      "title": "切符の穴",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-12-01_改札の向こうで待つ声",
+      "entry": "choose",
+      "summary": "切符の穴が広がっていく。"
+    },
+    {
+      "id": "END_A",
+      "title": "小さな終点",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-12-01_改札の向こうで待つ声",
+      "entry": "END_A",
+      "summary": "切符を畳み、駅をポケットに入れる。"
+    },
+    {
+      "id": "END_B",
+      "title": "いってらっしゃい",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-12-01_改札の向こうで待つ声",
+      "entry": "END_B",
+      "summary": "手を振るとホームに降り立つ。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "切符を小さく畳む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "穴の向こうへ手を振る",
+      "style": "kenkai"
+    }
+  ]
+}

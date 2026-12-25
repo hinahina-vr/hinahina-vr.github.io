@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-12_古い窓の奥行き",
+  "title": "古い窓の奥行き",
+  "date": "2026-12-12",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "古い窓の奥行き",
+    "turn": "方眼の階段",
+    "choose": "マウスの下",
+    "END_A": "半分だけ新しい朝",
+    "END_B": "奥の住人"
+  },
+  "mapSummaries": {
+    "standalone_start": "起動すると紙の箱が開く。",
+    "turn": "奥に階段が生える。",
+    "choose": "手元の矢印が下りたがる。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "起動の途中、画面の隅に白い箱が出た。ちっぽけな箱だ。どの辺も方眼紙の線を消し忘れている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "鉛筆で描いたのか、これ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "前は手で塗ってたよ、裏の面まで。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "箱を回すと奥に細い階段があった。下から順に、懐かしい灰色のボタンが並んでいる。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "踏んでいいのか？"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "マウスを持ち上げたら、白い矢印が尻を振った。散歩に行きたくてたまらない犬に似ている。"
+    },
+    {
+      "choices": [
+        {
+          "text": "机のつまみを回す",
+          "goto": "END_A"
+        },
+        {
+          "text": "矢印のしっぽをつかむ",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "回せば回すほど窓枠が出っ張ってくる。朝日が当たった。湯飲みをひとつ置けるくらいの幅ができた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "どこ変わったかわかった？"
+    },
+    {
+      "speaker": "waddy",
+      "text": "うん。机が広くなった。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "隅っこの小さな箱には、さっきまでなかった茶渋の輪がついていた。\n── END：半分だけ新しい朝"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "矢印がものすごい勢いで下っていく。つかまった俺の足が次々とボタンを押した。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "最後にどん、と出たのは机の裏だ。薄い板を隔てて、誰かが箱を回している。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "ちょっと待ってくれ。今、裏を塗る。\n── END：奥の住人"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}
