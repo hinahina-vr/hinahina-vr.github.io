@@ -1,0 +1,128 @@
+{
+  "id": "2026-11-25_呼び出し先は体育館",
+  "title": "呼び出し先は体育館",
+  "date": "2026-11-25",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "呼び出し先は体育館",
+    "turn": "転がるボール",
+    "choose": "床の円",
+    "END_A": "こちらの控え選手",
+    "END_B": "パスの届く部屋"
+  },
+  "mapSummaries": {
+    "standalone_start": "召喚の輪からボールが出てくる。",
+    "turn": "声の主がむこうでパスを待っている。",
+    "choose": "円に入るかボールだけを返すか。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "畳の上に青い光の輪ができた。中から出てきたのはオレンジ色のボールだった。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "あの、これだけですか。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "よく聞いて。むこう、誰かいるよ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "きゅっ、と靴が鳴った。ボールを渡してほしいらしい。手を入れたら指先に冷たい床の感触がした。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "光が広がった。足の下の輪の端に、白い線がまっすぐ伸びてくる。"
+    },
+    {
+      "choices": [
+        {
+          "text": "円の中に踏み込む",
+          "goto": "END_A"
+        },
+        {
+          "text": "ボールを床に弾ませる",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "目の前に大きなかごがあった。ボールが右から左から転がってくる。俺が拾うたび、小さな手がこちらへ伸びてきた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "どう、そっち。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "すまん、今ちょっと手が離せん。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "体育館の入口に俺の上履きが、名前入りで用意してあった。\n── END：こちらの控え選手"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ボールは畳を抜けてむこうの床で大きく跳ね上がった。しばらくして、いい角度で俺の胸に返ってくる。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "もう1回いくぞ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "返事がした。開けっぱなしのノートパソコンの小さな画面で、俺の部屋の得点が2つ増えた。\n── END：パスの届く部屋"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

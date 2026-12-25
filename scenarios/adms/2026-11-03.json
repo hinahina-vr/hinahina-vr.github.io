@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-03",
+  "title": "タンタンの抜けた夜 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "タンタンの抜けた夜",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-03_タンタンの抜けた夜",
+      "entry": "standalone_start",
+      "summary": "横浜の店からタンの音が消える。"
+    },
+    {
+      "id": "turn",
+      "title": "音の落とし物",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-03_タンタンの抜けた夜",
+      "entry": "turn",
+      "summary": "カウンターの下で2つの音が跳ねる。"
+    },
+    {
+      "id": "choose",
+      "title": "どこで鳴らす",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-03_タンタンの抜けた夜",
+      "entry": "choose",
+      "summary": "店の中で鳴らすか、遠くへ飛ばすか。"
+    },
+    {
+      "id": "END_A",
+      "title": "本舗のところで",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-03_タンタンの抜けた夜",
+      "entry": "END_A",
+      "summary": "言い終わりを待つ相手と同じ席につく。"
+    },
+    {
+      "id": "END_B",
+      "title": "向こう岸の返事",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-03_タンタンの抜けた夜",
+      "entry": "END_B",
+      "summary": "港を越えて店の名前を言い合う。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "伏せた丼をたたく",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "港へ音を放り投げる",
+      "style": "kenkai"
+    }
+  ]
+}

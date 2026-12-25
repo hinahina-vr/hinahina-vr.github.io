@@ -1,0 +1,132 @@
+{
+  "id": "2026-11-14_泡のむこうの相棒",
+  "title": "泡のむこうの相棒",
+  "date": "2026-11-14",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "泡のむこうの相棒",
+    "turn": "同じ岩の下",
+    "choose": "銀色の目印",
+    "END_A": "大きな小魚",
+    "END_B": "空の待合室"
+  },
+  "mapSummaries": {
+    "standalone_start": "海の中に待ち合わせの椅子がふたつ。",
+    "turn": "隣から伸びた指が岩陰を示す。",
+    "choose": "泡と岩陰を見比べる。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "海底に待ち合わせの椅子がふたつ並んでいた。片方に座ると、もう片方から細かい泡が上がり始めた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "あ、来た。こっちこっち。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "隣の椅子から指だけが伸びてきて、岩の下の暗がりを指した。泡の中にも何かいる。俺のほうへ手を振っている。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ふたつの景色のちょうど中間で、俺の鼻先に銀色の泡がくっついた。息を吐くと目の高さで止まった。"
+    },
+    {
+      "choices": [
+        {
+          "text": "岩の下をのぞく",
+          "goto": "END_A"
+        },
+        {
+          "text": "大きい泡に顔を入れる",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "指ほどの小さな青い魚がいた。こちらを見て口を開けたら、その口の向こうに俺たちの椅子が見えた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "でかいな。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "ちっちゃいじゃん。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺が目をつぶるたび、魚と俺の大きさが入れ替わる。ふたりでせえのでまばたきをした。\n── END：大きな小魚"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "中は日なたの船着き場だった。ひなひなが日焼けした木の椅子に座って、おにぎりを食べている。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "海のほうの私、もう来てた？"
+    },
+    {
+      "speaker": "waddy",
+      "text": "うん。早く行こうぜ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "じゃ、次はここで集合ね。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "待ち合わせの場所が、海の上にもひとつできた。\n── END：空の待合室"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

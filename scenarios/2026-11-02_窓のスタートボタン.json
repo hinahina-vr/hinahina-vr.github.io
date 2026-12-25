@@ -1,0 +1,140 @@
+{
+  "id": "2026-11-02_窓のスタートボタン",
+  "title": "窓のスタートボタン",
+  "date": "2026-11-02",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "窓のスタートボタン",
+    "turn": "鹿の席から",
+    "choose": "どちらを始める",
+    "END_A": "青いビルの最上階",
+    "END_B": "角のあいだの指定席"
+  },
+  "mapSummaries": {
+    "standalone_start": "空の色が変わると机のカップが鳴る。",
+    "turn": "鹿の小さな角が開始位置を示す。",
+    "choose": "窓とパソコンのどちらかに触れる。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "青いビルが1回光ると、机のカップがちんと鳴る。もう1回光る。ちん。何かの準備ができたらしい。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "始めるなら、窓のほうも押してよね。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "窓って押すとこあったっけ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "カップの奥で小さな鹿が、角でビルを指していた。しゃがんで鹿と同じ高さから見ると、青いビルがちょうど指先の大きさになった。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "こっちに座ると、画面が2つあるんだ。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "右手をのばすと冷たい窓ガラス。左手の下にはマウス。鹿の小さな鼻が、待ちきれなさそうに動いている。"
+    },
+    {
+      "choices": [
+        {
+          "text": "窓ガラスに触る",
+          "goto": "END_A"
+        },
+        {
+          "text": "鹿にマウスを渡す",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ビルに人差し指を重ねると、さっきまで座っていた部屋が街の向こうへ吹っ飛んだ。俺は青いビルの屋上に立っていた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "あの窓だ、見えた。誰かいるぞ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "そこ、さっきまであなたの席だよ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "うんと目を凝らすと、黒い小さな角が2本、窓のすぐ下から現れた。角の先がこっちをつつく。ちん。俺の番はもう終わった。\n── END：青いビルの最上階"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "マウスをそっと台座に寄せた。鹿が前足でかちりとやった。街じゅうの窓が開いた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "いいとこ取ったねえ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "小さな椅子が、左右の角の間に用意してあった。そこからは青い空も机の上も見渡せた。鹿がちょいと首を振れば景色が変わる。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "あ、今のとこ、もうちょっと。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "鹿はこくりとうなずいた。眼下いっぱいに、誰も手をつけていない開始画面が広がった。\n── END：角のあいだの指定席"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

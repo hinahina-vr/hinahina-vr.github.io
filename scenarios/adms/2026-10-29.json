@@ -1,0 +1,93 @@
+{
+  "date": "2026-10-29",
+  "title": "鉄板の上の電話 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "鉄板の上の電話",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-10-29_鉄板の上の電話",
+      "entry": "standalone_start",
+      "summary": "秋祭りの屋台。焼きそばの山から呼び出し音がする。"
+    },
+    {
+      "id": "turn",
+      "title": "おなかの鳴る方へ",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-10-29_鉄板の上の電話",
+      "entry": "turn",
+      "summary": "電話の相手が腹を鳴らすたび、鉄板の上に麺が増える。"
+    },
+    {
+      "id": "choose",
+      "title": "ご注文をどうぞ",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-10-29_鉄板の上の電話",
+      "entry": "choose",
+      "summary": "電話の向こうの腹ぺこに焼きそばを届ける方法を選ぶ。"
+    },
+    {
+      "id": "END_A",
+      "title": "3回鳴ったら召し上がれ",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-10-29_鉄板の上の電話",
+      "entry": "END_A",
+      "summary": "公園じゅうの腹時計が鳴り、焼きそばが飛んでいく。"
+    },
+    {
+      "id": "END_B",
+      "title": "おかけになったお箸は",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-10-29_鉄板の上の電話",
+      "entry": "END_B",
+      "summary": "電話を逆にかけると、客席に出たのは自分だった。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "へらで鉄板を3回叩く",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "割り箸でこちらの番号を押す",
+      "style": "kenkai"
+    }
+  ]
+}

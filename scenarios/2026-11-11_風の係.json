@@ -1,0 +1,132 @@
+{
+  "id": "2026-11-11_風の係",
+  "title": "風の係",
+  "date": "2026-11-11",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "風の係",
+    "turn": "馬の耳の返事",
+    "choose": "交代の合図",
+    "END_A": "手首に余る風",
+    "END_B": "耳だけ先に"
+  },
+  "mapSummaries": {
+    "standalone_start": "風を起こす当番札が回ってくる。",
+    "turn": "馬が耳で方向を教えてくれる。",
+    "choose": "風の渡し方を試す。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "広い野原に杭が1本立っていて、風の係と彫ってあった。杭の下には小さな旗が巻いてある。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "今日の当番、誰だ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "さっきからずっとこっち見てるよ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "白い馬が耳をひとつ動かした。それからゆっくり、もう片方も。風が俺の右の頬、左の頬と撫でていく。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "馬の口から木の札がぽとんと落ちた。俺の名とひなひなの名が両面に彫ってある。"
+    },
+    {
+      "choices": [
+        {
+          "text": "ひなひなに旗を渡す",
+          "goto": "END_A"
+        },
+        {
+          "text": "馬の耳の先を見る",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "こうかな。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "旗を渡しても俺の手のひらがひらひらしている。ひなひなが手首を返すと、俺の手首も返った。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "おい、いつ交代したらいいんだ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "もうしてるよ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ふたりの間の小さな旗に、風が行ったり来たりしていた。\n── END：手首に余る風"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "馬の耳の先、丘のむこうで、草が順番になぎ倒されていく。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "あっ、あいつ勝手に行くぞ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "馬が走りだした。俺も札をつかんで追いかけた。追い越したつもりで後ろを向いたら、白い馬は俺の帽子だけを追いかけていた。\n── END：耳だけ先に"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

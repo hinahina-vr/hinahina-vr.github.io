@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-24",
+  "title": "平たい海の底 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "平たい海の底",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-24_平たい海の底",
+      "entry": "standalone_start",
+      "summary": "海底に明かりのついた和室がある。"
+    },
+    {
+      "id": "turn",
+      "title": "畳1枚の海",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-24_平たい海の底",
+      "entry": "turn",
+      "summary": "部屋の横幅が半歩足りない。"
+    },
+    {
+      "id": "choose",
+      "title": "水面の戸口",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-24_平たい海の底",
+      "entry": "choose",
+      "summary": "桟を握ると水面がたわむ。"
+    },
+    {
+      "id": "END_A",
+      "title": "横顔の席",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-24_平たい海の底",
+      "entry": "END_A",
+      "summary": "横から初めて部屋を眺める。"
+    },
+    {
+      "id": "END_B",
+      "title": "波紋のお迎え",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-24_平たい海の底",
+      "entry": "END_B",
+      "summary": "波の輪を通って来客が降りてくる。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "障子を横に引く",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "桟を指で弾く",
+      "style": "kenkai"
+    }
+  ]
+}

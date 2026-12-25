@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-29",
+  "title": "釣り糸の先の街 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "釣り糸の先の街",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-29_釣り糸の先の街",
+      "entry": "standalone_start",
+      "summary": "海辺の部屋で釣りが始まる。"
+    },
+    {
+      "id": "turn",
+      "title": "竿がひとりで動く",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-29_釣り糸の先の街",
+      "entry": "turn",
+      "summary": "糸の先で町が組み上がる。"
+    },
+    {
+      "id": "choose",
+      "title": "空いた手",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-29_釣り糸の先の街",
+      "entry": "choose",
+      "summary": "竿を預ける相手を選ぶ。"
+    },
+    {
+      "id": "END_A",
+      "title": "釣れなかった30分",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-29_釣り糸の先の街",
+      "entry": "END_A",
+      "summary": "時計が止まっている間に魚が通る。"
+    },
+    {
+      "id": "END_B",
+      "title": "橋の下の釣り人",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-29_釣り糸の先の街",
+      "entry": "END_B",
+      "summary": "作りかけの街で同じ魚を追う。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "自分で持って待つ",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "竿を置いて町へ入る",
+      "style": "kenkai"
+    }
+  ]
+}

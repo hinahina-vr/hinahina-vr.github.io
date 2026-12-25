@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-23",
+  "title": "階段式の試験場 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "階段式の試験場",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-23_階段式の試験場",
+      "entry": "standalone_start",
+      "summary": "上の階から次々と問題が降ってくる。"
+    },
+    {
+      "id": "turn",
+      "title": "休み時間の問題",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-23_階段式の試験場",
+      "entry": "turn",
+      "summary": "階段の途中で休み時間を試される。"
+    },
+    {
+      "id": "choose",
+      "title": "踊り場の椅子",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-23_階段式の試験場",
+      "entry": "choose",
+      "summary": "机と小さな椅子が並ぶ。"
+    },
+    {
+      "id": "END_A",
+      "title": "答案を運ぶ階段",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-23_階段式の試験場",
+      "entry": "END_A",
+      "summary": "機械を階段に乗せてみる。"
+    },
+    {
+      "id": "END_B",
+      "title": "休憩の合格点",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-23_階段式の試験場",
+      "entry": "END_B",
+      "summary": "廊下で先生と一緒に休む。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "階段の向きを替える",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "椅子に腰かける",
+      "style": "kenkai"
+    }
+  ]
+}

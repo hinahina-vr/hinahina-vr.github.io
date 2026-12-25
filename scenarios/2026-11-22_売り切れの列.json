@@ -1,0 +1,128 @@
+{
+  "id": "2026-11-22_売り切れの列",
+  "title": "売り切れの列",
+  "date": "2026-11-22",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "売り切れの列",
+    "turn": "空の丼を持つ客",
+    "choose": "札の裏側",
+    "END_A": "最後尾の朝飯",
+    "END_B": "札を外す日"
+  },
+  "mapSummaries": {
+    "standalone_start": "空の棚の前で客が待っている。",
+    "turn": "並ぶほど丼が軽くなる。",
+    "choose": "札を持った店員が俺に順番を譲る。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "店の中に長い列ができていた。先頭にあるのは何も載っていない棚だ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "ここ、何が買えるんだろ。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "ないものだろうな。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "みんな空の丼を持っていた。1歩進むと、ひと口ずつ丼が軽くなるという。俺の手にはもう糸底しか残っていない。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "最後の札を持った店員がどうぞと俺に場所を譲った。棚のむこうから、たまねぎの甘いにおいがする。"
+    },
+    {
+      "choices": [
+        {
+          "text": "列の最後まで歩く",
+          "goto": "END_A"
+        },
+        {
+          "text": "値札を裏返す",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "最後尾のおばちゃんが、鍋のふたで器用に卵を割っていた。列が長くなりすぎて、待ってるうちに朝飯の時間になったらしい。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "その丼、どうしたんですか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "まだいっぺんも進んでないからね、と、おばちゃんが俺にご飯をよそってくれた。\n── END：最後尾の朝飯"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "札の裏には俺の名前があった。外したら、空の棚に小さな声がずらっと並んだ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "もういい？　もういい？　って言ってる。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "俺、こんなに来てたのか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "いちばん奥から、まあ食ってけよ、と俺の声がした。\n── END：札を外す日"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

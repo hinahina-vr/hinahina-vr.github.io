@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-30",
+  "title": "増えすぎた椅子 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "増えすぎた椅子",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-30_増えすぎた椅子",
+      "entry": "standalone_start",
+      "summary": "紙人形が食卓の椅子を埋めていく。"
+    },
+    {
+      "id": "turn",
+      "title": "折り目の親子",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-30_増えすぎた椅子",
+      "entry": "turn",
+      "summary": "隣の人形が大きなはさみを持つ。"
+    },
+    {
+      "id": "choose",
+      "title": "はみ出した席",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-30_増えすぎた椅子",
+      "entry": "choose",
+      "summary": "家から椅子があふれる。"
+    },
+    {
+      "id": "END_A",
+      "title": "つながった行方",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-30_増えすぎた椅子",
+      "entry": "END_A",
+      "summary": "紙の輪が家を囲む。"
+    },
+    {
+      "id": "END_B",
+      "title": "食卓のはしっこ",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-30_増えすぎた椅子",
+      "entry": "END_B",
+      "summary": "椅子を増やす係が食事に加わる。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "人形の手をつなぐ",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "機械を食卓に誘う",
+      "style": "kenkai"
+    }
+  ]
+}

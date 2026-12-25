@@ -412,9 +412,13 @@ export async function resolveMainDiaryFile({ date, file }) {
 export function renderDailyContextBlock(normalized) {
   const swarmLines = normalized.sources.swarm.status === "error"
     ? [`- 取得できず: ${clipText(normalized.sources.swarm.note || "不明なエラー", 120)}`]
+    : normalized.sources.swarm.status === "skipped"
+    ? ["- 未確認（履歴の取得をスキップ）"]
     : normalized.sources.swarm.items.length > 0
     ? normalized.sources.swarm.items.flatMap((item) => {
-      const details = [formatTimeInTimeZone(item.checkedInAt, normalized.timezone)];
+      const details = [item.checkedInAt == null && item.relativeDate
+        ? item.relativeDate
+        : formatTimeInTimeZone(item.checkedInAt, normalized.timezone)];
       if (item.venueArea) details.push(item.venueArea);
       if (item.venueName) details.push(`\`${escapeInlineCode(item.venueName)}\``);
       const line = `- ${details.join(" ")}`;

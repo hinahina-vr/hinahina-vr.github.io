@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-17",
+  "title": "最後の1部 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "最後の1部",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-17_最後の1部",
+      "entry": "standalone_start",
+      "summary": "閉場後の机に見本誌が残っている。"
+    },
+    {
+      "id": "turn",
+      "title": "手の中の机",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-17_最後の1部",
+      "entry": "turn",
+      "summary": "画面の中でも客が本を開く。"
+    },
+    {
+      "id": "choose",
+      "title": "折れた角",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-17_最後の1部",
+      "entry": "choose",
+      "summary": "見せたいページに折り目がつく。"
+    },
+    {
+      "id": "END_A",
+      "title": "奥付にふたり",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-17_最後の1部",
+      "entry": "END_A",
+      "summary": "隣の客から描き足した絵をもらう。"
+    },
+    {
+      "id": "END_B",
+      "title": "見本の町",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-17_最後の1部",
+      "entry": "END_B",
+      "summary": "紙の町の次の即売会に出会う。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "最後のページを見せる",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "折れた角を起こす",
+      "style": "kenkai"
+    }
+  ]
+}

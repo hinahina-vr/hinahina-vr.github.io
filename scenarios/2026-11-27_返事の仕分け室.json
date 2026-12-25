@@ -1,0 +1,128 @@
+{
+  "id": "2026-11-27_返事の仕分け室",
+  "title": "返事の仕分け室",
+  "date": "2026-11-27",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "返事の仕分け室",
+    "turn": "余った22通",
+    "choose": "小走りの足音",
+    "END_A": "あとから届く封筒",
+    "END_B": "名前のない係"
+  },
+  "mapSummaries": {
+    "standalone_start": "仕分け台を小さな封筒が流れる。",
+    "turn": "22通だけ宛先が違う。",
+    "choose": "仕分け台の下に誰かいる。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "細長い部屋の端から封筒が流れてきた。200個の箱に2通ずつ入れても、まだひと山残っている。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "それ、行き先がちょっと違うよ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "残りの22通の表には、帰りかけのおにいちゃん、とだけあった。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "住所じゃないじゃん。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "仕分け台の下から、ぱたぱたと誰かが走ってくる。封筒がいっせいに立ち上がった。"
+    },
+    {
+      "choices": [
+        {
+          "text": "22通のあとを追う",
+          "goto": "END_A"
+        },
+        {
+          "text": "台の下に潜る",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "出口へ向かうたび、うしろから封筒が1通ずつ俺のポケットへ飛び込んできた。最後の1通がちっとも来ない。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "今ここにいたら届かないよ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺は片足だけ外へ出した。あっ、と小さな声がして、背中があたたかくなった。\n── END：あとから届く封筒"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "小さな机がずらっと並んで、たくさんの手が封筒の角を指で丸めていた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "これ、どうして。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "ポケットに引っかかっちゃうでしょ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺も空いていた椅子に座った。最初の1通を丸くするのに、ずいぶん時間がかかった。\n── END：名前のない係"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "2026-11-16_席を立つまで",
+  "title": "席を立つまで",
+  "date": "2026-11-16",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "席を立つまで",
+    "turn": "引き継ぎの相手",
+    "choose": "赤い鉛筆",
+    "END_A": "次の操縦士",
+    "END_B": "見上げた窓"
+  },
+  "mapSummaries": {
+    "standalone_start": "操縦席の横に小さな机がついている。",
+    "turn": "交代の人がいつまでも降りてこない。",
+    "choose": "鉛筆を使うか席を譲るか。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "操縦席に座ると、横から小さな机がせり出してきた。上には赤鉛筆。窓の外には俺の親指くらいの街がある。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "交代の時間です。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "上の階から誰かが降りてきた。足音は階段の途中で止まり、紙をめくる音が延々と続く。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "おい、代わってくれ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "上の人も今ちょっと気になるところがあるって。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "机の真ん中に小さな穴が開いていた。下の階のやつがこっちを見上げている。鉛筆の先が、穴にちょうど入った。"
+    },
+    {
+      "choices": [
+        {
+          "text": "鉛筆で丸をつける",
+          "goto": "END_A"
+        },
+        {
+          "text": "操縦席を上に送る",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "街のはずれの空き地に、赤い丸をつけた。階段の足音が急に速くなり、次の俺が席に飛び込んだ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "地面まで降りてきたら、そこはさっきの赤い丸の中だった。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "やっと降り場ができたね。\n── END：次の操縦士"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "背もたれを押したら椅子が上へ飛んでいった。机の穴から外をのぞく。ずっと下にいた俺はとっくに操縦席を離れていた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "あいつ何してるんだ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "空き地でお弁当食べてる。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺は階段を、初めて下に向かって駆け降りた。\n── END：見上げた窓"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

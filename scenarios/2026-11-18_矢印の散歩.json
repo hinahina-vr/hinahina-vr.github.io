@@ -1,0 +1,128 @@
+{
+  "id": "2026-11-18_矢印の散歩",
+  "title": "矢印の散歩",
+  "date": "2026-11-18",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "矢印の散歩",
+    "turn": "窓から窓へ",
+    "choose": "寄り道の角",
+    "END_A": "下から2番目",
+    "END_B": "斜めに抜ける道"
+  },
+  "mapSummaries": {
+    "standalone_start": "白い矢印が散歩に出る。",
+    "turn": "消えた窓の中から話し声がする。",
+    "choose": "分かれ道に小さな三角がある。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "画面の白い矢印が首輪をくわえて俺のところへ来た。久しぶりに散歩に連れていけという。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "いいぞ。今日は右上までな。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ひなひなが窓から身を乗り出した。そっちへ行こうとしたとたん窓が消え、遠くの別の窓から声がした。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "まっすぐ、おいでー。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "角で矢印が立ち止まった。三角形の標識の下から、細長い階段が伸びてきた。"
+    },
+    {
+      "choices": [
+        {
+          "text": "下の窓に入る",
+          "goto": "END_A"
+        },
+        {
+          "text": "斜めに突っ切る",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "下から2番目の窓で職人が角をひとつずつ削っていた。曲がると先が見たくなるぐらいの丸さを出すんだそうだ。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "うちのやつ、ここから動かんのですけど。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "職人は黙って角をもう少し削った。俺まで動けなくなった。\n── END：下から2番目"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "斜めに走ると階段が消えた。俺は元の部屋にひとりで立っていた。首輪をくわえた矢印が、俺を置いてあちこちの窓を飛び回っている。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "あれ、何してるの。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "散歩の見物。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ひなひなが椅子を持ってきた。ふたりで矢印が帰ってくるまで見ていた。\n── END：斜めに抜ける道"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

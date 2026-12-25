@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-15",
+  "title": "先に曲がる影 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "先に曲がる影",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-15_先に曲がる影",
+      "entry": "standalone_start",
+      "summary": "幕の手前で影が支度する。"
+    },
+    {
+      "id": "turn",
+      "title": "肘の楽屋",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-15_先に曲がる影",
+      "entry": "turn",
+      "summary": "腕の影だけが出番を拒んでいる。"
+    },
+    {
+      "id": "choose",
+      "title": "影の注文",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-15_先に曲がる影",
+      "entry": "choose",
+      "summary": "俺が相手役を務める。"
+    },
+    {
+      "id": "END_A",
+      "title": "役者の顔",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-15_先に曲がる影",
+      "entry": "END_A",
+      "summary": "相手の表情を見ている間に芝居が終わる。"
+    },
+    {
+      "id": "END_B",
+      "title": "拍手の順番",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-15_先に曲がる影",
+      "entry": "END_B",
+      "summary": "影が拍手の使い方を教える。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "耳をつまんでみる",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "両手を広げて待つ",
+      "style": "kenkai"
+    }
+  ]
+}

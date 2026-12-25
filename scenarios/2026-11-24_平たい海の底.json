@@ -1,0 +1,124 @@
+{
+  "id": "2026-11-24_平たい海の底",
+  "title": "平たい海の底",
+  "date": "2026-11-24",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "平たい海の底",
+    "turn": "畳1枚の海",
+    "choose": "水面の戸口",
+    "END_A": "横顔の席",
+    "END_B": "波紋のお迎え"
+  },
+  "mapSummaries": {
+    "standalone_start": "海底に明かりのついた和室がある。",
+    "turn": "部屋の横幅が半歩足りない。",
+    "choose": "桟を握ると水面がたわむ。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "海の底にひと部屋だけ明かりがついていた。障子の向こうを魚が横切り、その向こうでひなひながみかんをむいている。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "入れば？"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "敷居をまたごうとしたら、横から見た部屋は紙みたいに薄かった。俺の足の置き場が半歩だけ足りない。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "そこ、もうちょっと詰められる？"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "桟をつかむと、はるか頭の上で水面が揺れた。指の先の小さな振動が海じゅうに伝わっている。"
+    },
+    {
+      "choices": [
+        {
+          "text": "障子を横に引く",
+          "goto": "END_A"
+        },
+        {
+          "text": "桟を指で弾く",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "開けた幅だけ床が奥へ伸びた。初めて見たひなひなの横顔は、みかんを口いっぱいに頬張っている。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "見るなら先に言ってよ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺の分の房が、皿にひとつずつ並んでいた。\n── END：横顔の席"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "水面に白い輪が広がった。輪の真ん中から誰かの踵が見えた。続いて膝、手に下げた大きな風呂敷。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "みんな、目印見つけたんだ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "届いた風呂敷をほどくと、人数分の、まだ乾いた座布団が入っていた。\n── END：波紋のお迎え"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

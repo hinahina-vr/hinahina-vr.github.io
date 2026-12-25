@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-01",
+  "title": "新里の内海 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "新里の内海",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-01_新里の内海",
+      "entry": "standalone_start",
+      "summary": "緑の瓶に描かれた帆船が動く。"
+    },
+    {
+      "id": "turn",
+      "title": "船が岸を離れる",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-01_新里の内海",
+      "entry": "turn",
+      "summary": "小さな船が新里の瓶の中へ移る。"
+    },
+    {
+      "id": "choose",
+      "title": "最後の寄港地",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-01_新里の内海",
+      "entry": "choose",
+      "summary": "港を作るか、停泊中の船に乗るか。"
+    },
+    {
+      "id": "END_A",
+      "title": "片袖の船長",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-01_新里の内海",
+      "entry": "END_A",
+      "summary": "上着の袖を渡すと港に人が集まる。"
+    },
+    {
+      "id": "END_B",
+      "title": "水位は変わらず",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-01_新里の内海",
+      "entry": "END_B",
+      "summary": "船は瓶の内側を進み、知らない客の顔が見える。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "上着の袖を岸に渡す",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "船の甲板に飛び降りる",
+      "style": "kenkai"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "date": "2026-10-30",
+  "title": "赤いマットの待ち合わせ A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "赤いマットの待ち合わせ",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-10-30_赤いマットの待ち合わせ",
+      "entry": "standalone_start",
+      "summary": "夜の酒屋の向かいで、箱ドットのワディーから待ち合わせの連絡が届く。"
+    },
+    {
+      "id": "turn",
+      "title": "もうひとりの到着",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-10-30_赤いマットの待ち合わせ",
+      "entry": "turn",
+      "summary": "赤いマットの上で、四角い自分が辺りを見回す。"
+    },
+    {
+      "id": "choose",
+      "title": "目の前の俺",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-10-30_赤いマットの待ち合わせ",
+      "entry": "choose",
+      "summary": "手を振って合図するか、届いたばかりの写真を開くか。"
+    },
+    {
+      "id": "END_A",
+      "title": "画面の外の待ち人",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-10-30_赤いマットの待ち合わせ",
+      "entry": "END_A",
+      "summary": "手の振り方を合わせたら街じゅうが迎えに来た。"
+    },
+    {
+      "id": "END_B",
+      "title": "待ち合わせは手のひらで",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-10-30_赤いマットの待ち合わせ",
+      "entry": "END_B",
+      "summary": "写真の外をたどっていた俺たちは、同じ手の上に座る。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "こちらから手を振る",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "向こうから届いた写真を開く",
+      "style": "kenkai"
+    }
+  ]
+}

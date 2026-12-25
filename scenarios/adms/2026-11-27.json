@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-27",
+  "title": "返事の仕分け室 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "返事の仕分け室",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-27_返事の仕分け室",
+      "entry": "standalone_start",
+      "summary": "仕分け台を小さな封筒が流れる。"
+    },
+    {
+      "id": "turn",
+      "title": "余った22通",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-27_返事の仕分け室",
+      "entry": "turn",
+      "summary": "22通だけ宛先が違う。"
+    },
+    {
+      "id": "choose",
+      "title": "小走りの足音",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-27_返事の仕分け室",
+      "entry": "choose",
+      "summary": "仕分け台の下に誰かいる。"
+    },
+    {
+      "id": "END_A",
+      "title": "あとから届く封筒",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-27_返事の仕分け室",
+      "entry": "END_A",
+      "summary": "遠回りした手紙を引き受ける。"
+    },
+    {
+      "id": "END_B",
+      "title": "名前のない係",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-27_返事の仕分け室",
+      "entry": "END_B",
+      "summary": "裏方の仕事をひとつ覚える。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "22通のあとを追う",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "台の下に潜る",
+      "style": "kenkai"
+    }
+  ]
+}

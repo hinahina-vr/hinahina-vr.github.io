@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-14",
+  "title": "泡のむこうの相棒 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "泡のむこうの相棒",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-14_泡のむこうの相棒",
+      "entry": "standalone_start",
+      "summary": "海の中に待ち合わせの椅子がふたつ。"
+    },
+    {
+      "id": "turn",
+      "title": "同じ岩の下",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-14_泡のむこうの相棒",
+      "entry": "turn",
+      "summary": "隣から伸びた指が岩陰を示す。"
+    },
+    {
+      "id": "choose",
+      "title": "銀色の目印",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-14_泡のむこうの相棒",
+      "entry": "choose",
+      "summary": "泡と岩陰を見比べる。"
+    },
+    {
+      "id": "END_A",
+      "title": "大きな小魚",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-14_泡のむこうの相棒",
+      "entry": "END_A",
+      "summary": "ふたりの魚の大きさが違う理由。"
+    },
+    {
+      "id": "END_B",
+      "title": "空の待合室",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-14_泡のむこうの相棒",
+      "entry": "END_B",
+      "summary": "泡の中で陸の約束をする。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "岩の下をのぞく",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "大きい泡に顔を入れる",
+      "style": "kenkai"
+    }
+  ]
+}

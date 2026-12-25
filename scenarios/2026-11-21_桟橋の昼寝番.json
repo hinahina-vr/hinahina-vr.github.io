@@ -1,0 +1,128 @@
+{
+  "id": "2026-11-21_桟橋の昼寝番",
+  "title": "桟橋の昼寝番",
+  "date": "2026-11-21",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "桟橋の昼寝番",
+    "turn": "ひとりで揺れる網",
+    "choose": "飲み頃の合図",
+    "END_A": "遠いほうの岸",
+    "END_B": "木陰の配達人"
+  },
+  "mapSummaries": {
+    "standalone_start": "海辺の昼寝を見張る係に就く。",
+    "turn": "空のハンモックに風が乗る。",
+    "choose": "ピンク色の飲み物を運ぼうとする。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "白いハンモックには誰もいなかった。俺の胸に昼寝番という名札がついている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "何時までやればいいんだ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "誰かが起きるまで。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "木陰で、網の真ん中がふっとへこんだ。風が1人分そこに乗ったらしい。桟橋の先の小さな鈴が鳴った。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "テーブルにピンクのグラスがある。中の氷が鈴とまったく同じ音を立てた。"
+    },
+    {
+      "choices": [
+        {
+          "text": "桟橋の先へ行く",
+          "goto": "END_A"
+        },
+        {
+          "text": "丸いテーブルを寄せる",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "桟橋から見ると、網の中に男がひとり寝ていた。片方の靴下がずり落ちかけているところまで俺に似ている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "あいつ起こしたら仕事終わりか。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "起こしたらね。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺は鈴の舌をハンカチでくるんで、桟橋に足を投げ出した。\n── END：遠いほうの岸"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "テーブルを指の幅ほど動かしたら、ストローが空のほうへすっと傾いた。風が飲んでいる。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "何の味だ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "返事の代わりに桃のにおいのする風が吹いた。空っぽになったグラスに名札が落ちてきた。今度は風が、俺のために網を少し持ち上げた。\n── END：木陰の配達人"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "date": "2026-10-31",
+  "title": "湯気の出る看板 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "湯気の出る看板",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-10-31_湯気の出る看板",
+      "entry": "standalone_start",
+      "summary": "那覇の店先で看板から出る湯気を追う。"
+    },
+    {
+      "id": "turn",
+      "title": "絵の具の匂いがしない",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-10-31_湯気の出る看板",
+      "entry": "turn",
+      "summary": "湯気の先で絵の中の自分がねぎを刻んでいる。"
+    },
+    {
+      "id": "choose",
+      "title": "看板の裏口",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-10-31_湯気の出る看板",
+      "entry": "choose",
+      "summary": "客になるか、厨房に手を貸すか。"
+    },
+    {
+      "id": "END_A",
+      "title": "夜食は2人前",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-10-31_湯気の出る看板",
+      "entry": "END_A",
+      "summary": "絵の丼をすすると絵描きも箸を取る。"
+    },
+    {
+      "id": "END_B",
+      "title": "のれんのこちら側",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-10-31_湯気の出る看板",
+      "entry": "END_B",
+      "summary": "厨房に入ると通りの人まで描くことになる。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "丼を受け取る",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "ねぎを刻むのを手伝う",
+      "style": "kenkai"
+    }
+  ]
+}

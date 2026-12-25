@@ -1,0 +1,132 @@
+{
+  "id": "2026-11-15_先に曲がる影",
+  "title": "先に曲がる影",
+  "date": "2026-11-15",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "先に曲がる影",
+    "turn": "肘の楽屋",
+    "choose": "影の注文",
+    "END_A": "役者の顔",
+    "END_B": "拍手の順番"
+  },
+  "mapSummaries": {
+    "standalone_start": "幕の手前で影が支度する。",
+    "turn": "腕の影だけが出番を拒んでいる。",
+    "choose": "俺が相手役を務める。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "幕の下から長い腕の影が出てきた。俺が挨拶しようと手を上げるより先に、影が折れてお辞儀した。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "まだ俺なんにもしてないぞ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "舞台の袖で、ひじの影が出番の紙を丸めていた。赤鉛筆で普通に、とだけ書いてある。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "これだけじゃやりにくいって。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "幕が上がりかけた。俺が相手をするまでひじは動かないという。客席の子供が背伸びしている。"
+    },
+    {
+      "choices": [
+        {
+          "text": "耳をつまんでみる",
+          "goto": "END_A"
+        },
+        {
+          "text": "両手を広げて待つ",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "影が俺の耳にそっと触れた。くすぐったい。笑ったら、幕の上に俺の大笑いしている顔が映った。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "それでひじ、どこ通った？"
+    },
+    {
+      "speaker": "waddy",
+      "text": "しまった。もう1回頼む。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "幕のむこうから、明日の切符が1枚出てきた。\n── END：役者の顔"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "影のほうが先に手を打った。俺も追いかけて手を打つ。半拍ずつずれるのが面白くなって、客席まで混ざってきた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "あ、今ひじ見た？"
+    },
+    {
+      "speaker": "waddy",
+      "text": "こいつか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺の腕の下で、小さな影が両手を広げて拍手を浴びていた。\n── END：拍手の順番"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

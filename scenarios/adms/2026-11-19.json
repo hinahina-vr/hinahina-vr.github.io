@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-19",
+  "title": "シャッターの向こう側 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "シャッターの向こう側",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-19_シャッターの向こう側",
+      "entry": "standalone_start",
+      "summary": "舞台の上の人形がこちらを見ている。"
+    },
+    {
+      "id": "turn",
+      "title": "椅子の上の人形",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-19_シャッターの向こう側",
+      "entry": "turn",
+      "summary": "カメラを向けると人形の手が止まる。"
+    },
+    {
+      "id": "choose",
+      "title": "撮られる前",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-19_シャッターの向こう側",
+      "entry": "choose",
+      "summary": "役目を入れ替えてみる。"
+    },
+    {
+      "id": "END_A",
+      "title": "遅れてきた手",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-19_シャッターの向こう側",
+      "entry": "END_A",
+      "summary": "撮らなかった動作が1枚に映る。"
+    },
+    {
+      "id": "END_B",
+      "title": "ちいさな写真展",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-19_シャッターの向こう側",
+      "entry": "END_B",
+      "summary": "人形が集めた俺の姿を見る。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "レンズから目を離す",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "人形にカメラを渡す",
+      "style": "kenkai"
+    }
+  ]
+}

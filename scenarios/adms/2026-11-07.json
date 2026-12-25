@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-07",
+  "title": "そろそろ商店 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "そろそろ商店",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-07_そろそろ商店",
+      "entry": "standalone_start",
+      "summary": "買いたいものの名前だけを預かる店。"
+    },
+    {
+      "id": "turn",
+      "title": "迷っている間の勘定",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-07_そろそろ商店",
+      "entry": "turn",
+      "summary": "長い紙の裏にも文字が書いてある。"
+    },
+    {
+      "id": "choose",
+      "title": "品物の代わりに",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-07_そろそろ商店",
+      "entry": "choose",
+      "summary": "引き出しの奥と紙の裏、どちらを調べるか。"
+    },
+    {
+      "id": "END_A",
+      "title": "明日からの取り置き",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-07_そろそろ商店",
+      "entry": "END_A",
+      "summary": "昔の自分から預かった空欄を手渡す。"
+    },
+    {
+      "id": "END_B",
+      "title": "機械のほしいもの",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-07_そろそろ商店",
+      "entry": "END_B",
+      "summary": "紙の裏に並んだ機械の希望を聞く。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "引き出しを奥まで開ける",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "紙を裏返して読む",
+      "style": "kenkai"
+    }
+  ]
+}

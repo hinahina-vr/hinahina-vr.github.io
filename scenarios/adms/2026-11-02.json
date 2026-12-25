@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-02",
+  "title": "窓のスタートボタン A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "窓のスタートボタン",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-02_窓のスタートボタン",
+      "entry": "standalone_start",
+      "summary": "空の色が変わると机のカップが鳴る。"
+    },
+    {
+      "id": "turn",
+      "title": "鹿の席から",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-02_窓のスタートボタン",
+      "entry": "turn",
+      "summary": "鹿の小さな角が開始位置を示す。"
+    },
+    {
+      "id": "choose",
+      "title": "どちらを始める",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-02_窓のスタートボタン",
+      "entry": "choose",
+      "summary": "窓とパソコンのどちらかに触れる。"
+    },
+    {
+      "id": "END_A",
+      "title": "青いビルの最上階",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-02_窓のスタートボタン",
+      "entry": "END_A",
+      "summary": "青いビルから自分の部屋を見つける。"
+    },
+    {
+      "id": "END_B",
+      "title": "角のあいだの指定席",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-02_窓のスタートボタン",
+      "entry": "END_B",
+      "summary": "鹿と席を交換して思い思いに過ごす。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "窓ガラスに触る",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "鹿にマウスを渡す",
+      "style": "kenkai"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "2026-11-08_最後の試写室",
+  "title": "最後の試写室",
+  "date": "2026-11-08",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "最後の試写室",
+    "turn": "観客の注文",
+    "choose": "止めたところ",
+    "END_A": "場内は大入り",
+    "END_B": "暗転の続き"
+  },
+  "mapSummaries": {
+    "standalone_start": "俺が座るとひとりでに試写が始まる。",
+    "turn": "背後から何人もの俺が口を挟む。",
+    "choose": "客席と映写室の間で迷う。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "劇場の切符には76とだけ打ってあった。扉を開けたら、赤い椅子が1脚。座るなり画面いっぱいにでかい拳が飛んできた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "待て待て、今のもう1回。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺の後ろからも待て待て、と聞こえた。椅子の背に耳を当てる。わずかに声の若い俺が、何人も、違うことを言っている。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "前の版を作ってた人たち、みんな来てるよ。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "映写機の光の中を、細かいほこりが拳の形に集まっては崩れた。俺は立ち上がった。"
+    },
+    {
+      "choices": [
+        {
+          "text": "客席に明かりをつける",
+          "goto": "END_A"
+        },
+        {
+          "text": "映写室の小窓を開ける",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "スイッチを入れたら75人の俺がいた。みんな、俺がよけたのとおんなじ格好で固まっている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "あとの上映は任せた。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "いちばん若い俺が続きをやり始めた。拳が来る。客がよける。その次にもうひとつ、客席のほうから拳が返っていく。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺はそこで初めて笑った。\n── END：場内は大入り"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "小窓を開けたら、夜の街のど真ん中だった。光の筋が横断歩道を渡ってビルの壁に当たっている。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "ここまでお客さんいるんだ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "白い壁の前で犬を散歩させていた男が、ひょいと首を傾けた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "あいつ、今のよけたぞ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "犬もよけた。\n── END：暗転の続き"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

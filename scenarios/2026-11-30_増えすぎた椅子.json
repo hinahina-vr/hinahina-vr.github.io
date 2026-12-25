@@ -1,0 +1,132 @@
+{
+  "id": "2026-11-30_増えすぎた椅子",
+  "title": "増えすぎた椅子",
+  "date": "2026-11-30",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "増えすぎた椅子",
+    "turn": "折り目の親子",
+    "choose": "はみ出した席",
+    "END_A": "つながった行方",
+    "END_B": "食卓のはしっこ"
+  },
+  "mapSummaries": {
+    "standalone_start": "紙人形が食卓の椅子を埋めていく。",
+    "turn": "隣の人形が大きなはさみを持つ。",
+    "choose": "家から椅子があふれる。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "長い紙を折って人の形に切った。開くと手をつないだ人形がずらっと並んだ。横の機械が慌てて椅子を作り始めた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "あの子もはさみ持ってるよ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "見ていると、人形が自分と同じように紙を折り、俺よりずっと器用に小さな人形を切り出した。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "おい、そこまで教えた覚えないぞ。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "机はとうに端まで来て、椅子が玄関からはみ出した。端っこの子が片手を上げて俺を呼んでいる。"
+    },
+    {
+      "choices": [
+        {
+          "text": "人形の手をつなぐ",
+          "goto": "END_A"
+        },
+        {
+          "text": "機械を食卓に誘う",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "手をつないで庭に出た。家をぐるりと回って、先頭と最後尾が出会ったところで、ふたりとも俺の手をつかんだ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "これで全員？"
+    },
+    {
+      "speaker": "waddy",
+      "text": "あとひとり。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "小さなはさみが紙を切る音が、輪のあちこちから聞こえてきた。\n── END：つながった行方"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "機械は最後の椅子を作ると、喜んでそこへ腰かけた。俺の場所がない。隣の人形が少し横へずれた。隣の隣も、そのまた隣も。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "食卓の端に俺ひとり分の場所ができた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "いただきます。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "誰かが俺の頭にみかんの皮をのっけた。\n── END：食卓のはしっこ"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

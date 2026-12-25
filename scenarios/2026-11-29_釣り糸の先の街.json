@@ -1,0 +1,128 @@
+{
+  "id": "2026-11-29_釣り糸の先の街",
+  "title": "釣り糸の先の街",
+  "date": "2026-11-29",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "釣り糸の先の街",
+    "turn": "竿がひとりで動く",
+    "choose": "空いた手",
+    "END_A": "釣れなかった30分",
+    "END_B": "橋の下の釣り人"
+  },
+  "mapSummaries": {
+    "standalone_start": "海辺の部屋で釣りが始まる。",
+    "turn": "糸の先で町が組み上がる。",
+    "choose": "竿を預ける相手を選ぶ。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "机の上のゲームパッドから釣り糸が伸びていた。糸は窓を抜け、波止場の先で海に落ちている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "もう釣りもおまえがやってくれるのか。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "竿がぐんとしなった。糸の先に橋ができ、橋のたもとに町ができた。電車が1両、海の上を走っていく。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "そろそろ代わる？"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "手の中に竿が収まった。そのまま置いても倒れそうにない。町には小さい赤い釣具屋ができている。"
+    },
+    {
+      "choices": [
+        {
+          "text": "自分で持って待つ",
+          "goto": "END_A"
+        },
+        {
+          "text": "竿を置いて町へ入る",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "浮きの下を銀色の影が通った。俺は息を止めた。通り過ぎた。もう1匹通った。今度は向こうが立ち止まった。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "あれ、30分前から時計動いてないね。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "いいよ。そのあたりから面白くなってきたところだ。\n── END：釣れなかった30分"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "橋の下でひなひなが糸を垂れていた。空のずっと高いところ、俺の部屋の窓が見える。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "あいつ何釣ってんだろ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "わたしたちかもよ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺たちは浮きの下で、いっせいに息を止めた。\n── END：橋の下の釣り人"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

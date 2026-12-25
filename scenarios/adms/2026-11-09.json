@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-09",
+  "title": "開かない製麺所 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "開かない製麺所",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-09_開かない製麺所",
+      "entry": "standalone_start",
+      "summary": "工事中の店から湯気だけが出ている。"
+    },
+    {
+      "id": "turn",
+      "title": "気の長い品書き",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-09_開かない製麺所",
+      "entry": "turn",
+      "summary": "開店時刻の欄に俺の筆跡がある。"
+    },
+    {
+      "id": "choose",
+      "title": "裏口の細い線",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-09_開かない製麺所",
+      "entry": "choose",
+      "summary": "裏口で麺の端を見つける。"
+    },
+    {
+      "id": "END_A",
+      "title": "釜揚げの行き先",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-09_開かない製麺所",
+      "entry": "END_A",
+      "summary": "長い麺が懐かしい店へ届く。"
+    },
+    {
+      "id": "END_B",
+      "title": "暖簾を出す係",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-09_開かない製麺所",
+      "entry": "END_B",
+      "summary": "最初の客が暖簾を引き受ける。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "麺をたぐってみる",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "丼で扉をノックする",
+      "style": "kenkai"
+    }
+  ]
+}

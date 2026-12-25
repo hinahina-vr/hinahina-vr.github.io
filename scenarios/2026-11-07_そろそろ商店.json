@@ -1,0 +1,140 @@
+{
+  "id": "2026-11-07_そろそろ商店",
+  "title": "そろそろ商店",
+  "date": "2026-11-07",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "そろそろ商店",
+    "turn": "迷っている間の勘定",
+    "choose": "品物の代わりに",
+    "END_A": "明日からの取り置き",
+    "END_B": "機械のほしいもの"
+  },
+  "mapSummaries": {
+    "standalone_start": "買いたいものの名前だけを預かる店。",
+    "turn": "長い紙の裏にも文字が書いてある。",
+    "choose": "引き出しの奥と紙の裏、どちらを調べるか。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "そろそろ商店の店員は、机の上の小さな引き出しだった。俺が買おうかなあと言うたびに、細長い紙が少しずつ出てくる。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "ここさ、品物は売ってないんだって。欲しい物の名前を預かるお店。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "よくつぶれないな。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "機械が俺の足元まで紙を繰り出した。先端を拾うと、1番古い日付のところに俺の小さい頃の字が並んでいた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "ねえ、裏側にもなんか書いてある。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "紙をつまんだまま引くと、引き出しがすこし開いた。中でごとごとと、小さなものが転がる音がする。"
+    },
+    {
+      "choices": [
+        {
+          "text": "引き出しを奥まで開ける",
+          "goto": "END_A"
+        },
+        {
+          "text": "紙を裏返して読む",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "引き出しには鉛筆が1本。短くなって、先に小さな歯形がついている。底には、何も書いていない申込用紙があった。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "ああ、これ。誕生日の前に、何にするか決めきれなかったやつだ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "お取り置き、延長でいいですか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺は鉛筆を耳に挟んだ。外で小さな俺が待っていた。まだ決めなくていいぞ。そう言うと、あいつは走って玩具屋に入っていった。\n── END：明日からの取り置き"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "裏の字はきちょうめんだった。引き出しの油。机の脚の下に敷くフェルト。窓の外が見えるぐらいの高さの台。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "これ、全部おまえのか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "機械が紙を少しだけ引っ込めた。俺は両手で小さな引き出しを持ち上げて窓辺に載せた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "あ、また出てきた。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "手のひらに出てきた新しい紙の裏には、双眼鏡、とあった。\n── END：機械のほしいもの"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

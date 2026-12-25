@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-16",
+  "title": "席を立つまで A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "席を立つまで",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-16_席を立つまで",
+      "entry": "standalone_start",
+      "summary": "操縦席の横に小さな机がついている。"
+    },
+    {
+      "id": "turn",
+      "title": "引き継ぎの相手",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-16_席を立つまで",
+      "entry": "turn",
+      "summary": "交代の人がいつまでも降りてこない。"
+    },
+    {
+      "id": "choose",
+      "title": "赤い鉛筆",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-16_席を立つまで",
+      "entry": "choose",
+      "summary": "鉛筆を使うか席を譲るか。"
+    },
+    {
+      "id": "END_A",
+      "title": "次の操縦士",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-16_席を立つまで",
+      "entry": "END_A",
+      "summary": "操縦席から降りて赤い丸を見る。"
+    },
+    {
+      "id": "END_B",
+      "title": "見上げた窓",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-16_席を立つまで",
+      "entry": "END_B",
+      "summary": "窓を開けると違う席が見える。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "鉛筆で丸をつける",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "操縦席を上に送る",
+      "style": "kenkai"
+    }
+  ]
+}

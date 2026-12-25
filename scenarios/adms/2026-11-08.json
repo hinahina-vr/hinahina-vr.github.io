@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-08",
+  "title": "最後の試写室 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "最後の試写室",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-08_最後の試写室",
+      "entry": "standalone_start",
+      "summary": "俺が座るとひとりでに試写が始まる。"
+    },
+    {
+      "id": "turn",
+      "title": "観客の注文",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-08_最後の試写室",
+      "entry": "turn",
+      "summary": "背後から何人もの俺が口を挟む。"
+    },
+    {
+      "id": "choose",
+      "title": "止めたところ",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-08_最後の試写室",
+      "entry": "choose",
+      "summary": "客席と映写室の間で迷う。"
+    },
+    {
+      "id": "END_A",
+      "title": "場内は大入り",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-08_最後の試写室",
+      "entry": "END_A",
+      "summary": "客に続きを任せて初めて笑う。"
+    },
+    {
+      "id": "END_B",
+      "title": "暗転の続き",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-08_最後の試写室",
+      "entry": "END_B",
+      "summary": "映写機の穴から外へ出る。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "客席に明かりをつける",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "映写室の小窓を開ける",
+      "style": "kenkai"
+    }
+  ]
+}

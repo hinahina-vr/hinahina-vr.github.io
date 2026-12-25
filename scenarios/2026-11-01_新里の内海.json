@@ -1,0 +1,140 @@
+{
+  "id": "2026-11-01_新里の内海",
+  "title": "新里の内海",
+  "date": "2026-11-01",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "新里の内海",
+    "turn": "船が岸を離れる",
+    "choose": "最後の寄港地",
+    "END_A": "片袖の船長",
+    "END_B": "水位は変わらず"
+  },
+  "mapSummaries": {
+    "standalone_start": "緑の瓶に描かれた帆船が動く。",
+    "turn": "小さな船が新里の瓶の中へ移る。",
+    "choose": "港を作るか、停泊中の船に乗るか。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "黄色いラベルの帆がふくらんだ。船の先が少しずつ、紙から剥がれてくる。赤い制服のおじさんが旗を上げた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "あ、出るんだ。あれ、毎週日曜に出るの？"
+    },
+    {
+      "speaker": "waddy",
+      "text": "知らん。帆を張ったまま、ずいぶん長いこと停まってたぞ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "船が緑のガラスの縁をすべって、隣の瓶へ渡った。底の琥珀色のところに、ちょうど船が浮かぶだけの深さがあった。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "きれい。あっ、船長が手ぇ振ってる。片っぽだけ上着着て。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "船長は袖を通さずにいるほうの腕で、こっちへ来いとしきりに合図している。"
+    },
+    {
+      "choices": [
+        {
+          "text": "上着の袖を岸に渡す",
+          "goto": "END_A"
+        },
+        {
+          "text": "船の甲板に飛び降りる",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺も上着を片袖脱いだ。だらんと垂れたほうを船の舳先に結びつけると、小さな人たちが1人ずつ、こっちへ渡ってきた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "新里さんは、もう降りました？"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "まだみたい。船長さん、さっきからあそこの階段のとこで、ずっと話してる。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "見覚えのある後頭部だ。俺は結び目を少しだけきつくした。腕がちょっと重い。まあ、もうしばらくこうしていよう。\n── END：片袖の船長"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "甲板は瓶の縁より広かった。どこまで行っても岸の白い崖が切れない。よく見ると、外から貼ってあるラベルの裏側だ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "そろそろあの切れ目が来るよ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "細長い透明なところを通るたび、外で誰かがこっちをのぞき込む。大きな目が、ずいぶんうれしそうに細くなった。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "おーい、まだあるぞう。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺の声で、俺の目が笑った。\n── END：水位は変わらず"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

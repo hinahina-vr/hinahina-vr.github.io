@@ -1,0 +1,144 @@
+{
+  "id": "2026-10-31_湯気の出る看板",
+  "title": "湯気の出る看板",
+  "date": "2026-10-31",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "湯気の出る看板",
+    "turn": "絵の具の匂いがしない",
+    "choose": "看板の裏口",
+    "END_A": "夜食は2人前",
+    "END_B": "のれんのこちら側"
+  },
+  "mapSummaries": {
+    "standalone_start": "那覇の店先で看板から出る湯気を追う。",
+    "turn": "湯気の先で絵の中の自分がねぎを刻んでいる。",
+    "choose": "客になるか、厨房に手を貸すか。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "那覇の夜。立て看板のそばから湯気が出ている。風が吹くと、板に描いてある白い線が、するするとこっちへ来た。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "あ、ちょっとそこ持ってて。端っこのくるんとしたところ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "つまんでみたら温かかった。するするとたぐる。じきに看板の裏から、包丁がまな板を叩く音がしだした。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "看板を横からのぞく。厚さ2センチばかりのところに、俺の台所があった。四角い頭の俺が、大きなねぎを抱えて泣いている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "おい、誰だよ。こんな細かくしろって言ったの。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "それ、今、湯気持ってる人。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "絵の中の俺が、片手に丼、片手に包丁を持って、俺の顔をじっと見た。"
+    },
+    {
+      "choices": [
+        {
+          "text": "丼を受け取る",
+          "goto": "END_A"
+        },
+        {
+          "text": "ねぎを刻むのを手伝う",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "丼を受け取った。箸でそばを持ち上げると、看板の向こうで小さな箸が動いた。俺がすすると、向こうもすする。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "うまいな。ねぎ、多いけど。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "お客さん、替え玉どうします？"
+    },
+    {
+      "speaker": "narrator",
+      "text": "頼む、と返事が重なった。厨房の俺と俺は黙って半分ずつ箸で分けた。湯気だけは2人分、夜の通りへ上がった。\n── END：夜食は2人前"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "看板の横から腹をへこませて入った。中の俺がくれたのは緑の色鉛筆だ。なるほど、細く、と果てしなく線を引く。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "次、その肌色貸してくれ。お客さんが来た。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "通りに白い人型が立っている。俺の手が顔を描くたびに誰かが笑い、のれんをくぐった。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "私、目、もうちょっとたれ目がいいな。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "やれやれ。どこまで行っても注文がこまかい。\n── END：のれんのこちら側"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

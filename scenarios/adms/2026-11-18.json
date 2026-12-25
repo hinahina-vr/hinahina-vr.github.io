@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-18",
+  "title": "矢印の散歩 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "矢印の散歩",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-18_矢印の散歩",
+      "entry": "standalone_start",
+      "summary": "白い矢印が散歩に出る。"
+    },
+    {
+      "id": "turn",
+      "title": "窓から窓へ",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-18_矢印の散歩",
+      "entry": "turn",
+      "summary": "消えた窓の中から話し声がする。"
+    },
+    {
+      "id": "choose",
+      "title": "寄り道の角",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-18_矢印の散歩",
+      "entry": "choose",
+      "summary": "分かれ道に小さな三角がある。"
+    },
+    {
+      "id": "END_A",
+      "title": "下から2番目",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-18_矢印の散歩",
+      "entry": "END_A",
+      "summary": "寄り道を作っている人に会う。"
+    },
+    {
+      "id": "END_B",
+      "title": "斜めに抜ける道",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-18_矢印の散歩",
+      "entry": "END_B",
+      "summary": "最初の場所から散歩を見送る。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "下の窓に入る",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "斜めに突っ切る",
+      "style": "kenkai"
+    }
+  ]
+}

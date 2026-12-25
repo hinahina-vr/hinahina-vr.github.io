@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-28",
+  "title": "映らない椅子 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "映らない椅子",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-28_映らない椅子",
+      "entry": "standalone_start",
+      "summary": "鏡の中だけ椅子がひとつ多い。"
+    },
+    {
+      "id": "turn",
+      "title": "奥の曲がり角",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-28_映らない椅子",
+      "entry": "turn",
+      "summary": "奥の自分が椅子を押さえている。"
+    },
+    {
+      "id": "choose",
+      "title": "鏡の留め金",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-28_映らない椅子",
+      "entry": "choose",
+      "summary": "鏡を動かせることに気づく。"
+    },
+    {
+      "id": "END_A",
+      "title": "居眠りの番人",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-28_映らない椅子",
+      "entry": "END_A",
+      "summary": "奥の部屋で先に眠っていた人。"
+    },
+    {
+      "id": "END_B",
+      "title": "空席の行方",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-28_映らない椅子",
+      "entry": "END_B",
+      "summary": "椅子が現実の部屋に現れる。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "奥まで歩いていく",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "鏡をこちらに傾ける",
+      "style": "kenkai"
+    }
+  ]
+}

@@ -450,6 +450,156 @@
       "label": "Gemini 4 Argon (Medium)（Antigravity）",
       "scope": "本日記・33人のキャラクター日記・夢シナリオの執筆",
       "revisedOn": "2026-11-09"
+    },
+    "2026-10-29": {
+      "model": "gpt-6",
+      "label": "GPT-6（Codex）",
+      "scope": "本日記・33人のキャラクター日記・夢シナリオの執筆",
+      "revisedOn": "2026-12-20"
+    },
+    "2026-10-30": {
+      "model": "gpt-6",
+      "label": "GPT-6（Codex）",
+      "scope": "本日記・33人のキャラクター日記・夢シナリオの執筆",
+      "revisedOn": "2026-12-20"
+    },
+    "2026-10-31": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の書き出しと所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを使用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-01": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の書き出しと所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを使用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-02": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の書き出しと所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを使用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-03": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の書き出しと所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを使用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-07": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の書き出しと所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを使用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-08": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-09": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-11": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-14": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-15": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-16": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-17": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-18": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-19": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-21": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-22": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-23": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-24": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-25": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-27": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-28": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-29": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
+    },
+    "2026-11-30": {
+      "model": "gpt-6+gemma4-12b",
+      "label": "GPT-6（Codex）・Gemma 4 12B",
+      "scope": "GPT-6が企画、本日記、夢、住人の構成・所見、神託、編集を担当。住人の本文下書きにローカルのGemma 4 12Bを併用。",
+      "revisedOn": "2026-12-25"
     }
   }
 }

@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-21",
+  "title": "桟橋の昼寝番 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "桟橋の昼寝番",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-21_桟橋の昼寝番",
+      "entry": "standalone_start",
+      "summary": "海辺の昼寝を見張る係に就く。"
+    },
+    {
+      "id": "turn",
+      "title": "ひとりで揺れる網",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-21_桟橋の昼寝番",
+      "entry": "turn",
+      "summary": "空のハンモックに風が乗る。"
+    },
+    {
+      "id": "choose",
+      "title": "飲み頃の合図",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-21_桟橋の昼寝番",
+      "entry": "choose",
+      "summary": "ピンク色の飲み物を運ぼうとする。"
+    },
+    {
+      "id": "END_A",
+      "title": "遠いほうの岸",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-21_桟橋の昼寝番",
+      "entry": "END_A",
+      "summary": "桟橋の先から木陰を振り返る。"
+    },
+    {
+      "id": "END_B",
+      "title": "木陰の配達人",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-21_桟橋の昼寝番",
+      "entry": "END_B",
+      "summary": "飲み物を受け取った風が次の客になる。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "桟橋の先へ行く",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "丸いテーブルを寄せる",
+      "style": "kenkai"
+    }
+  ]
+}

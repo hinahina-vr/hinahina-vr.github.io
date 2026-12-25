@@ -1,0 +1,128 @@
+{
+  "id": "2026-11-19_シャッターの向こう側",
+  "title": "シャッターの向こう側",
+  "date": "2026-11-19",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "シャッターの向こう側",
+    "turn": "椅子の上の人形",
+    "choose": "撮られる前",
+    "END_A": "遅れてきた手",
+    "END_B": "ちいさな写真展"
+  },
+  "mapSummaries": {
+    "standalone_start": "舞台の上の人形がこちらを見ている。",
+    "turn": "カメラを向けると人形の手が止まる。",
+    "choose": "役目を入れ替えてみる。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "木の人形が台の上でくるくる回っていた。俺は青い上着の裾を入れたくて、カメラをほんの少し下へ向けた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "顔が切れるよ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "手を上げかけた人形が止まった。カメラを下ろすと続きを始める。上げるとまた止まる。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "照れてるのかな。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "人形が、小さな指で空中に四角を作った。その中に、どうやら俺の頭が収まっている。"
+    },
+    {
+      "choices": [
+        {
+          "text": "レンズから目を離す",
+          "goto": "END_A"
+        },
+        {
+          "text": "人形にカメラを渡す",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "目を離して手を振ってみた。遅れて人形が振り返す。撮影台の下から、紙がひらひら落ちてきた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "うわ。おんなじ顔してるねえ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "写真の中の俺と人形は、両方とも、手を上げようと肩をちょっとすくめていた。\n── END：遅れてきた手"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "人形は台を降りると、部屋の奥に俺を案内した。びっしりと小さな写真が並んでいる。目を細めてる俺。半分しゃがんでる俺。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "こんな格好、いつしたんだよ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "今。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "足元のほうで、ちいさくシャッターの音がした。\n── END：ちいさな写真展"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

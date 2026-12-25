@@ -1,0 +1,132 @@
+{
+  "id": "2026-11-09_開かない製麺所",
+  "title": "開かない製麺所",
+  "date": "2026-11-09",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "開かない製麺所",
+    "turn": "気の長い品書き",
+    "choose": "裏口の細い線",
+    "END_A": "釜揚げの行き先",
+    "END_B": "暖簾を出す係"
+  },
+  "mapSummaries": {
+    "standalone_start": "工事中の店から湯気だけが出ている。",
+    "turn": "開店時刻の欄に俺の筆跡がある。",
+    "choose": "裏口で麺の端を見つける。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "建築中の製麺所の前で、俺は空っぽの丼を抱えて立っていた。屋根はまだ半分。湯気だけは景気よく出ている。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "ねえ、開くまでここにいるつもり？"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "窓の紙に、やる気が出たら開けます、とあった。見覚えのある字だ。る、の丸がやけにでかい。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "俺かよ。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "裏口の隙間からうどんが1本出ていた。箸でつつくと、向こうで誰かが箸を鳴らした。"
+    },
+    {
+      "choices": [
+        {
+          "text": "麺をたぐってみる",
+          "goto": "END_A"
+        },
+        {
+          "text": "丼で扉をノックする",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "たぐってもたぐっても切れない。道を横切ったところで追いついた先端は、ずいぶん昔に通った店の釜の中で泳いでいた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "あれ、もう食べてる人いるよ。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "向こうから来たら、こんなに近かったのか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "店のおばちゃんが俺の丼にたっぷりねぎをのせた。\n── END：釜揚げの行き先"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "こん、こん。扉が開いて、丼の中に紺色の布が落ちてきた。広げてみると真新しい暖簾だった。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "どこに掛けるんだよ。屋根もまだだぞ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "じゃ、そっち持って。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺とひなひなの間を、腹をすかせた大工が頭を下げながら次々とくぐっていく。\n── END：暖簾を出す係"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "2026-11-28_映らない椅子",
+  "title": "映らない椅子",
+  "date": "2026-11-28",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "映らない椅子",
+    "turn": "奥の曲がり角",
+    "choose": "鏡の留め金",
+    "END_A": "居眠りの番人",
+    "END_B": "空席の行方"
+  },
+  "mapSummaries": {
+    "standalone_start": "鏡の中だけ椅子がひとつ多い。",
+    "turn": "奥の自分が椅子を押さえている。",
+    "choose": "鏡を動かせることに気づく。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "鏡の奥に黄色い椅子がずらっと並んでいた。俺のいる部屋だけ椅子がない。隣の鏡をたたいて抗議した。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "むこう、今取り込み中だって。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "曲がり角の俺が、椅子の背に両手をかけている。視線の先で、誰かがゆっくり船をこいでいた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "ずいぶん気が利くなあ、あいつ。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "上側の留め金が外れている。手をかけると指が鏡の向こうへ抜けた。"
+    },
+    {
+      "choices": [
+        {
+          "text": "奥まで歩いていく",
+          "goto": "END_A"
+        },
+        {
+          "text": "鏡をこちらに傾ける",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺が見えるところまで来たのに、あいつは一向に顔を上げない。よく見たら椅子の上でひなひなが眠っていた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "あのさ、もうひとりの私、起きそう？"
+    },
+    {
+      "speaker": "waddy",
+      "text": "代わってやるからもうちょっと寝てていいぞ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺も椅子の背を押さえた。ずっと奥から静かな寝息がした。\n── END：居眠りの番人"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "黄色い椅子が足元へ滑ってきた。座ってみると、鏡の中の全員がこっちを見ている。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "なんだよ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "そこに座ると次の人を呼べるんだって。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "みんなが少しずつ横へずれた。鏡の奥から小さな子が椅子を押して歩いてきた。\n── END：空席の行方"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

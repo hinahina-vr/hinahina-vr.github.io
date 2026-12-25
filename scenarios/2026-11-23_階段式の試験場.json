@@ -1,0 +1,124 @@
+{
+  "id": "2026-11-23_階段式の試験場",
+  "title": "階段式の試験場",
+  "date": "2026-11-23",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "階段式の試験場",
+    "turn": "休み時間の問題",
+    "choose": "踊り場の椅子",
+    "END_A": "答案を運ぶ階段",
+    "END_B": "休憩の合格点"
+  },
+  "mapSummaries": {
+    "standalone_start": "上の階から次々と問題が降ってくる。",
+    "turn": "階段の途中で休み時間を試される。",
+    "choose": "机と小さな椅子が並ぶ。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "玄関に答案用紙が積んであった。1枚解くと階段が1段伸びる。3階の窓からひなひなが顔を出した。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "もうそろそろ来てもいい時間だよ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "踊り場の黒板に、休憩を15分とるにはどうするか、とある。俺が計算を始めると、廊下の時計が動き始めた。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "椅子がひとつ。向かいに問題を作る小さな機械がいて、せっせと紙を吐いていた。"
+    },
+    {
+      "choices": [
+        {
+          "text": "階段の向きを替える",
+          "goto": "END_A"
+        },
+        {
+          "text": "椅子に腰かける",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "足元の段を手前に引いたら、上り階段が下りになった。機械が紙を抱えたまま順々に下へ運ばれていく。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "じゃああとで取りに行くからな。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "3階からひなひなが降りてくる。途中で会った機械にお茶を持たせていた。\n── END：答案を運ぶ階段"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺が座ったとたん、機械の下にも椅子が出てきた。丸い腹に赤いランプがともって、ゆっくり点滅している。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "なんか寝てるね。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "こいつにも休み時間あったのか。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "15分たっても鳴らないように、俺はそっと時計のねじを抜いた。\n── END：休憩の合格点"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

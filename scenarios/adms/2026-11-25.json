@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-25",
+  "title": "呼び出し先は体育館 A.D.M.S.",
+  "rootNodeId": "standalone_start",
+  "nodes": [
+    {
+      "id": "standalone_start",
+      "title": "呼び出し先は体育館",
+      "realm": "kenkai",
+      "kind": "root",
+      "layer": 0,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-25_呼び出し先は体育館",
+      "entry": "standalone_start",
+      "summary": "召喚の輪からボールが出てくる。"
+    },
+    {
+      "id": "turn",
+      "title": "転がるボール",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 1,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-25_呼び出し先は体育館",
+      "entry": "turn",
+      "summary": "声の主がむこうでパスを待っている。"
+    },
+    {
+      "id": "choose",
+      "title": "床の円",
+      "realm": "kenkai",
+      "kind": "branch",
+      "layer": 2,
+      "lane": 2,
+      "icon": "◇",
+      "scenario": "2026-11-25_呼び出し先は体育館",
+      "entry": "choose",
+      "summary": "円に入るかボールだけを返すか。"
+    },
+    {
+      "id": "END_A",
+      "title": "こちらの控え選手",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 2,
+      "icon": "●",
+      "scenario": "2026-11-25_呼び出し先は体育館",
+      "entry": "END_A",
+      "summary": "体育館でボール拾いを任される。"
+    },
+    {
+      "id": "END_B",
+      "title": "パスの届く部屋",
+      "realm": "kenkai",
+      "kind": "ending",
+      "layer": 3,
+      "lane": 6,
+      "icon": "●",
+      "scenario": "2026-11-25_呼び出し先は体育館",
+      "entry": "END_B",
+      "summary": "ボールの行き来で部屋がつながる。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "standalone_start",
+      "to": "turn",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "turn",
+      "to": "choose",
+      "choiceText": "進む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_A",
+      "choiceText": "円の中に踏み込む",
+      "style": "kenkai"
+    },
+    {
+      "from": "choose",
+      "to": "END_B",
+      "choiceText": "ボールを床に弾ませる",
+      "style": "kenkai"
+    }
+  ]
+}

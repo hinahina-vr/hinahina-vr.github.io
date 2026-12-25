@@ -1,0 +1,140 @@
+{
+  "id": "2026-11-03_タンタンの抜けた夜",
+  "title": "タンタンの抜けた夜",
+  "date": "2026-11-03",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "タンタンの抜けた夜",
+    "turn": "音の落とし物",
+    "choose": "どこで鳴らす",
+    "END_A": "本舗のところで",
+    "END_B": "向こう岸の返事"
+  },
+  "mapSummaries": {
+    "standalone_start": "横浜の店からタンの音が消える。",
+    "turn": "カウンターの下で2つの音が跳ねる。",
+    "choose": "店の中で鳴らすか、遠くへ飛ばすか。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "横浜の坂道を下りてきたら、どの店も、元祖ニューメン本舗になっていた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "ここのタンタン、どこ行ったの？"
+    },
+    {
+      "speaker": "waddy",
+      "text": "通りでさっき転んだときに、落としたような気がする。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "カウンターの下から硬い音がした。赤い箸置きが2つ、床で跳ねていた。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "拾い上げる。左手の中で、タン。右手の中でも、タン。口を開けると、元祖ニューメン本舗。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "食べるとこ違うよ。それ、鳴らすの。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "目の前には白い丼が2つ、伏せてある。戸の向こうには夕暮れの港。遠くの船が、ニュー、と長く汽笛を鳴らした。"
+    },
+    {
+      "choices": [
+        {
+          "text": "伏せた丼をたたく",
+          "goto": "END_A"
+        },
+        {
+          "text": "港へ音を放り投げる",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "箸を取った。右でタン、左でタン。メン、とひなひなが続けて、ぱったり口をつぐんだ。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "なんだよ。そこまで言ったらその先もあるだろ。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "待ってるんだけど。そこ、あんたの言うとこでしょ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "俺が本舗と言うまで、丼の底で音が転がっていた。ずいぶん長く待ってもらった。声をそろえて、ようやく椅子に腰を下ろした。\n── END：本舗のところで"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "音を2つ、岸壁から投げた。水面を何度も跳ねていく。タンタンタンタンタンタン。半分ぐらいで遥か向こうから声がした。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "もういいよー。そっち、何人前なのー。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "2人前！"
+    },
+    {
+      "speaker": "narrator",
+      "text": "やがて岸に2つの丼が流れ着いた。どちらも中身は空っぽで、底に耳をあてると、小さく、ホンポ、と聞こえた。\n── END：向こう岸の返事"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}

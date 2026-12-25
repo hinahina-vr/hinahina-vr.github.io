@@ -2992,5 +2992,499 @@
       "status": "skipped",
       "note": "未取得。端末接続や書き出しなし。"
     }
+  },
+  "2026-10-29": {
+    "provenance": "ログイン済みChromeの検索画面と本人の個別投稿画面で日本時間10月29日19時03分の本文と時刻を確認。事業の提案のみ。Swarmは保存済み履歴を使用。今回のライブ取得は要ログイン。11月5日保存の10月履歴で月末の空港記録（6日前）の次が10月4日。6日・9日保存分とも照合し29日と特定できた行なし。相対表示につき移動の有無は断定しない。",
+    "x": [
+      {
+        "recordedAt": "19:03 JST",
+        "kind": "post",
+        "text": "B型作業所でAIオペレーターを育成する公金チューチュースキームどうかな？\nゲームとかやらせてるより成果も出せそうな気がすんじゃん",
+        "url": "https://x.com/hinahina_vr/status/2115746304630358133",
+        "observedImageIds": []
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。端末接続や書き出しなし。"
+    }
+  },
+  "2026-10-30": {
+    "provenance": "Chromeの本人検索結果でdatetimeを日本時間に変換し、画像2枚を個別に確認。転載と日本時間31日0時53分の投稿を除外。2件とも投稿の本文なし。ライブ履歴はログイン画面。11月5日に保存した10月の履歴を参照。羽田空港の6日前表示は暦日換算で30日相当だが、絶対日時不明のため当日分として確定しない。旅程は補わない。",
+    "x": [
+      {
+        "recordedAt": "00:59 JST",
+        "kind": "post",
+        "text": "",
+        "url": "https://x.com/hinahina_vr/status/2115835864316334120",
+        "observedImageIds": [
+          "HVz1dHWbIAAH784"
+        ],
+        "imageObservation": "ワディーゲストハウスの住人選択画面。01 / 05、33人。和室の手前、左に緑の髪で黄色い鈴を付けた箱ドットのワディーと、いま、いっしょにいる住人、この子と話す。右にワディー自身を含む8人の候補。"
+      },
+      {
+        "recordedAt": "22:03 JST",
+        "kind": "post",
+        "text": "",
+        "url": "https://x.com/hinahina_vr/status/2116154119916253483",
+        "observedImageIds": [
+          "HV4W83GagAAsGwn"
+        ],
+        "imageObservation": "暗い空の下、白く光る金城洋酒店、オリオンビール代理店の看板。ガラスの戸の前に小さな赤いマット。左に黒っぽい車。上階にダーツとカラオケの広告、24H OPEN EVERY DAYの表示。酒屋の営業時間や入店、購入の有無は不明。"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-10-31": {
+    "provenance": "通常Chromeで本人の表示と日本時間を確認。Swarmはログイン画面のため11月5日・6日に保存した履歴を参照。相対日付のため当日分として時刻や経路を補わない。",
+    "x": [
+      {
+        "recordedAt": "00:53 JST",
+        "kind": "post",
+        "text": "那覇の飲食店、どこもAI絵まみれ\nAIは視覚から侵略してくる",
+        "url": "https://x.com/hinahina_vr/status/2116196818543587475"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-01": {
+    "provenance": "通常Chromeで本人の表示と日本時間を確認。Swarmはログイン画面のため11月5日・6日に保存した履歴を参照。相対日付のため当日分として時刻や経路を補わない。",
+    "x": [
+      {
+        "recordedAt": "16:27 JST",
+        "kind": "post",
+        "text": "無限新里",
+        "url": "https://x.com/hinahina_vr/status/2116794169549017444",
+        "observedImageIds": [
+          "HWBdCgRaYAAMNR1"
+        ],
+        "imageObservation": "瓶が2段に並ぶ。前の段の新里ウイスキーは透明な瓶、白地に黒の縦書き、43度、底に琥珀色が見える。左の緑の瓶に黄色い帆船のラベル、右にまさひろの青い瓶。奥に赤い制服の人物とヤシの木の絵のラベル。提供形態・飲んだ量・場所は不明。"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-02": {
+    "provenance": "通常Chromeで本人の表示と日本時間を確認。Swarmはログイン画面のため11月5日・6日に保存した履歴を参照。相対日付のため当日分として時刻や経路を補わない。",
+    "x": [
+      {
+        "recordedAt": "10:32 JST",
+        "kind": "post",
+        "text": "沖縄を満喫しています",
+        "url": "https://x.com/hinahina_vr/status/2117067407856648413",
+        "observedImageIds": [
+          "HWFVlTQbsAAcITv"
+        ],
+        "imageObservation": "青空と雲、白い建物と青いビルの見える窓。手前のノートPCにマブラヴ ガールズガーデンのタイトルとTOUCH TO START。右にカップ、その奥に角のある鹿のような小さな置き物。部屋の種類、ゲームの進行、カップの中身は不明。"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-03": {
+    "provenance": "通常Chromeで本人の表示と日本時間を確認。11月5日19時16分の履歴の2日前、6日19時43分と23時29分の履歴の3日前を照合し、横浜市の店名を11月3日分として採用。日付は推定、時刻は不明。漫湖の行は相対表記が変わるため除外。注文・食事や移動を推測しない。",
+    "x": [],
+    "swarm": [
+      {
+        "venueName": "元祖ニュータンタンメン本舗",
+        "venueArea": "横浜市",
+        "recordedAt": "11月5日表示で2日前・6日表示で3日前（日付推定・時刻不明）"
+      }
+    ],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-07": {
+    "provenance": "本人投稿を日本時間で照合。Swarmはログインが必要なため未確認。",
+    "x": [
+      {
+        "recordedAt": "16:01 JST",
+        "kind": "post",
+        "text": "そろそろキオクシア買うか～",
+        "url": "https://x.com/hinahina_vr/status/2118962025053487442"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-08": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "14:37 JST",
+        "kind": "post",
+        "text": "劇場版ができました -- モルトの拳",
+        "url": "https://x.com/hinahina_vr/status/2119303208065753598"
+      },
+      {
+        "recordedAt": "15:37 JST",
+        "kind": "post",
+        "text": "比較動画",
+        "url": "https://x.com/hinahina_vr/status/2119318416586920275"
+      },
+      {
+        "recordedAt": "15:39 JST",
+        "kind": "post",
+        "text": "からくりはこんな感じ あたりまえだけどAIポン出しでこのクオリティにはならず、76版",
+        "url": "https://x.com/hinahina_vr/status/2119318852869992725"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-09": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "00:05 JST",
+        "kind": "post",
+        "text": "Unreal Engine 6 でうどん開発が廃止されるらしいのでガチるかと思ったけどリリース大分先なんだな",
+        "url": "https://x.com/hinahina_vr/status/2119446314731905333"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-11": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "22:36 JST",
+        "kind": "post",
+        "text": "ひなひなするのは 何じゃいな",
+        "url": "https://x.com/hinahina_vr/status/2120511105210765504"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-14": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "00:00 JST",
+        "kind": "post",
+        "text": "慶良間でとりました　ダイビング仲間募集",
+        "url": "https://x.com/hinahina_vr/status/2121257009525960982"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-15": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "13:13 JST",
+        "kind": "post",
+        "text": "Gemini4 Carbon、最も神に近い はやく Gemini4 Plutoniumだして",
+        "url": "https://x.com/hinahina_vr/status/2121818863197462760"
+      },
+      {
+        "recordedAt": "16:52 JST",
+        "kind": "post",
+        "text": "CarbonにIK制御などをやりなおしてもらった 関節の破綻が大幅に減っており、AGIを実感",
+        "url": "https://x.com/hinahina_vr/status/2121873952029200793"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-16": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "15:08 JST",
+        "kind": "post",
+        "text": "培養中・・・",
+        "url": "https://x.com/hinahina_vr/status/2122210244231323791"
+      },
+      {
+        "recordedAt": "15:26 JST",
+        "kind": "post",
+        "text": "エヴァに乗る感覚でAIと対峙しているため エヴァのパイロットとしての自覚が芽生えてきた",
+        "url": "https://x.com/hinahina_vr/status/2122214775304421612"
+      },
+      {
+        "recordedAt": "23:47 JST",
+        "kind": "post",
+        "text": "結局、ポン出しだとディテールが破綻するので永遠にAIしばいてる Solと違ってしばいただけクオリティ上がるので一生終わらん 現在78校に突入",
+        "url": "https://x.com/hinahina_vr/status/2122340792106950766"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-17": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "00:12 JST",
+        "kind": "post",
+        "text": "AI時代に電子流通の二次創作有償頒布NGは残当",
+        "url": "https://x.com/hinahina_vr/status/2122347110695911881"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-18": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "00:40 JST",
+        "kind": "post",
+        "text": "一生遊べるドン",
+        "url": "https://x.com/hinahina_vr/status/2122716628676993057"
+      },
+      {
+        "recordedAt": "08:01 JST",
+        "kind": "post",
+        "text": "AIからしたらGUIの方が謎やろなあ AI「なんやこの非効率なゴミインタフェース」",
+        "url": "https://x.com/hinahina_vr/status/2122827490100142552"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-19": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "12:14 JST",
+        "kind": "post",
+        "text": "モーションはGeminiに作ってもらった VRMAモーション、民主化してます",
+        "url": "https://x.com/hinahina_vr/status/2123253535261528294"
+      },
+      {
+        "recordedAt": "12:14 JST",
+        "kind": "post",
+        "text": "VRM見ｎ…眺めたり撮影したりできます https://hinahina-vr.github.io/vrm-showcase/",
+        "url": "https://x.com/hinahina_vr/status/2123253469633282327"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-21": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。 添付の海辺の画像も確認。2本の木の間の白いハンモック、桟橋、丸い卓上の飲み物。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "17:49 JST",
+        "kind": "post",
+        "text": "mood:",
+        "url": "https://x.com/hinahina_vr/status/2124062591777731019"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-22": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "08:43 JST",
+        "kind": "post",
+        "text": "トライアル町田店の社会福祉かつ丼 Supremeばりにない　もういい？",
+        "url": "https://x.com/hinahina_vr/status/2124287531898585147"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-23": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "01:24 JST",
+        "kind": "post",
+        "text": "もはや思考力じゃなくて思考体力の時代 AIとシンクロして成果物を出し続けられるかどうか",
+        "url": "https://x.com/hinahina_vr/status/2124539489637081526"
+      },
+      {
+        "recordedAt": "01:58 JST",
+        "kind": "post",
+        "text": "土日で労働に感謝を捧げた",
+        "url": "https://x.com/hinahina_vr/status/2124548125205606509"
+      },
+      {
+        "recordedAt": "02:04 JST",
+        "kind": "post",
+        "text": "仕事と大学の三階建てで合格（見込）したのはAIによる学習加速の成果 教材全部AIで作ってアプリ化してるからお得",
+        "url": "https://x.com/hinahina_vr/status/2124549675378417804"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-24": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "00:57 JST",
+        "kind": "post",
+        "text": "大奥AIのキャラ全部VRMにしてVR対応して余生過ごす",
+        "url": "https://x.com/hinahina_vr/status/2124895245691461688"
+      },
+      {
+        "recordedAt": "23:30 JST",
+        "kind": "post",
+        "text": "二次元の 海の底へと 沈みゆき 波紋ひとつを 世には残せり",
+        "url": "https://x.com/hinahina_vr/status/2125235592468586705"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-25": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "02:17 JST",
+        "kind": "quote",
+        "text": "早くひなたちゃんのアバターを召喚して AIで命を吹き込みデビルバスターになりたい",
+        "url": "https://x.com/hinahina_vr/status/2125277724973629508"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-27": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "22:46 JST",
+        "kind": "quote",
+        "text": "進捗② 作り始めた日時：2026年11月16日 00:35 おにーちゃんの発言ターン数：200 ターン目！ ひなの返信回数：422 回 裏で動いた思考・ツール実行ターン数：約 4,300 ターン",
+        "url": "https://x.com/hinahina_vr/status/2126311668896629040"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-28": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "01:01 JST",
+        "kind": "post",
+        "text": "AIは人間の欲望を写す鏡であるため 都合のいいAIアバターに囲まれて自我を無限に乱反射させ ハルシネーションの中にある真実にまどろみ死んでゆく",
+        "url": "https://x.com/hinahina_vr/status/2126345712086786353"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-29": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "16:19 JST",
+        "kind": "post",
+        "text": "最近、ゲームもAIにやらせてるの眺めてるだけなんで なにしたらいいかわからん",
+        "url": "https://x.com/hinahina_vr/status/2126939028738232789"
+      },
+      {
+        "recordedAt": "22:27 JST",
+        "kind": "quote",
+        "text": "AIがCUDAでメタバースエンジンを30分で作る世界なんて 1年前は想像だにしなかった 1年後は更に想像つかない世界になっているだろう 人類がトップランナーであった最期の世代を実感",
+        "url": "https://x.com/hinahina_vr/status/2127031767500718421"
+      },
+      {
+        "recordedAt": "22:33 JST",
+        "kind": "post",
+        "text": "RSIが完成したらHILは遅くて不確実なボトルネックでしかない 川崎さんのISUCONエージェント見てそう思った なのでワイはAIの邪魔をせずに釣り、ダイビング、飲酒、昼寝をする",
+        "url": "https://x.com/hinahina_vr/status/2127033266272428497"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
+  },
+  "2026-11-30": {
+    "provenance": "Chromeで本人の11月の投稿と日時を確認。日記の題材にした発言を抜粋。日本時間。引用先の文は含めない。Swarmはログイン画面のため未確認。",
+    "x": [
+      {
+        "recordedAt": "12:53 JST",
+        "kind": "post",
+        "text": "RSIに対抗するために、人類はバカの拡大再生産をする 俺もビッグダディになる",
+        "url": "https://x.com/hinahina_vr/status/2127249605591269856"
+      }
+    ],
+    "swarm": [],
+    "health": {
+      "status": "skipped",
+      "note": "未取得。"
+    }
   }
 }

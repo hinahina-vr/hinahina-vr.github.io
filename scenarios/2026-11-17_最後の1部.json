@@ -1,0 +1,124 @@
+{
+  "id": "2026-11-17_最後の1部",
+  "title": "最後の1部",
+  "date": "2026-11-17",
+  "subtitle": "日記から続く創作の夢",
+  "genre": "創作の夢・実際の行動記録とは別のお話",
+  "mapTitles": {
+    "standalone_start": "最後の1部",
+    "turn": "手の中の机",
+    "choose": "折れた角",
+    "END_A": "奥付にふたり",
+    "END_B": "見本の町"
+  },
+  "mapSummaries": {
+    "standalone_start": "閉場後の机に見本誌が残っている。",
+    "turn": "画面の中でも客が本を開く。",
+    "choose": "見せたいページに折り目がつく。"
+  },
+  "scenario": [
+    {
+      "label": "standalone_start"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "閉場の放送が済んだのに、小さな机の上に見本誌がある。俺は片づけようとして、自分の手のひらにも長机が1台出ているのに気づいた。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "そっちのお客さん、ずっと待ってるよ。"
+    },
+    {
+      "label": "turn"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "画面の中で、親指ぐらいの客が立ち読みをしていた。俺が紙をめくると、その人も小さな紙をめくる。"
+    },
+    {
+      "label": "choose"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "お気に入りのところで、紙の角が三角に折れた。手の中で小さな指がこっちを指した。"
+    },
+    {
+      "choices": [
+        {
+          "text": "最後のページを見せる",
+          "goto": "END_A"
+        },
+        {
+          "text": "折れた角を起こす",
+          "goto": "END_B"
+        }
+      ]
+    },
+    {
+      "label": "END_A"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "奥付の余白に米粒ほどの字が増えている。よく見ると字の形をした小さな登場人物が走っていた。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "うまいな。誰が描いたの。"
+    },
+    {
+      "speaker": "hinahina",
+      "text": "さっきから隣にいるじゃん。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "小さい客の持った鉛筆の先が俺の手の上でちょっと踊った。\n── END：奥付にふたり"
+    },
+    {
+      "label": "END_B"
+    },
+    {
+      "bg": "scene"
+    },
+    {
+      "speaker": "narrator",
+      "text": "三角を起こすと屋根になった。ページの谷に、人が列を作っている。俺は見本誌の端に指をかけて中へ滑り込んだ。"
+    },
+    {
+      "speaker": "narrator",
+      "text": "売り子がにっこり笑って、俺の前で値札をくるりと裏返した。"
+    },
+    {
+      "speaker": "waddy",
+      "text": "しまった。俺もこいつと話し込むやつだ。\n── END：見本の町"
+    }
+  ],
+  "chars": {
+    "narrator": {
+      "name": "",
+      "color": "#d7d3c8",
+      "emoji": ""
+    },
+    "waddy": {
+      "name": "ワディー",
+      "color": "#ceed7c",
+      "emoji": "◇"
+    },
+    "hinahina": {
+      "name": "ひなひな",
+      "color": "#f3b8dc",
+      "emoji": "◇"
+    }
+  }
+}
