@@ -2166,3 +2166,54 @@ html[data-site-mode="classic"] body.diary-despair .guide-card hr ~ p,
 body.diary-despair.mode-classic .guide-card hr ~ p {
   color: #7a92bf;
 }
+
+/* Keep the mode switch in the diary header, clear of the reading area. */
+.page-frame > header > .site-mode-toggle {
+  position: static;
+  margin-top: 10px;
+  min-height: 44px;
+}
+
+.voice-index {
+  margin-top: 15px;
+  border-top: 1px solid var(--card-border);
+  scroll-margin-top: 12px;
+}
+.voice-index summary {
+  padding: 12px 0 6px;
+  min-height: 44px;
+  color: var(--card-title);
+  cursor: pointer;
+  font-weight: bold;
+}
+.voice-index nav {
+  margin-top: 8px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 125px), 1fr));
+  gap: 6px;
+}
+.voice-index nav a, .voice-index-back {
+  color: var(--text-main);
+  font-size: 14px;
+  line-height: 1.5;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+.voice-index nav a {
+  padding: 5px 7px;
+  border: 1px solid var(--card-border);
+}
+.voice-index-back { margin-left: auto; white-space: nowrap; }
+.voice-index nav a:hover, .voice-index-back:hover { text-decoration: underline; }
+.voice-bundle-card:target { scroll-margin-top: 12px; }
+
+/* Long archive pages can take several screens to reach a date. */
+html:has(.entry-list, .voice-bundle-card) {
+  scroll-behavior: auto;
+}
+.diary-despair .entry-list p a:not([class]) {
+  color: var(--watch-link-color);
+  text-underline-offset: .2em;
+}

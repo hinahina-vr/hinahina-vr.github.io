@@ -92,7 +92,10 @@ function ensureInjectedToggle(initialMode) {
     button.type = "button";
     button.className = "site-mode-toggle";
     button.dataset.siteModeToggle = "true";
-    document.body.appendChild(button);
+    const diaryHeader = document.querySelector(
+      'body:is(.diary-despair, .character-diary-page) > main.page-frame > header'
+    );
+    (diaryHeader || document.body).appendChild(button);
   }
 
   updateToggle(button, initialMode);
@@ -589,7 +592,65 @@ function markPageVariants() {
   }
 }
 
+// Older bookmarks still point at the current-month page. Follow the archive
+// link already rendered for this exact entry and retain the reader's mode.
+function openArchivedDiaryEntry() {
+  const url = new URL(window.location.href);
+  if (!url.hash || !/\/diary(?:-roju)?\.html$/.test(url.pathname)) return false;
+  let target;
+  try {
+    target = decodeURIComponent(url.hash.slice(1));
+  } catch {
+    return false;
+  }
+  if (document.getElementById(target)) return false;
+  for (const link of document.querySelectorAll("a.backnum-title")) {
+    if (link.getAttribute("href").split("#")[1] !== target) continue;
+    const archive = new URL(link.href);
+    if (!/\/diary(?:-roju)?-\d{4}-\d{2}\.html$/.test(archive.pathname)) continue;
+    archive.search = url.search;
+    window.location.replace(archive.href);
+    return true;
+  }
+  return false;
+}
+
+function addVoiceIndex() {
+  const intro = document.querySelector(".voice-bundle-intro");
+  const cards = document.querySelectorAll(".voice-bundle-card[id]");
+  if (!intro || cards.length < 2 || document.getElementById("voice-index")) return;
+
+  const index = document.createElement("details");
+  index.id = "voice-index";
+  index.className = "voice-index";
+  const summary = document.createElement("summary");
+  summary.textContent = "住人を選ぶ（" + cards.length + "人）";
+  const links = document.createElement("nav");
+  links.setAttribute("aria-label", "この日の住人");
+  index.append(summary, links);
+  for (const card of cards) {
+    const name = card.querySelector(".voice-bundle-name");
+    if (!name) continue;
+    const item = document.createElement("a");
+    item.href = "#" + card.id;
+    item.textContent = name.textContent.trim();
+    links.append(item);
+    const back = document.createElement("a");
+    back.href = "#voice-index";
+    back.className = "voice-index-back";
+    back.textContent = "目次へ ↑";
+    back.addEventListener("click", () => { index.open = true; });
+    name.parentElement.append(back);
+  }
+  intro.append(index);
+}
+
 function initSiteMode() {
+  if (openArchivedDiaryEntry()) return;
+  if (/\/diary(?:-roju)?\.html$/.test(window.location.pathname)) {
+    window.addEventListener("hashchange", openArchivedDiaryEntry);
+  }
+  addVoiceIndex();
   markPageVariants();
   const initialMode = window.__waddyInitialSiteMode || resolveInitialMode();
   const appliedMode = applyMode(initialMode, {

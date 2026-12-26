@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-11-27_返事の仕分け室",
       "entry": "END_A",
-      "summary": "遠回りした手紙を引き受ける。"
+      "summary": "出口へ向かう俺を、封筒が1通ずつ追いかける。"
     },
     {
       "id": "END_B",
@@ -80,7 +80,7 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "22通のあとを追う",
+      "choiceText": "出口へ歩いてみる",
       "style": "kenkai"
     },
     {
