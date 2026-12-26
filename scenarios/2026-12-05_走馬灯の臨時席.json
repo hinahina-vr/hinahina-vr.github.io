@@ -12,9 +12,9 @@
     "END_B": "昼間の星座"
   },
   "mapSummaries": {
-    "standalone_start": "走馬灯の周りに色違いの椅子が並ぶ。",
+    "standalone_start": "108脚の椅子から、それぞれ違う年の夏の匂いがする。",
     "turn": "影に先に座られてしまう。",
-    "choose": "新しい席を用意する。"
+    "choose": "背後に、濡れたタオルを首に巻いた人の列ができる。"
   },
   "scenario": [
     {

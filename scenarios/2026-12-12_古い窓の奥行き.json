@@ -12,7 +12,7 @@
     "END_B": "奥の住人"
   },
   "mapSummaries": {
-    "standalone_start": "起動すると紙の箱が開く。",
+    "standalone_start": "起動中の画面の隅に方眼紙の箱が現れる。",
     "turn": "奥に階段が生える。",
     "choose": "手元の矢印が下りたがる。"
   },

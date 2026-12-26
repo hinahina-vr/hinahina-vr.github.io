@@ -14,7 +14,7 @@
   "mapSummaries": {
     "standalone_start": "体育館の床に長い式がある。",
     "turn": "ボールの通ったところが消える。",
-    "choose": "消え残った線を拾う。"
+    "choose": "ほどけた線の先で、チョークがつま先にぶつかる。"
   },
   "scenario": [
     {

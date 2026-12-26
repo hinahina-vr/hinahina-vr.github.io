@@ -13,7 +13,7 @@
       "icon": "◇",
       "scenario": "2026-12-19_波を数える窓辺",
       "entry": "standalone_start",
-      "summary": "グラスの底に海が映る。"
+      "summary": "グラスの泡が昇るたび、浜に白い波が寄せる。"
     },
     {
       "id": "turn",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-12-19_波を数える窓辺",
       "entry": "END_A",
-      "summary": "泡に乗って窓を渡る。"
+      "summary": "泡に乗って岬を回ると、そこはひなひなの指先だった。"
     },
     {
       "id": "END_B",

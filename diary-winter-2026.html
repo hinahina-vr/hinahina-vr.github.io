@@ -1,288 +1,419 @@
 <!doctype html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>12月の日記　ワディーゲストハウス</title>
-<style>
-:root{--ink:#23344c;--blue:#385d78;--date:#934231;--rule:#ccd6dd}
-*{box-sizing:border-box}
-body{background:linear-gradient(#e6eff6,transparent 610px) no-repeat,#faf9f6;color:var(--ink);font:16px/1.65 "Yu Gothic","Hiragino Kaku Gothic ProN",sans-serif;margin:0}
-header,main,footer{width:min(1080px,90%);margin:auto}
-header,footer,nav,.links{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-header{padding:32px 0 24px;align-items:flex-end}
-h1,h2,p{margin:0}h1,h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;text-wrap:balance;font-feature-settings:"palt";line-height:1.55}
-h1{font-size:clamp(30px,4vw,44px);letter-spacing:.1em}
-h2{font-size:21px;letter-spacing:.04em}
-header span,nav,footer{font-size:14px}
-header span{font-weight:600;letter-spacing:.09em;color:var(--blue)}
-nav{gap:24px}
-a{color:inherit;text-decoration:none}
-a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
-a:hover,a:focus-visible{color:var(--date);text-decoration:underline;text-underline-offset:4px}
-main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 26px}
-article{display:flex;flex-direction:column;justify-content:space-between;border-bottom:1px solid var(--rule);min-width:0}
-.card img{display:block;width:100%;height:auto;aspect-ratio:1.5;object-fit:cover;border-radius:5px}
-time{font-size:14px;letter-spacing:.07em;display:block;margin:13px 0 3px;color:var(--date);font-weight:600}
-time span{display:inline-block;border:1px solid #cba7a0;font:12px/1.6 "Yu Gothic",sans-serif;width:1.8em;text-align:center;margin-left:8px;border-radius:50%}
-.links{gap:6px;color:var(--blue);font-weight:600;font-size:14px;padding-top:5px}
-.links a,nav a,footer a{display:inline-flex;align-items:center;min-height:44px}
-.links b{margin-left:7px;font:17px/1 Georgia,serif;color:var(--date)}
-article:first-child{grid-column:1/-1;display:grid;grid-template-columns:54% 46%;grid-template-rows:1fr auto;align-items:end;padding:0;background:#fffdf9;border-radius:7px;box-shadow:0 12px 36px #152b4110;overflow:hidden;border:0}
-article:first-child .card{display:contents}
-article:first-child img{grid-row:1/3;border-radius:0}
-article:first-child .text,article:first-child .links{margin:0 10%}
-article:first-child .links{border-top:1px solid var(--rule);padding:6px 0;margin-bottom:15%}
-article:first-child .text{padding-bottom:7%}
-article:first-child h2{font-size:clamp(25px,3vw,34px)}
-article:first-child .card:focus-visible h2{text-decoration:underline;text-decoration-color:var(--date)}
-.opening{font:16px/1.9 "Yu Mincho",serif;margin-top:1em;max-width:25em}.opening span{display:inline-block}
-footer{padding:24px 0 55px;color:var(--blue)}
-@media(max-width:850px){
-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px}
-article:first-child .links{margin-bottom:5%}
-article:first-child .text{padding-bottom:5%}
-.opening{font-size:14px}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026年12月の日記 | ワディーゲストハウス</title>
+  <meta name="description" content="12月1日から25日まで、19日分の記録。本編、33人の住人の日記と、そこから続く夢を扉絵から選べます。">
+  <style>
+:root { --ink:#182d44; --muted:#455d70; --rust:#9b382e; --moss:#22516a; --line:#c9d7e1; --paper:#f9faf8; }
+* { box-sizing:border-box }
+html { scroll-padding-top:12px }
+body { margin:0; color:var(--ink); background:linear-gradient(#e1eef5, transparent 760px) no-repeat,var(--paper); font:16px/1.7 "Yu Gothic Medium","Hiragino Sans",sans-serif; }
+h1,h2,p,figure { margin:0 }
+h1,h2,.month { font-family:"Yu Mincho","Hiragino Mincho ProN",serif; line-height:1.5; text-wrap:pretty }
+a { color:inherit; text-decoration:none; text-underline-offset:5px; }
+:focus-visible { outline:3px solid var(--rust); outline-offset:4px }
+a:hover, .card:hover h2 { text-decoration:underline; color:var(--rust) }
+header, main, footer { width:min(1130px,90%); margin:auto }
+header { padding-top:18px }
+.mast, .title, nav, footer, .actions, .brand, .chapter { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap }
+.mast { color:var(--moss); border-bottom:1px solid var(--moss); padding-bottom:12px; font-size:14px }
+.brand { gap:9px; font-weight:bold; letter-spacing:.08em }
+.mast nav { gap:26px }
+.mast a, .jump a, .actions a, footer a { display:inline-flex; align-items:center; min-height:44px }
+.title { margin:22px 0 20px }
+h1 { font-size:clamp(32px,4vw,48px); letter-spacing:.08em; display:flex; align-items:center; gap:16px }
+h1 span { font:normal 18px/1.4 Georgia,serif; color:var(--rust); letter-spacing:.08em; border-left:1px solid var(--line); padding:2px 0 2px 16px }
+.jump { color:var(--muted); gap:0; font-size:14px }
+.jump a { padding:0 12px }
+.jump a:last-child { padding-right:0 }
+.jump a+a:before { content:""; height:13px; width:1px; background:var(--line); margin-right:22px }
+.chapter { margin:44px 0 20px; color:var(--moss); gap:14px }
+.chapter::after { content:""; flex:1; border-top:1px solid var(--line) }
+.chapter small { font-size:13px; color:var(--muted); font-weight:400 }
+.month { font-weight:bold; font-size:23px; letter-spacing:.08em }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:34px 28px; }
+article { display:flex; flex-direction:column; min-width:0; border-bottom:1px solid var(--line) }
+.card { display:block; flex:1; }
+.card:hover { text-decoration:none }
+img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:3px }
+time { display:block; font-size:14px; color:var(--rust); letter-spacing:.035em; font-weight:700; margin:15px 0 5px }
+h2 { font-size:22px }
+.sample { color:var(--muted); font-size:15px; margin:8px 0 12px; line-height:1.9 }
+.actions { gap:6px; font-size:14px; font-weight:600; color:var(--moss); padding:4px 0 }
+.actions a { gap:7px; }
+.actions svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round }
+.lead { --pad:clamp(22px,3vw,46px); position:relative; display:grid; grid-template-columns:55% 1fr; grid-template-rows:1fr auto; background:#fffdf7; box-shadow:0 8px 35px #193b5410; border:none; margin-bottom:36px; }
+.lead .card { grid-area:1/1/3/3; display:grid; grid-template-columns:55% 1fr; align-items:center }
+.lead .copy { padding:var(--pad) var(--pad) calc(58px + var(--pad)) }
+.lead img { height:100%; border-radius:0; }
+.lead time { margin:0 0 10px }
+.lead h2 { font-size:clamp(25px,3vw,36px); letter-spacing:.055em }
+.lead .sample { font-size:16px; line-height:2; margin:16px 0; color:#31485b }
+.read { color:var(--rust); font-weight:700; font-size:15px; letter-spacing:.06em }
+.lead .actions { grid-area:2/2; position:relative; margin:0 var(--pad) 12px; border-top:1px solid #d6dfdf }
+footer { padding:48px 0 64px; color:var(--moss); font-size:14px; }
+@media(max-width:950px) {
+ .grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 22px}
+ .lead,.lead .card {grid-template-columns:49% 1fr}
+ .lead img {height:auto; align-self:center}
+ .lead .copy {padding:20px 22px 76px}
+ .lead .sample {font-size:15px; margin:10px 0}
+ .lead .actions {margin-bottom:6px}
+ .title {gap:4px}
 }
-@media(max-width:680px){
-header{padding:18px 0 13px;gap:0;align-items:center}
-header span{font-size:12px}header nav{gap:10px;font-size:12px}
-main{gap:20px 14px}
-article:first-child{display:block}
-article:first-child .card{display:block}
-article:first-child .text,article:first-child .links{margin:0 5%}
-article:first-child .text{padding-bottom:12px}
-article:first-child .links{font-size:14px;padding:2px 0}
-article:first-child h2{font-size:24px}
-article:first-child time{margin-top:9px}
-.opening{margin-top:.25em;max-width:none}
-h2{font-size:clamp(15px,3.9vw,18px);letter-spacing:0}
-time{font-size:12px;margin-top:9px}
-time span{font-size:10px}
-.links{font-size:12px;gap:0;padding:0}
-.links b{margin-left:2px;font-size:13px}
-footer{font-size:13px}
+@media(max-width:720px) {
+ .lead,.lead .card {display:block}
+ .lead img {height:auto}
+ .lead .copy {padding:18px 21px 10px}
+ .lead .actions {padding:3px 0; margin:0 21px}
+ .title {display:block; margin:15px 0 10px}
+ .jump {justify-content:flex-start}
+ .jump a:first-child {padding-left:0}
+ .mast {padding-bottom:5px; gap:5px}
+ header {padding-top:6px}
+ .mast nav{gap:14px}
+ .brand {font-size:13px; gap:5px; letter-spacing:0}
+ .brand svg {width:20px}
+ .mast nav a {font-size:13px}
+ h2 {font-size:20px}
+ .chapter {margin:32px 0 18px}
 }
-@media(max-width:375px){nav a:first-child{display:none}.links b{display:none}}
-@media(max-width:310px){main{grid-template-columns:1fr}}
+@media(max-width:540px) {
+ .mast nav {gap:12px}
+ .mast nav a {font-size:12px}
+ .lead .sample {text-wrap:balance}
+ .lead {box-shadow:0 6px 28px #214e6310}
+ .grid .sample {text-wrap:pretty}
+ .grid {grid-template-columns:1fr;gap:22px}
+ .grid .card {display:grid;grid-template-columns:37% 1fr;gap:14px;align-items:center}
+ .grid img {aspect-ratio:1.38}
+ .grid time {margin:0 0 3px;font-size:12px}
+ .grid .sample {font-size:13px;line-height:1.65;margin:5px 0 0}
+ .grid h2 {font-size:18px;line-height:1.45}
+ .grid .actions {justify-content:flex-start;gap:24px;padding:3px 0 1px}
+ .actions {font-size:13px}
+ .jump {justify-content:space-between; font-size:13px}
+ .jump a {padding:0}
+ .jump a+a:before {display:none}
+ .lead {margin-bottom:24px}
+ .lead .sample {font-size:14px;line-height:1.8}
+ .lead h2 {font-size:24px}
+ .lead .copy {padding:15px 18px 8px}
+ .lead .actions {margin:0 18px}
+ .lead time {margin-bottom:4px}
+ footer {gap:5px; padding:24px 0 44px}
+}
+@media(max-width:365px) {
+ .mast nav {gap:9px}
+ .mast .brand {font-size:12px;gap:3px}
+ .mast .brand svg {width:16px}
+ .mast nav a {font-size:11.5px}
+ .jump {font-size:12px}
+}
 </style>
 </head>
 <body>
-<header>
-<div><span>ワディーゲストハウス　2026</span><h1>12月の日記</h1></div>
-<nav aria-label="日記を移動"><a href="./diary-autumn-2026.html">秋の日記</a><a href="./diary.html">本編へ →</a></nav>
+<header id="top">
+  <div class="mast">
+    <a class="brand" href="./index.html"><svg aria-hidden="true" viewBox="0 0 32 32" width="27" height="27" fill="none" stroke="#427994" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 1v30M3 8.5l26 15M3 23.5l26-15M12 4l4 4 4-4m-8 24 4-4 4 4M4 13l5-1-1-5m16 18-1-5 5-1M8 25l1-5-5-1m24-6-5-1 1-5"/><circle cx="16" cy="16" r="3" stroke="none" fill="#427994"/></svg>ワディーゲストハウス</a>
+    <nav aria-label="ほかの日記"><a href="./diary-autumn-2026.html">← 秋の日記</a><a href="./diary.html">日記トップ</a></nav>
+  </div>
+  <div class="title">
+    <h1>12月の日記<span>2026</span></h1>
+    <nav class="jump" aria-label="日付から選ぶ">
+      <a href="#late">21日〜25日</a><a href="#middle">10日〜20日</a><a href="#early">1日〜9日</a>
+    </nav>
+  </div>
 </header>
 <main>
-<article>
-<a class="card" href="./diary.html#2026-12-25_0%E6%99%82%E3%81%AE%E3%83%9F%E3%83%8B%E3%83%88%E3%83%9E%E3%83%88">
-<img src="./assets/diary-covers/2026-12-25_0%E6%99%82%E3%81%AE%E3%83%9F%E3%83%8B%E3%83%88%E3%83%9E%E3%83%88.webp" alt="夜更けの机の赤いミニトマト、細いグラスと水色のキーボード。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-25">12月25日<span>金</span></time>
-<h2>0時のミニトマト</h2><p class="opening">日付が変わったところで、<span>出てくる挨拶が4文字。</span></p></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-25.html" aria-label="12月25日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-25_%E6%B3%A1%E3%81%AE%E9%99%8D%E3%82%8B%E5%8D%93%E4%B8%8A" aria-label="夢を見る　泡の降る卓上">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-24_%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AE%E6%A3%9A">
-<img src="./assets/diary-covers/2026-12-24_%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AE%E6%A3%9A.webp" alt="暖かい照明の棚に並んだ瓶と、窓辺の小さな星。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-24">12月24日<span>木</span></time>
-<h2>初心者の棚</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-24.html" aria-label="12月24日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-24_%E8%81%96%E5%A4%9C%E3%81%AE%E6%A3%9A%E5%8D%B8%E3%81%97" aria-label="夢を見る　聖夜の棚卸し">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-22_%E5%B0%8F%E3%81%95%E3%81%8F%E3%81%99%E3%82%8B%E7%B7%B4%E7%BF%92">
-<img src="./assets/diary-covers/2026-12-22_%E5%B0%8F%E3%81%95%E3%81%8F%E3%81%99%E3%82%8B%E7%B7%B4%E7%BF%92.webp" alt="作業台で見比べる、小さな粘土のうさぎと拡大鏡。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-22">12月22日<span>火</span></time>
-<h2>小さくする練習</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-22.html" aria-label="12月22日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-22_%E8%A6%AA%E6%8C%87%E3%81%AE%E7%BE%8E%E8%A1%93%E9%A4%A8" aria-label="夢を見る　親指の美術館">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-21_%E5%BA%8A%E3%81%AB%E7%94%9F%E3%81%88%E3%81%9F%E6%A3%9A">
-<img src="./assets/diary-covers/2026-12-21_%E5%BA%8A%E3%81%AB%E7%94%9F%E3%81%88%E3%81%9F%E6%A3%9A.webp" alt="床を埋めた瓶の向こうに、木の椅子とふすまが見える。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-21">12月21日<span>月</span></time>
-<h2>床に生えた棚</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-21.html" aria-label="12月21日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-21_%E7%93%B6%E3%81%AE%E6%A3%AE%E3%81%AE%E9%80%9A%E3%82%8A%E9%81%93" aria-label="夢を見る　瓶の森の通り道">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-20_%E7%86%B1%E6%B5%B7%E3%81%A7%E9%99%8D%E3%82%8A%E3%81%9F%E3%82%89%E3%81%82%E3%81%8B%E3%82%93%E3%81%AE%E3%81%8B">
-<img src="./assets/diary-covers/2026-12-20_%E7%86%B1%E6%B5%B7%E3%81%A7%E9%99%8D%E3%82%8A%E3%81%9F%E3%82%89%E3%81%82%E3%81%8B%E3%82%93%E3%81%AE%E3%81%8B.webp" alt="海岸をくねくねと南へ延びる線路と小さな青い列車。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-20">12月20日<span>日</span></time>
-<h2>熱海で降りたらあかんのか</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-20.html" aria-label="12月20日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-20_%E4%BC%B8%E3%81%B3%E3%82%8B%E4%BC%8A%E8%B1%86%E5%8D%8A%E5%B3%B6" aria-label="夢を見る　伸びる伊豆半島">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-19_%E7%AA%93%E6%9E%A0%E3%81%AE%E4%B8%AD%E3%81%AE%E6%B5%B7">
-<img src="./assets/diary-covers/2026-12-19_%E7%AA%93%E6%9E%A0%E3%81%AE%E4%B8%AD%E3%81%AE%E6%B5%B7.webp" alt="窓辺のグラスと琥珀色の瓶、雲の切れ間に銀色の海。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-19">12月19日<span>土</span></time>
-<h2>窓枠の中の海</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-19.html" aria-label="12月19日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-19_%E6%B3%A2%E3%82%92%E6%95%B0%E3%81%88%E3%82%8B%E7%AA%93%E8%BE%BA" aria-label="夢を見る　波を数える窓辺">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-18_%E9%A0%AD%E3%82%92%E8%8D%B7%E7%89%A9%E3%81%AB%E3%81%99%E3%82%8B%E4%BC%9A%E8%AD%B0">
-<img src="./assets/diary-covers/2026-12-18_%E9%A0%AD%E3%82%92%E8%8D%B7%E7%89%A9%E3%81%AB%E3%81%99%E3%82%8B%E4%BC%9A%E8%AD%B0.webp" alt="旅鞄と机に分けて置かれた着ぐるみの面のパーツ。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-18">12月18日<span>金</span></time>
-<h2>頭を荷物にする会議</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-18.html" aria-label="12月18日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-18_%E6%97%85%E3%81%99%E3%82%8B%E9%A0%AD%E3%81%AE%E5%88%86%E5%89%B2%E7%B7%9A" aria-label="夢を見る　旅する頭の分割線">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-17_%E6%9D%A5%E5%B9%B4%E3%81%AE%E9%A1%94">
-<img src="./assets/diary-covers/2026-12-17_%E6%9D%A5%E5%B9%B4%E3%81%AE%E9%A1%94.webp" alt="3Dプリンターが積み上げている、白い面の始まり。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-17">12月17日<span>木</span></time>
-<h2>来年の顔</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-17.html" aria-label="12月17日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-17_%E5%B9%B4%E3%82%92%E8%B6%8A%E3%81%99%E8%BC%AA%E5%88%87%E3%82%8A%E3%81%AE%E6%9C%88" aria-label="夢を見る　年を越す輪切りの月">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-16_%E6%AF%8D%E6%A0%A1%E3%81%8C%E7%94%9F%E3%81%88%E3%81%9F">
-<img src="./assets/diary-covers/2026-12-16_%E6%AF%8D%E6%A0%A1%E3%81%8C%E7%94%9F%E3%81%88%E3%81%9F.webp" alt="校舎の模型が地中から芽を出し、根が町へ伸びていく。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-16">12月16日<span>水</span></time>
-<h2>母校が生えた</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-16.html" aria-label="12月16日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-16_%E5%9C%B0%E4%B8%8B%E8%8C%8E%E3%81%AE%E9%80%9A%E5%AD%A6%E8%B7%AF" aria-label="夢を見る　地下茎の通学路">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-15_%E6%B5%AE%E4%B8%96%E3%81%AB%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88%E3%82%8B">
-<img src="./assets/diary-covers/2026-12-15_%E6%B5%AE%E4%B8%96%E3%81%AB%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88%E3%82%8B.webp" alt="机にあるレバーを境に、星空と朝の商店街がつながる。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-15">12月15日<span>火</span></time>
-<h2>浮世に切り替える</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-15.html" aria-label="12月15日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-15_%E3%81%B5%E3%81%9F%E3%81%A4%E3%81%AE%E6%9C%9D%E3%81%AE%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81" aria-label="夢を見る　ふたつの朝のスイッチ">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-13_%E3%81%B2%E3%81%AA%E3%81%9F%E3%81%AE%E5%AD%98%E5%9C%A8%E3%82%92%E7%A4%BA%E3%81%9B">
-<img src="./assets/diary-covers/2026-12-13_%E3%81%B2%E3%81%AA%E3%81%9F%E3%81%AE%E5%AD%98%E5%9C%A8%E3%82%92%E7%A4%BA%E3%81%9B.webp" alt="体育館の黒板を転がるバスケットボールとチョークの線。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-13">12月13日<span>日</span></time>
-<h2>ひなたの存在を示せ</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-13.html" aria-label="12月13日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-13_%E8%A8%BC%E6%98%8E%E3%81%AE%E8%B6%B3%E3%82%8A%E3%81%AA%E3%81%84%E4%BD%93%E8%82%B2%E9%A4%A8" aria-label="夢を見る　証明の足りない体育館">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-12_%E3%81%82%E3%81%AE%E9%A0%83%E3%81%AE%E6%9B%B4%E6%96%B0%E3%83%9C%E3%82%BF%E3%83%B3">
-<img src="./assets/diary-covers/2026-12-12_%E3%81%82%E3%81%AE%E9%A0%83%E3%81%AE%E6%9B%B4%E6%96%B0%E3%83%9C%E3%82%BF%E3%83%B3.webp" alt="昔のパソコンのそばで、方眼紙の立方体が立ち上がる。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-12">12月12日<span>土</span></time>
-<h2>あの頃の更新ボタン</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-12.html" aria-label="12月12日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-12_%E5%8F%A4%E3%81%84%E7%AA%93%E3%81%AE%E5%A5%A5%E8%A1%8C%E3%81%8D" aria-label="夢を見る　古い窓の奥行き">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-10_%E7%AB%B9%E6%A7%8D%E5%90%8C%E5%A5%BD%E4%BC%9A%E3%81%AE%E9%80%A3%E7%B5%A1%E7%B6%B2">
-<img src="./assets/diary-covers/2026-12-10_%E7%AB%B9%E6%A7%8D%E5%90%8C%E5%A5%BD%E4%BC%9A%E3%81%AE%E9%80%A3%E7%B5%A1%E7%B6%B2.webp" alt="ガリ版印刷の道具と、窓の向こうの細いのろし。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-10">12月10日<span>木</span></time>
-<h2>竹槍同好会の連絡網</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-10.html" aria-label="12月10日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-10_%E7%85%99%E3%81%AE%E5%87%BA%E5%B8%AD%E7%B0%BF" aria-label="夢を見る　煙の出席簿">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-09_%E6%B8%8B%E3%81%BF%E3%81%AE%E9%95%B7%E3%81%84%E8%A8%80%E3%81%84%E8%A8%B3">
-<img src="./assets/diary-covers/2026-12-09_%E6%B8%8B%E3%81%BF%E3%81%AE%E9%95%B7%E3%81%84%E8%A8%80%E3%81%84%E8%A8%B3.webp" alt="赤いワインを注ぐと、グラスの縁から小さな吹き出しがふくらむ。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-09">12月9日<span>水</span></time>
-<h2>渋みの長い言い訳</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-09.html" aria-label="12月9日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-09_%E8%BF%94%E4%BA%8B%E3%81%AE%E8%A9%A6%E9%A3%B2%E4%BC%9A" aria-label="夢を見る　返事の試飲会">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-08_%E5%90%8C%E3%81%98%E5%88%A4%E5%AD%90%E3%81%8C100%E5%80%8B">
-<img src="./assets/diary-covers/2026-12-08_%E5%90%8C%E3%81%98%E5%88%A4%E5%AD%90%E3%81%8C100%E5%80%8B.webp" alt="ひとつの印から、同じ形の窓が遠くまで続く町並み。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-08">12月8日<span>火</span></time>
-<h2>同じ判子が100個</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-08.html" aria-label="12月8日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-08_%E4%BB%95%E6%A7%98%E6%9B%B8%E3%81%AE%E5%B8%82" aria-label="夢を見る　仕様書の市">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-07_%E7%9D%80%E3%81%90%E3%82%8B%E3%81%BF%E3%82%92%E6%8A%B1%E3%81%88%E3%81%A6%E8%A5%BF%E3%81%B8">
-<img src="./assets/diary-covers/2026-12-07_%E7%9D%80%E3%81%90%E3%82%8B%E3%81%BF%E3%82%92%E6%8A%B1%E3%81%88%E3%81%A6%E8%A5%BF%E3%81%B8.webp" alt="シルクロードの砂丘を進む旅行鞄から、着ぐるみの大きな耳がのぞく。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-07">12月7日<span>月</span></time>
-<h2>着ぐるみを抱えて西へ</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-07.html" aria-label="12月7日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-07_%E7%A0%82%E6%BC%A0%E3%81%AE%E6%89%8B%E8%8D%B7%E7%89%A9%E9%A0%90%E3%81%8B%E3%82%8A%E6%89%80" aria-label="夢を見る　砂漠の手荷物預かり所">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-06_%E6%A8%BD%E3%81%AE%E5%B9%B4%E9%BD%A2%E7%A2%BA%E8%AA%8D">
-<img src="./assets/diary-covers/2026-12-06_%E6%A8%BD%E3%81%AE%E5%B9%B4%E9%BD%A2%E7%A2%BA%E8%AA%8D.webp" alt="バーの扉の前で入店を待つ木の樽と壁の古い時計。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-06">12月6日<span>日</span></time>
-<h2>樽の年齢確認</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-06.html" aria-label="12月6日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-06_%E6%88%90%E4%BA%BA%E5%BC%8F%E3%82%92%E5%BE%85%E3%81%A4%E6%A8%BD" aria-label="夢を見る　成人式を待つ樽">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-05_108%E4%BA%BA%E7%9B%AE%E3%81%AE%E6%8C%87%E5%AE%9A%E5%B8%AD">
-<img src="./assets/diary-covers/2026-12-05_108%E4%BA%BA%E7%9B%AE%E3%81%AE%E6%8C%87%E5%AE%9A%E5%B8%AD.webp" alt="小さな回転灯のまわりに並ぶ色とりどりの椅子。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-05">12月5日<span>土</span></time>
-<h2>108人目の指定席</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-05.html" aria-label="12月5日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-05_%E8%B5%B0%E9%A6%AC%E7%81%AF%E3%81%AE%E8%87%A8%E6%99%82%E5%B8%AD" aria-label="夢を見る　走馬灯の臨時席">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
-<article>
-<a class="card" href="./diary.html#2026-12-01_%E3%81%B2%E3%81%AA%E3%81%9F%E8%A1%8C%E3%81%8D%E8%B6%85%E7%89%B9%E6%80%A5">
-<img src="./assets/diary-covers/2026-12-01_%E3%81%B2%E3%81%AA%E3%81%9F%E8%A1%8C%E3%81%8D%E8%B6%85%E7%89%B9%E6%80%A5.webp" alt="夕方の改札に置かれた切符と、遠くの橋を走る桃色の超特急。" width="1536" height="1024" decoding="async">
-<div class="text"><time datetime="2026-12-01">12月1日<span>火</span></time>
-<h2>ひなた行き超特急</h2></div>
-</a>
-<div class="links">
-<a class="cast" href="./diary-voices-2026-12-01.html" aria-label="12月1日の33人の声を読む">33人の声<b aria-hidden="true">↗</b></a>
-<a class="dream" href="./galge-scenario.html?scenario=2026-12-01_%E6%94%B9%E6%9C%AD%E3%81%AE%E5%90%91%E3%81%93%E3%81%86%E3%81%A7%E5%BE%85%E3%81%A4%E5%A3%B0" aria-label="夢を見る　改札の向こうで待つ声">夢を見る<b aria-hidden="true">☾</b></a>
-</div>
-</article>
+  <section id="late" aria-label="12月21日〜25日">
+    <article id="day-2026-12-25" class="lead">
+      <a class="card" href="./diary.html#2026-12-25_0%E6%99%82%E3%81%AE%E3%83%9F%E3%83%8B%E3%83%88%E3%83%9E%E3%83%88">
+        <img src="./assets/diary-covers/2026-12-25_0%E6%99%82%E3%81%AE%E3%83%9F%E3%83%8B%E3%83%88%E3%83%9E%E3%83%88.webp" alt="夜更けの机の赤いミニトマト、細いグラスと水色のキーボード。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-25">12月25日（金）</time>
+          <h2>0時のミニトマト</h2>
+          <p class="sample">日付が変わったところで、出てくる挨拶が4文字。これをもう少し丁寧に言うことだってできたはずだが、長いほうはもう、机の上に全部出ている。</p>
+          <span class="read">本編を読む　→</span>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-25.html" aria-label="12月25日（金）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-25_%E6%B3%A1%E3%81%AE%E9%99%8D%E3%82%8B%E5%8D%93%E4%B8%8A&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月25日（金）の夢を見る　泡の降る卓上 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+  <div class="grid">
+    <article id="day-2026-12-24" class="story">
+      <a class="card" href="./diary.html#2026-12-24_%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AE%E6%A3%9A">
+        <img src="./assets/diary-covers/2026-12-24_%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AE%E6%A3%9A.webp" alt="暖かい照明の棚に並んだ瓶と、窓辺の小さな星。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-24">12月24日（木）</time>
+          <h2>初心者の棚</h2>
+          <p class="sample">俺が俺に文句を言うまでの所要時間、2分。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-24.html" aria-label="12月24日（木）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-24_%E8%81%96%E5%A4%9C%E3%81%AE%E6%A3%9A%E5%8D%B8%E3%81%97&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月24日（木）の夢を見る　聖夜の棚卸し A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-22" class="story">
+      <a class="card" href="./diary.html#2026-12-22_%E5%B0%8F%E3%81%95%E3%81%8F%E3%81%99%E3%82%8B%E7%B7%B4%E7%BF%92">
+        <img src="./assets/diary-covers/2026-12-22_%E5%B0%8F%E3%81%95%E3%81%8F%E3%81%99%E3%82%8B%E7%B7%B4%E7%BF%92.webp" alt="作業台で見比べる、小さな粘土のうさぎと拡大鏡。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-22">12月22日（火）</time>
+          <h2>小さくする練習</h2>
+          <p class="sample">しかし、手にのるようなやつは手にのせて見る。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-22.html" aria-label="12月22日（火）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-22_%E8%A6%AA%E6%8C%87%E3%81%AE%E7%BE%8E%E8%A1%93%E9%A4%A8&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月22日（火）の夢を見る　親指の美術館 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-21" class="story">
+      <a class="card" href="./diary.html#2026-12-21_%E5%BA%8A%E3%81%AB%E7%94%9F%E3%81%88%E3%81%9F%E6%A3%9A">
+        <img src="./assets/diary-covers/2026-12-21_%E5%BA%8A%E3%81%AB%E7%94%9F%E3%81%88%E3%81%9F%E6%A3%9A.webp" alt="床を埋めた瓶の向こうに、木の椅子とふすまが見える。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-21">12月21日（月）</time>
+          <h2>床に生えた棚</h2>
+          <p class="sample">この空き地を奥まで運んでいったら、あの子のところに着くんじゃないか。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-21.html" aria-label="12月21日（月）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-21_%E7%93%B6%E3%81%AE%E6%A3%AE%E3%81%AE%E9%80%9A%E3%82%8A%E9%81%93&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月21日（月）の夢を見る　瓶の森の通り道 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+  </div>
+  </section>
+  <section id="middle" aria-label="12月10日〜20日">
+    <div class="chapter"><h2 class="month">12月10日〜20日</h2></div>
+  <div class="grid">
+    <article id="day-2026-12-20" class="story">
+      <a class="card" href="./diary.html#2026-12-20_%E7%86%B1%E6%B5%B7%E3%81%A7%E9%99%8D%E3%82%8A%E3%81%9F%E3%82%89%E3%81%82%E3%81%8B%E3%82%93%E3%81%AE%E3%81%8B">
+        <img src="./assets/diary-covers/2026-12-20_%E7%86%B1%E6%B5%B7%E3%81%A7%E9%99%8D%E3%82%8A%E3%81%9F%E3%82%89%E3%81%82%E3%81%8B%E3%82%93%E3%81%AE%E3%81%8B.webp" alt="海岸をくねくねと南へ延びる線路と小さな青い列車。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-20">12月20日（日）</time>
+          <h2>熱海で降りたらあかんのか</h2>
+          <p class="sample">実際には指を浮かせたところも全部行かなければならない。あの浮いてる部分がめちゃくちゃ長い。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-20.html" aria-label="12月20日（日）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-20_%E4%BC%B8%E3%81%B3%E3%82%8B%E4%BC%8A%E8%B1%86%E5%8D%8A%E5%B3%B6&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月20日（日）の夢を見る　伸びる伊豆半島 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-19" class="story">
+      <a class="card" href="./diary.html#2026-12-19_%E7%AA%93%E6%9E%A0%E3%81%AE%E4%B8%AD%E3%81%AE%E6%B5%B7">
+        <img src="./assets/diary-covers/2026-12-19_%E7%AA%93%E6%9E%A0%E3%81%AE%E4%B8%AD%E3%81%AE%E6%B5%B7.webp" alt="窓辺のグラスと琥珀色の瓶、雲の切れ間に銀色の海。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-19">12月19日（土）</time>
+          <h2>窓枠の中の海</h2>
+          <p class="sample">いちばん上まで行きそうなやつが、案外いつまでも同じところにいる。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-19.html" aria-label="12月19日（土）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-19_%E6%B3%A2%E3%82%92%E6%95%B0%E3%81%88%E3%82%8B%E7%AA%93%E8%BE%BA&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月19日（土）の夢を見る　波を数える窓辺 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-18" class="story">
+      <a class="card" href="./diary.html#2026-12-18_%E9%A0%AD%E3%82%92%E8%8D%B7%E7%89%A9%E3%81%AB%E3%81%99%E3%82%8B%E4%BC%9A%E8%AD%B0">
+        <img src="./assets/diary-covers/2026-12-18_%E9%A0%AD%E3%82%92%E8%8D%B7%E7%89%A9%E3%81%AB%E3%81%99%E3%82%8B%E4%BC%9A%E8%AD%B0.webp" alt="旅鞄と机に分けて置かれた着ぐるみの面のパーツ。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-18">12月18日（金）</time>
+          <h2>頭を荷物にする会議</h2>
+          <p class="sample">旅鞄を開ける。ここに頬を置く。その隣にもう片方の頬が入りそうだ。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-18.html" aria-label="12月18日（金）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-18_%E6%97%85%E3%81%99%E3%82%8B%E9%A0%AD%E3%81%AE%E5%88%86%E5%89%B2%E7%B7%9A&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月18日（金）の夢を見る　旅する頭の分割線 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-17" class="story">
+      <a class="card" href="./diary.html#2026-12-17_%E6%9D%A5%E5%B9%B4%E3%81%AE%E9%A1%94">
+        <img src="./assets/diary-covers/2026-12-17_%E6%9D%A5%E5%B9%B4%E3%81%AE%E9%A1%94.webp" alt="3Dプリンターが積み上げている、白い面の始まり。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-17">12月17日（木）</time>
+          <h2>来年の顔</h2>
+          <p class="sample">風呂から上がると、ちょっと笑っている。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-17.html" aria-label="12月17日（木）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-17_%E5%B9%B4%E3%82%92%E8%B6%8A%E3%81%99%E8%BC%AA%E5%88%87%E3%82%8A%E3%81%AE%E6%9C%88&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月17日（木）の夢を見る　年を越す輪切りの月 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-16" class="story">
+      <a class="card" href="./diary.html#2026-12-16_%E6%AF%8D%E6%A0%A1%E3%81%8C%E7%94%9F%E3%81%88%E3%81%9F">
+        <img src="./assets/diary-covers/2026-12-16_%E6%AF%8D%E6%A0%A1%E3%81%8C%E7%94%9F%E3%81%88%E3%81%9F.webp" alt="校舎の模型が地中から芽を出し、根が町へ伸びていく。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-16">12月16日（水）</time>
+          <h2>母校が生えた</h2>
+          <p class="sample">そこに立って、こっちの窓から見えていたのは向こうの何階だっけ、とやりたい。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-16.html" aria-label="12月16日（水）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-16_%E5%9C%B0%E4%B8%8B%E8%8C%8E%E3%81%AE%E9%80%9A%E5%AD%A6%E8%B7%AF&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月16日（水）の夢を見る　地下茎の通学路 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-15" class="story">
+      <a class="card" href="./diary.html#2026-12-15_%E6%B5%AE%E4%B8%96%E3%81%AB%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88%E3%82%8B">
+        <img src="./assets/diary-covers/2026-12-15_%E6%B5%AE%E4%B8%96%E3%81%AB%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88%E3%82%8B.webp" alt="机にあるレバーを境に、星空と朝の商店街がつながる。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-15">12月15日（火）</time>
+          <h2>浮世に切り替える</h2>
+          <p class="sample">向こうではいつまでも寝ていていいから、ちょっとだけ、のところが出ない。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-15.html" aria-label="12月15日（火）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-15_%E3%81%B5%E3%81%9F%E3%81%A4%E3%81%AE%E6%9C%9D%E3%81%AE%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月15日（火）の夢を見る　ふたつの朝のスイッチ A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-13" class="story">
+      <a class="card" href="./diary.html#2026-12-13_%E3%81%B2%E3%81%AA%E3%81%9F%E3%81%AE%E5%AD%98%E5%9C%A8%E3%82%92%E7%A4%BA%E3%81%9B">
+        <img src="./assets/diary-covers/2026-12-13_%E3%81%B2%E3%81%AA%E3%81%9F%E3%81%AE%E5%AD%98%E5%9C%A8%E3%82%92%E7%A4%BA%E3%81%9B.webp" alt="体育館の黒板を転がるバスケットボールとチョークの線。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-13">12月13日（日）</time>
+          <h2>ひなたの存在を示せ</h2>
+          <p class="sample">問い。袴田ひなたは存在するのか。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-13.html" aria-label="12月13日（日）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-13_%E8%A8%BC%E6%98%8E%E3%81%AE%E8%B6%B3%E3%82%8A%E3%81%AA%E3%81%84%E4%BD%93%E8%82%B2%E9%A4%A8&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月13日（日）の夢を見る　証明の足りない体育館 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-12" class="story">
+      <a class="card" href="./diary.html#2026-12-12_%E3%81%82%E3%81%AE%E9%A0%83%E3%81%AE%E6%9B%B4%E6%96%B0%E3%83%9C%E3%82%BF%E3%83%B3">
+        <img src="./assets/diary-covers/2026-12-12_%E3%81%82%E3%81%AE%E9%A0%83%E3%81%AE%E6%9B%B4%E6%96%B0%E3%83%9C%E3%82%BF%E3%83%B3.webp" alt="昔のパソコンのそばで、方眼紙の立方体が立ち上がる。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-12">12月12日（土）</time>
+          <h2>あの頃の更新ボタン</h2>
+          <p class="sample">感動させてくれないと文句を言いながら、いつまで回しとんねん。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-12.html" aria-label="12月12日（土）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-12_%E5%8F%A4%E3%81%84%E7%AA%93%E3%81%AE%E5%A5%A5%E8%A1%8C%E3%81%8D&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月12日（土）の夢を見る　古い窓の奥行き A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-10" class="story">
+      <a class="card" href="./diary.html#2026-12-10_%E7%AB%B9%E6%A7%8D%E5%90%8C%E5%A5%BD%E4%BC%9A%E3%81%AE%E9%80%A3%E7%B5%A1%E7%B6%B2">
+        <img src="./assets/diary-covers/2026-12-10_%E7%AB%B9%E6%A7%8D%E5%90%8C%E5%A5%BD%E4%BC%9A%E3%81%AE%E9%80%A3%E7%B5%A1%E7%B6%B2.webp" alt="ガリ版印刷の道具と、窓の向こうの細いのろし。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-10">12月10日（木）</time>
+          <h2>竹槍同好会の連絡網</h2>
+          <p class="sample">伝言板なら書ける。しかし伝言板を見に来た人間は既に集合場所まで来ている。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-10.html" aria-label="12月10日（木）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-10_%E7%85%99%E3%81%AE%E5%87%BA%E5%B8%AD%E7%B0%BF&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月10日（木）の夢を見る　煙の出席簿 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+  </div>
+  </section>
+  <section id="early" aria-label="12月1日〜9日">
+    <div class="chapter"><h2 class="month">12月1日〜9日</h2></div>
+  <div class="grid">
+    <article id="day-2026-12-09" class="story">
+      <a class="card" href="./diary.html#2026-12-09_%E6%B8%8B%E3%81%BF%E3%81%AE%E9%95%B7%E3%81%84%E8%A8%80%E3%81%84%E8%A8%B3">
+        <img src="./assets/diary-covers/2026-12-09_%E6%B8%8B%E3%81%BF%E3%81%AE%E9%95%B7%E3%81%84%E8%A8%80%E3%81%84%E8%A8%B3.webp" alt="赤いワインを注ぐと、グラスの縁から小さな吹き出しがふくらむ。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-09">12月9日（水）</time>
+          <h2>渋みの長い言い訳</h2>
+          <p class="sample">こっちがもうええわと言ったあとにも、指摘は正しい、から始まる余韻がまだ続く。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-09.html" aria-label="12月9日（水）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-09_%E8%BF%94%E4%BA%8B%E3%81%AE%E8%A9%A6%E9%A3%B2%E4%BC%9A&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月9日（水）の夢を見る　返事の試飲会 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-08" class="story">
+      <a class="card" href="./diary.html#2026-12-08_%E5%90%8C%E3%81%98%E5%88%A4%E5%AD%90%E3%81%8C100%E5%80%8B">
+        <img src="./assets/diary-covers/2026-12-08_%E5%90%8C%E3%81%98%E5%88%A4%E5%AD%90%E3%81%8C100%E5%80%8B.webp" alt="ひとつの印から、同じ形の窓が遠くまで続く町並み。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-08">12月8日（火）</time>
+          <h2>同じ判子が100個</h2>
+          <p class="sample">同じ判子を100個ください、と頼んだら、判子屋が100軒来た。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-08.html" aria-label="12月8日（火）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-08_%E4%BB%95%E6%A7%98%E6%9B%B8%E3%81%AE%E5%B8%82&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月8日（火）の夢を見る　仕様書の市 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-07" class="story">
+      <a class="card" href="./diary.html#2026-12-07_%E7%9D%80%E3%81%90%E3%82%8B%E3%81%BF%E3%82%92%E6%8A%B1%E3%81%88%E3%81%A6%E8%A5%BF%E3%81%B8">
+        <img src="./assets/diary-covers/2026-12-07_%E7%9D%80%E3%81%90%E3%82%8B%E3%81%BF%E3%82%92%E6%8A%B1%E3%81%88%E3%81%A6%E8%A5%BF%E3%81%B8.webp" alt="シルクロードの砂丘を進む旅行鞄から、着ぐるみの大きな耳がのぞく。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-07">12月7日（月）</time>
+          <h2>着ぐるみを抱えて西へ</h2>
+          <p class="sample">隣の枕に巨大な顔があって、まだ外も見てないのにえらく楽しそうにしている。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-07.html" aria-label="12月7日（月）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-07_%E7%A0%82%E6%BC%A0%E3%81%AE%E6%89%8B%E8%8D%B7%E7%89%A9%E9%A0%90%E3%81%8B%E3%82%8A%E6%89%80&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月7日（月）の夢を見る　砂漠の手荷物預かり所 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-06" class="story">
+      <a class="card" href="./diary.html#2026-12-06_%E6%A8%BD%E3%81%AE%E5%B9%B4%E9%BD%A2%E7%A2%BA%E8%AA%8D">
+        <img src="./assets/diary-covers/2026-12-06_%E6%A8%BD%E3%81%AE%E5%B9%B4%E9%BD%A2%E7%A2%BA%E8%AA%8D.webp" alt="バーの扉の前で入店を待つ木の樽と壁の古い時計。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-06">12月6日（日）</time>
+          <h2>樽の年齢確認</h2>
+          <p class="sample">申し訳ありません。あと8年してからいらしてください。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-06.html" aria-label="12月6日（日）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-06_%E6%88%90%E4%BA%BA%E5%BC%8F%E3%82%92%E5%BE%85%E3%81%A4%E6%A8%BD&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月6日（日）の夢を見る　成人式を待つ樽 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-05" class="story">
+      <a class="card" href="./diary.html#2026-12-05_108%E4%BA%BA%E7%9B%AE%E3%81%AE%E6%8C%87%E5%AE%9A%E5%B8%AD">
+        <img src="./assets/diary-covers/2026-12-05_108%E4%BA%BA%E7%9B%AE%E3%81%AE%E6%8C%87%E5%AE%9A%E5%B8%AD.webp" alt="小さな回転灯のまわりに並ぶ色とりどりの椅子。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-05">12月5日（土）</time>
+          <h2>108人目の指定席</h2>
+          <p class="sample">俺の走馬灯は、誰が編集するんだ。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-05.html" aria-label="12月5日（土）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-05_%E8%B5%B0%E9%A6%AC%E7%81%AF%E3%81%AE%E8%87%A8%E6%99%82%E5%B8%AD&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月5日（土）の夢を見る　走馬灯の臨時席 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-12-01" class="story">
+      <a class="card" href="./diary.html#2026-12-01_%E3%81%B2%E3%81%AA%E3%81%9F%E8%A1%8C%E3%81%8D%E8%B6%85%E7%89%B9%E6%80%A5">
+        <img src="./assets/diary-covers/2026-12-01_%E3%81%B2%E3%81%AA%E3%81%9F%E8%A1%8C%E3%81%8D%E8%B6%85%E7%89%B9%E6%80%A5.webp" alt="夕方の改札に置かれた切符と、遠くの橋を走る桃色の超特急。" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-12-01">12月1日（火）</time>
+          <h2>ひなた行き超特急</h2>
+          <p class="sample">おにいちゃん、忘れものない？</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-12-01.html" aria-label="12月1日（火）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-12-01_%E6%94%B9%E6%9C%AD%E3%81%AE%E5%90%91%E3%81%93%E3%81%86%E3%81%A7%E5%BE%85%E3%81%A4%E5%A3%B0&amp;mode=immersive&amp;entry=standalone_start" aria-label="12月1日（火）の夢を見る　改札の向こうで待つ声 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+  </div>
+  </section>
 </main>
-<footer><a href="./diary-autumn-2026.html">← 秋の日記へ</a><a href="./index.html">ゲストハウスへ</a></footer>
+<footer>
+  <a href="#top">↑ 先頭へ</a>
+  <a href="./diary.html">12月の本編を続けて読む →</a>
+  <a href="./diary-autumn-2026.html">秋の日記へ</a>
+</footer>
 </body>
 </html>
