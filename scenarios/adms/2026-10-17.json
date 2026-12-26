@@ -13,7 +13,7 @@
       "icon": "◇",
       "scenario": "2026-10-17_王冠を置いて開幕する",
       "entry": "standalone_start",
-      "summary": "小さな木の劇場で、幕が開いている。月の絵の前に立つ人形は、動かない。ククリが椅子の紙の王冠を持つと、人形が深くお辞儀をした。"
+      "summary": "紙の王冠を持つ人にだけ人形がお辞儀する。"
     },
     {
       "id": "turn",
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-17_王冠を置いて開幕する",
       "entry": "turn",
-      "summary": "ヒナばっかり、王さま？　お人形さんも、かぶりたいのかな。"
+      "summary": "とんがり帽子を脱いだ人形が両手を上げる。"
     },
     {
       "id": "choose",
-      "title": "ここから選ぶ",
+      "title": "最初のお辞儀",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-17_王冠を置いて開幕する",
       "entry": "choose",
-      "summary": "人形に王冠を載せる、または王冠を持って挨拶する"
+      "summary": "王冠はまだ雛子の手の中にある。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-17_王冠を置いて開幕する",
       "entry": "END_A",
-      "summary": "いちばん前のお客さん"
+      "summary": "王様が指揮を始め、描かれた夜空が瞬きだす。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-17_王冠を置いて開幕する",
       "entry": "END_B",
-      "summary": "帽子の代わりにご挨拶"
+      "summary": "挨拶が終わる前に、次のお辞儀が始まる。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "人形に王冠を載せる",
+      "choiceText": "人形に王冠をかぶせる",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "王冠を持って挨拶する",
+      "choiceText": "人形と一緒にお辞儀する",
       "style": "kenkai"
     }
   ]

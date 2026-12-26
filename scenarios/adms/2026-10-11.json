@@ -13,7 +13,7 @@
       "icon": "◇",
       "scenario": "2026-10-11_紙吹雪の止まるキー",
       "entry": "standalone_start",
-      "summary": "机の上に黒い端末がある。画面の短い線が静かに点滅し、その横には紙で切った帽子や花が積まれていた。ここから先は、日記から続く創作の夢だ。"
+      "summary": "空白キーを押すと紙の花が出てきた。"
     },
     {
       "id": "turn",
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-11_紙吹雪の止まるキー",
       "entry": "turn",
-      "summary": "机の端で、紙の帽子がふわりと起き上がる。画面の短い線は、まだ同じ場所で点滅している。"
+      "summary": "画面のそばで、飾りが細い線にほどける。"
     },
     {
       "id": "choose",
-      "title": "ここから選ぶ",
+      "title": "帽子の行き先",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-11_紙吹雪の止まるキー",
       "entry": "choose",
-      "summary": "紙の帽子をかぶる、または飾りを画面へ返す"
+      "summary": "紙の帽子がアナの頭にぴったり合いそうだ。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-11_紙吹雪の止まるキー",
       "entry": "END_A",
-      "summary": "机の上のお祭り"
+      "summary": "クルミの猫耳が踊るたびに紙吹雪が舞う。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-11_紙吹雪の止まるキー",
       "entry": "END_B",
-      "summary": "小さな花の行"
+      "summary": "机と画面の端に、同じ花が1つずつ残る。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "紙の帽子をかぶる",
+      "choiceText": "アナに帽子を渡す",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "飾りを画面へ返す",
+      "choiceText": "赤い花を画面に戻す",
       "style": "kenkai"
     }
   ]

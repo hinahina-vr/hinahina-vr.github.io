@@ -511,6 +511,7 @@ ${backItems}
 ${htmlNav([
     { href: "./index.html", text: "トップページへ戻る" },
     { href: "./diary-autumn-2026.html", text: "秋の日記" },
+    { href: "./diary-october-2026.html", text: "10月の扉絵" },
     { href: "./diary-winter-2026.html", text: "12月の日記" },
     { href: "./videos.html", text: "動画紹介コーナーへ" },
     { href: "./galge-mode.html", text: "ギャルゲーモードへ" },
@@ -549,6 +550,7 @@ ${htmlFooter()}`;
     const monthPage = `${htmlHead(`日記 — ${formatMonthLabel(m)}`)}
 ${htmlNav([
       { href: "./diary.html", text: "← 最新の日記へ戻る" },
+      ...(m === "2026-10" ? [{ href: "./diary-october-2026.html", text: "10月の扉絵一覧へ" }] : []),
       ...(m === "2026-11" ? [{ href: "./diary-autumn-2026.html", text: "11月の扉絵一覧へ" }] : []),
     ])}
 

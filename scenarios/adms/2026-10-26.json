@@ -13,7 +13,7 @@
       "icon": "◇",
       "scenario": "2026-10-26_麦穂の揺れる試作室",
       "entry": "standalone_start",
-      "summary": "夕暮れの工作机の上に、小さな木の箱が置かれていた。正面の3つの窓には麦穂や星や月の絵が描かれ、横には真鍮のつまみがついている。"
+      "summary": "木の箱の真ん中の絵だけ、回るのが遅い。"
     },
     {
       "id": "turn",
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-26_麦穂の揺れる試作室",
       "entry": "turn",
-      "summary": "机の端に並んだ2つの歯車をはめ込むと、箱の中の絵が軽やかに回り始める。"
+      "summary": "歯車を2つ足すと、麦穂が3本揃う。"
     },
     {
       "id": "choose",
-      "title": "試作箱をどこに飾る",
+      "title": "麦穂が待つ光",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-26_麦穂の揺れる試作室",
       "entry": "choose",
-      "summary": "朝の光が差す窓辺へ置くか、夜の机でランプと並べるかを選ぶ。"
+      "summary": "羽根が光の差す方を向いた。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-26_麦穂の揺れる試作室",
       "entry": "END_A",
-      "summary": "朝の窓辺の黄金色"
+      "summary": "夜明けと一緒に、窓いっぱいの麦が実る。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-26_麦穂の揺れる試作室",
       "entry": "END_B",
-      "summary": "夜の机の小さな灯り"
+      "summary": "羽根の影が時計の長針と短針になる。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "朝の光が入る窓辺に飾る",
+      "choiceText": "東の窓辺に置く",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "夜の机でランプの隣に置く",
+      "choiceText": "卓上ランプを近づける",
       "style": "kenkai"
     }
   ]

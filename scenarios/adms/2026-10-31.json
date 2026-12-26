@@ -13,7 +13,7 @@
       "icon": "◇",
       "scenario": "2026-10-31_湯気の出る看板",
       "entry": "standalone_start",
-      "summary": "那覇の店先で看板から出る湯気を追う。"
+      "summary": "那覇の夜。看板の絵から湯気がこぼれる。"
     },
     {
       "id": "turn",
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-31_湯気の出る看板",
       "entry": "turn",
-      "summary": "湯気の先で絵の中の自分がねぎを刻んでいる。"
+      "summary": "板の厚みの中で、四角い俺がねぎを刻んでいる。"
     },
     {
       "id": "choose",
-      "title": "看板の裏口",
+      "title": "",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-31_湯気の出る看板",
       "entry": "choose",
-      "summary": "客になるか、厨房に手を貸すか。"
+      "summary": "厨房の俺が丼と包丁を差し出す。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-31_湯気の出る看板",
       "entry": "END_A",
-      "summary": "絵の丼をすすると絵描きも箸を取る。"
+      "summary": "看板の内と外で、替え玉を半分ずつ分ける。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-31_湯気の出る看板",
       "entry": "END_B",
-      "summary": "厨房に入ると通りの人まで描くことになる。"
+      "summary": "薬味を描くうちに客の顔まで注文される。"
     }
   ],
   "edges": [

@@ -13,7 +13,7 @@
       "icon": "◇",
       "scenario": "2026-10-18_どんぐりが地図を歩いた",
       "entry": "standalone_start",
-      "summary": "秋の分かれ道に、ベンチがある。地図の角を押さえていたどんぐりが1個、紙の上を転がり始めた。京子は落ちないよう手を出した。"
+      "summary": "地図を押さえていたどんぐりが出発した。"
     },
     {
       "id": "turn",
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-18_どんぐりが地図を歩いた",
       "entry": "turn",
-      "summary": "湖もあるよぉ。そこで待ってたら、会えるかな。"
+      "summary": "地図の湖と同じ湖が木々の間から見える。"
     },
     {
       "id": "choose",
-      "title": "ここから選ぶ",
+      "title": "木陰の欲しい旅人",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-18_どんぐりが地図を歩いた",
       "entry": "choose",
-      "summary": "湖へ続く道を歩く、または地図に続きを描く"
+      "summary": "ベンチのすぐ横に鉛筆が入りそうな空きがある。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-18_どんぐりが地図を歩いた",
       "entry": "END_A",
-      "summary": "湖のそばで待ち合わせ"
+      "summary": "水辺で待っていたら、どんぐりも紙の湖に着いた。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-18_どんぐりが地図を歩いた",
       "entry": "END_B",
-      "summary": "地図にも昼寝の場所"
+      "summary": "鉛筆で描いた木陰に、どんぐりの寝床ができる。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "湖へ続く道を歩く",
+      "choiceText": "地図を持って湖へ行く",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "地図に続きを描く",
+      "choiceText": "ベンチの横に木を描く",
       "style": "kenkai"
     }
   ]

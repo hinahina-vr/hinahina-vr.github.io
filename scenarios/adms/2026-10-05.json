@@ -13,7 +13,7 @@
       "icon": "◇",
       "scenario": "2026-10-05_水玉工場の昼休み",
       "entry": "standalone_start",
-      "summary": "配管の中を、丸い水玉がころころ転がっていた。工場なのに床は乾いていて、水玉だけが柔らかく跳ねる。"
+      "summary": "工場の配管を水玉が跳ねている。"
     },
     {
       "id": "turn",
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-05_水玉工場の昼休み",
       "entry": "turn",
-      "summary": "配管のふたが開き、水玉たちが次々に出てきた。出口には、雲の絵と花の絵がある。"
+      "summary": "水の中の時計が昼を指すと、配管のふたが開く。"
     },
     {
       "id": "choose",
-      "title": "ここから選ぶ",
+      "title": "ベルのあとの行列",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-05_水玉工場の昼休み",
       "entry": "choose",
-      "summary": "雲の出口へついていく、または花の出口へついていく"
+      "summary": "小さな水玉が雲と花の絵の前で揺れている。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-05_水玉工場の昼休み",
       "entry": "END_A",
-      "summary": "昼寝する雲"
+      "summary": "昼寝をした2人の頭の下で、雲まで寝入る。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-05_水玉工場の昼休み",
       "entry": "END_B",
-      "summary": "花が持っていた時計"
+      "summary": "鉢に咲いた花がそれぞれの時刻を教えてくれる。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "雲の出口へついていく",
+      "choiceText": "雲の絵の出口へ進む",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "花の出口へついていく",
+      "choiceText": "乾いた鉢へ案内する",
       "style": "kenkai"
     }
   ]

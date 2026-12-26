@@ -2217,3 +2217,11 @@ html:has(.entry-list, .voice-bundle-card) {
   color: var(--watch-link-color);
   text-underline-offset: .2em;
 }
+
+@media (max-width: 540px) {
+  body.diary-despair .retro-header h1 {
+    text-wrap: balance;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+}

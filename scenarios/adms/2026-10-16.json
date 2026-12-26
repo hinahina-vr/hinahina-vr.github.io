@@ -13,7 +13,7 @@
       "icon": "◇",
       "scenario": "2026-10-16_空っぽの瓶に雨が鳴る",
       "entry": "standalone_start",
-      "summary": "窓辺には、花や葉を詰めた瓶が並んでいた。その端に空っぽの瓶がある。マルチが近づくと、蓋の下から雨の音が聞こえた。"
+      "summary": "窓辺の空き瓶から雨の音がしている。"
     },
     {
       "id": "turn",
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-16_空っぽの瓶に雨が鳴る",
       "entry": "turn",
-      "summary": "少し傾けたら、どうなるでしょうか。"
+      "summary": "瓶を傾けると雨音だけが机へ転がる。"
     },
     {
       "id": "choose",
-      "title": "ここから選ぶ",
+      "title": "晴れた日の雨宿り",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-16_空っぽの瓶に雨が鳴る",
       "entry": "choose",
-      "summary": "蓋を開けてみる、または指で机を叩いてみる"
+      "summary": "瓶を立てると音が手元に戻ってくる。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-16_空っぽの瓶に雨が鳴る",
       "entry": "END_A",
-      "summary": "庭へ帰った雨"
+      "summary": "晴れた庭でも、その木の下だけ雨が降っている。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-16_空っぽの瓶に雨が鳴る",
       "entry": "END_B",
-      "summary": "晴れた窓辺の合奏"
+      "summary": "2人に合わせて、瓶の中の雨が休符を覚える。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "蓋を開けてみる",
+      "choiceText": "蓋を開ける",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "指で机を叩いてみる",
+      "choiceText": "指で机を叩く",
       "style": "kenkai"
     }
   ]

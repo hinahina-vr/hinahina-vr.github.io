@@ -13,7 +13,7 @@
       "icon": "◇",
       "scenario": "2026-10-02_カップの駅",
       "entry": "standalone_start",
-      "summary": "夢の喫茶店で、ひなひながコーヒーをかき混ぜていた。スプーンがカップの縁に当たるたび、遠い駅の音がした。"
+      "summary": "コーヒーを混ぜるたびに改札の音がする。"
     },
     {
       "id": "turn",
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-02_カップの駅",
       "entry": "turn",
-      "summary": "こっちの駅、まだ降りたことない。"
+      "summary": "ミルクの線路を走っていた列車がテーブルに降りる。"
     },
     {
       "id": "choose",
-      "title": "ここから選ぶ",
+      "title": "スプーンの上の列車",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-02_カップの駅",
       "entry": "choose",
-      "summary": "小さな列車に乗る、またはカップへ列車を返す"
+      "summary": "テーブルを進む列車をスプーンが追いかける。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-02_カップの駅",
       "entry": "END_A",
-      "summary": "砂糖の切符"
+      "summary": "指に残った砂糖で、白紙のページまで乗せてもらう。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-02_カップの駅",
       "entry": "END_B",
-      "summary": "飲み終わった駅"
+      "summary": "ノートに写したコーヒーの輪から改札の音がする。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "小さな列車に乗る",
+      "choiceText": "列車の扉に触れる",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "カップへ列車を返す",
+      "choiceText": "スプーンで列車を戻す",
       "style": "kenkai"
     }
   ]

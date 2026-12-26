@@ -13,11 +13,11 @@
       "icon": "◇",
       "scenario": "2026-10-01_湯気の受取所",
       "entry": "standalone_start",
-      "summary": "夢の公園に、小さな荷物の受取所があった。頭の上から羽音がして、紙箱を下げた機械が降りてきた。マルチが両手を伸ばすと、箱は手のひらに収まった。"
+      "summary": "マルチが受け取った食事の箱には湯気しかない。"
     },
     {
       "id": "turn",
-      "title": "箱の軽い荷物",
+      "title": "ふたの裏の白い雲",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 1,
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-01_湯気の受取所",
       "entry": "turn",
-      "summary": "はわわ。お食事が、先に歩いていってしまいました。"
+      "summary": "箱の底に、鶏の足跡が残っている。"
     },
     {
       "id": "choose",
-      "title": "ここから選ぶ",
+      "title": "箱から続く足跡",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-01_湯気の受取所",
       "entry": "choose",
-      "summary": "足跡をたどる、または雲を空へ放す"
+      "summary": "雲がふたを押すそばで、足跡は公園の奥へ続く。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-01_湯気の受取所",
       "entry": "END_A",
-      "summary": "ベンチの先客"
+      "summary": "靴を脱いだチキンの隣で、ハトも一緒に食卓を囲む。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-01_湯気の受取所",
       "entry": "END_B",
-      "summary": "湯気の横断歩道"
+      "summary": "湯気の引いた白線を、次の配達機が渡っていく。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "足跡をたどる",
+      "choiceText": "鶏の足跡を追う",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "雲を空へ放す",
+      "choiceText": "ふたを開けて雲を放す",
       "style": "kenkai"
     }
   ]

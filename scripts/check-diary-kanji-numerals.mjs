@@ -115,6 +115,8 @@ export function collectKanjiNumericFindings(text) {
     while ((match = KANJI_NUMERIC_VALUE_RE.exec(line)) !== null) {
       const value = match[0];
       if (ALLOWED_IDIOMS.has(value)) continue;
+      if (value === "五十六" && match.index >= 2 && line.startsWith("山本五十六", match.index - 2)) continue;
+      if (value === "八百" && line.startsWith("八百屋", match.index)) continue;
       if (value === "二日" && line.startsWith("二日酔い", match.index)) continue;
       // Character names are not amounts; compound numbers still match in full.
       if (value === "千" && ["千佳", "千夜"].some((name) => line.startsWith(name, match.index))) continue;

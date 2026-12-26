@@ -13,11 +13,11 @@
       "icon": "◇",
       "scenario": "2026-10-22_まだ朝の来ない放送室",
       "entry": "standalone_start",
-      "summary": "屋根裏の窓の外は、夕焼けのまま止まっていた。机の上に緑色の無線機がある。クドがマイクを持ち上げると、ことみは隣の丸椅子へ座った。"
+      "summary": "夕焼けが終わらない屋根裏でマイクを握る。"
     },
     {
       "id": "turn",
-      "title": "誰へあいさつを送る",
+      "title": "無線機の寝息",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 1,
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-22_まだ朝の来ない放送室",
       "entry": "turn",
-      "summary": "夕焼けで止まった屋根裏から、まだ来ていない朝へ挨拶を送る。"
+      "summary": "最初の挨拶にスピーカーが寝息を返す。"
     },
     {
       "id": "choose",
-      "title": "ここから選ぶ",
+      "title": "朝を起こすには",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-22_まだ朝の来ない放送室",
       "entry": "choose",
-      "summary": "名前を言って朝を呼ぶ、または言葉のない歌を送る。"
+      "summary": "まだ眠そうな朝を2人で起こそう。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-22_まだ朝の来ない放送室",
       "entry": "END_A",
-      "summary": "名前のある朝"
+      "summary": "朝は約束どおり、ことみちゃんと呼んでくれた。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-22_まだ朝の来ない放送室",
       "entry": "END_B",
-      "summary": "鳥が歌う朝"
+      "summary": "2人が決められなかった最後の音を鳥が歌う。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "名前を言って、朝を呼ぶ",
+      "choiceText": "2人の名前を伝える",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "言葉のない小さな歌を送る",
+      "choiceText": "鼻歌を送る",
       "style": "kenkai"
     }
   ]

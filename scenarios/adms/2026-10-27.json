@@ -13,7 +13,7 @@
       "icon": "◇",
       "scenario": "2026-10-27_看板を掛け替える廊下",
       "entry": "standalone_start",
-      "summary": "秋の光が差す静かな木の回廊に、重々しい金色の枠がついた案内札が掛かっていた。ことみとシャロはその前で足を止める。"
+      "summary": "大きな金の枠が読書室の名前を隠している。"
     },
     {
       "id": "turn",
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-27_看板を掛け替える廊下",
       "entry": "turn",
-      "summary": "重い飾り枠を外して木札を裏返すと、なめらかな白木の面が現れる。"
+      "summary": "枠を外した札の裏に、指でたどれる筋がある。"
     },
     {
       "id": "choose",
-      "title": "廊下の案内をどう整える",
+      "title": "読書室の目印",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-27_看板を掛け替える廊下",
       "entry": "choose",
-      "summary": "裏返した木札をそのまま掛けるか、木札を外して窓を大きく開けるかを選ぶ。"
+      "summary": "扉の前で、誰かが道に迷っている。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-27_看板を掛け替える廊下",
       "entry": "END_A",
-      "summary": "素朴な木目の案内板"
+      "summary": "木目をたどった指が読書室の扉をノックする。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-27_看板を掛け替える廊下",
       "entry": "END_B",
-      "summary": "風の通る窓辺のベンチ"
+      "summary": "読書室から本の方がベンチへやってくる。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "裏返した白木の札をそのまま掛ける",
+      "choiceText": "木目を表にして掛ける",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "札を外して窓を大きく開け放つ",
+      "choiceText": "札を置いて窓を開ける",
       "style": "kenkai"
     }
   ]

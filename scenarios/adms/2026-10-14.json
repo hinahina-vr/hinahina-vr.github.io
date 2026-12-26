@@ -13,7 +13,7 @@
       "icon": "◇",
       "scenario": "2026-10-14_切符に小さな丸を押す",
       "entry": "standalone_start",
-      "summary": "遊園地の停留所で、赤い電車が待っている。窓口の台には白い切符とスタンプ。でじこは切符を1枚つまみ、窓の向こうを見た。"
+      "summary": "駅の窓口で白い切符に丸い印を押す。"
     },
     {
       "id": "turn",
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-14_切符に小さな丸を押す",
       "entry": "turn",
-      "summary": "お待ちになって。丸をひと回りして、こちらへ帰ってきましたわ。"
+      "summary": "切符の中にも赤い電車が走っている。"
     },
     {
       "id": "choose",
-      "title": "ここから選ぶ",
+      "title": "ベルが鳴る間に",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-14_切符に小さな丸を押す",
       "entry": "choose",
-      "summary": "切符を入れて乗る、または切符を窓へかざす"
+      "summary": "本物の電車からベルが聞こえた。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-14_切符に小さな丸を押す",
       "entry": "END_A",
-      "summary": "窓の続きへ出発"
+      "summary": "窓の向こうで小さな自分が次の切符を買っている。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-14_切符に小さな丸を押す",
       "entry": "END_B",
-      "summary": "丸い窓のおみやげ"
+      "summary": "丸い印を遠ざけると、景色を丸ごと持って帰れた。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "切符を入れて乗る",
+      "choiceText": "切符を箱に入れる",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "切符を窓へかざす",
+      "choiceText": "切符を窓にかざす",
       "style": "kenkai"
     }
   ]

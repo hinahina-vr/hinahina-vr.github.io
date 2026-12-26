@@ -13,11 +13,11 @@
       "icon": "◇",
       "scenario": "2026-10-21_橋の向こうで鈴が鳴る",
       "entry": "standalone_start",
-      "summary": "小さな島へ向かう橋のたもとに、フェイリスとマルチが立っていた。島の倉庫には明かりがついている。風はないのに、入口の鈴が鳴った。"
+      "summary": "風のない夜、島の倉庫の鈴が鳴る。"
     },
     {
       "id": "turn",
-      "title": "音を返してみる",
+      "title": "手を振ると鳴る鈴",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 1,
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-21_橋の向こうで鈴が鳴る",
       "entry": "turn",
-      "summary": "島の入口に人影はない。けれど、鈴はマルチの手に応えるように鳴った。"
+      "summary": "マルチが手を振るたびに鈴が返事をする。"
     },
     {
       "id": "choose",
-      "title": "ここから選ぶ",
+      "title": "向こうまで届く音",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-21_橋の向こうで鈴が鳴る",
       "entry": "choose",
-      "summary": "橋を渡って鈴を鳴らす、または岸から手をたたいて返す"
+      "summary": "人影のない島からもう1度招待が届く。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-21_橋の向こうで鈴が鳴る",
       "entry": "END_A",
-      "summary": "島でお茶を"
+      "summary": "湯気の立つカップが2つ、もう1人のお客は戸口の鈴。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-21_橋の向こうで鈴が鳴る",
       "entry": "END_B",
-      "summary": "向こう岸と遊ぶ"
+      "summary": "鈴は手拍子もマルチの笑い声もそっくりまねる。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "橋を渡って、鈴を鳴らす",
+      "choiceText": "橋を渡って鈴を引く",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "岸から手をたたいて返す",
+      "choiceText": "岸で手をたたく",
       "style": "kenkai"
     }
   ]

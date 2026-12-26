@@ -13,11 +13,11 @@
       "icon": "◇",
       "scenario": "2026-10-28_値札のない模型の街",
       "entry": "standalone_start",
-      "summary": "夕暮れの光が差す静かな部屋の机の上に、小さな白木の家の模型が置かれていた。レムとつむぎはその横に落ちている白い紙札に気づく。"
+      "summary": "白木の家の値札には値段がない。"
     },
     {
       "id": "turn",
-      "title": "剥がした紙札のあと",
+      "title": "紙札の裏の番地",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 1,
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-28_値札のない模型の街",
       "entry": "turn",
-      "summary": "模型から外れた白紙の札を脇へ片付けると、塗装のない素朴な木の壁と屋根が夕日を受けて温かく浮かび上がる。"
+      "summary": "札を裏返すと、小さな字で住所が書いてある。"
     },
     {
       "id": "choose",
-      "title": "小さな家に何を添える",
+      "title": "最初の住人",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-28_値札のない模型の街",
       "entry": "choose",
-      "summary": "小さな家の内側に暖かい豆電球を灯すか、窓を開けて夕方の風を通すかを選ぶ。"
+      "summary": "家の玄関で誰かが鍵を探している。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-28_値札のない模型の街",
       "entry": "END_A",
-      "summary": "窓に灯るオレンジ色の明かり"
+      "summary": "最初の窓に明かりが入ると、通りの家が次々に灯る。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-28_値札のない模型の街",
       "entry": "END_B",
-      "summary": "木目の屋根を撫でる夜風"
+      "summary": "屋根を渡る風が、知らない街から手紙を運んでくる。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "小さな家のなかに温かい灯りを入れる",
+      "choiceText": "玄関に豆電球を灯す",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "窓を少し開けて木目の屋根に夜風を通す",
+      "choiceText": "窓を開けて風を通す",
       "style": "kenkai"
     }
   ]

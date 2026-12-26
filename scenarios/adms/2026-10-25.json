@@ -13,7 +13,7 @@
       "icon": "◇",
       "scenario": "2026-10-25_提灯が道を選ぶ夜",
       "entry": "standalone_start",
-      "summary": "青い夕空の下に、レモネードの屋台があった。カウンターのジョッキに小さな泡が昇っている。みぃは丸椅子の隣で、軒下の赤い提灯を見上げていた。"
+      "summary": "屋台の提灯がえここの白い手袋に下りてくる。"
     },
     {
       "id": "turn",
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-25_提灯が道を選ぶ夜",
       "entry": "turn",
-      "summary": "提灯を手に持つと、道の石を丸く照らす。"
+      "summary": "みぃの歩く先を提灯が丸く照らす。"
     },
     {
       "id": "choose",
-      "title": "提灯をどこへ連れていく",
+      "title": "明かりのお散歩",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-25_提灯が道を選ぶ夜",
       "entry": "choose",
-      "summary": "木へ吊るすか、橋まで持って歩くかを選ぶ。"
+      "summary": "枝を指しても橋を指しても、ひもがそちらへ伸びる。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-25_提灯が道を選ぶ夜",
       "entry": "END_A",
-      "summary": "枝の下の小さな広場"
+      "summary": "影踏みをする2人を見て、おかめもとうとう輪に入る。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-25_提灯が道を選ぶ夜",
       "entry": "END_B",
-      "summary": "お散歩を終えた提灯"
+      "summary": "橋で水面の仲間と出会った提灯が、また屋台の軒下に収まる。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "木の枝に吊るして通りを照らす",
+      "choiceText": "低い枝に掛ける",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "手に持って橋まで散歩する",
+      "choiceText": "橋まで連れていく",
       "style": "kenkai"
     }
   ]

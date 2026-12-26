@@ -13,11 +13,11 @@
       "icon": "◇",
       "scenario": "2026-10-10_話を待っている応接室",
       "entry": "standalone_start",
-      "summary": "夢の中で、マルチとシャロは小さな応接室へ入った。机の上には、閉じた紙のフォルダーが1つあった。"
+      "summary": "約束の時間が分からず、応接室で立ったまま待つ。"
     },
     {
       "id": "turn",
-      "title": "まだ閉じている資料",
+      "title": "窓を向く書類",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 1,
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-10_話を待っている応接室",
       "entry": "turn",
-      "summary": "中のお話が、外へ出たいのかもしれません。"
+      "summary": "閉じたフォルダーが翼のように動く。"
     },
     {
       "id": "choose",
-      "title": "ここから選ぶ",
+      "title": "面会の合図",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-10_話を待っている応接室",
       "entry": "choose",
-      "summary": "窓を開けてみる、または椅子へ座って待つ"
+      "summary": "窓のそばで空いた椅子が鳴る。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-10_話を待っている応接室",
       "entry": "END_A",
-      "summary": "空に続く資料の束"
+      "summary": "鳥になって飛び出した書類が、最初の話題をくわえて戻る。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-10_話を待っている応接室",
       "entry": "END_B",
-      "summary": "椅子が覚えていた声"
+      "summary": "前の客の笑い声に、今日の客の声が加わる。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "窓を開けてみる",
+      "choiceText": "窓を開ける",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "椅子へ座って待つ",
+      "choiceText": "向かい合って座る",
       "style": "kenkai"
     }
   ]

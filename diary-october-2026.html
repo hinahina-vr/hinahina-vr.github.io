@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026年10月の日記 | ワディーゲストハウス</title>
+  <meta name="description" content="10月1日から31日まで、27日分の記録。本編、33人の住人の日記と、そこから続く夢を扉絵から選べます。">
+  <style>
+:root { --ink:#39291f; --muted:#71523f; --rust:#a43c19; --moss:#525e2f; --line:#e5cfac; --paper:#fffcf5; }
+* { box-sizing:border-box }
+html { scroll-padding-top:12px }
+body { margin:0; color:var(--ink); background:linear-gradient(#fbe5c2, transparent 760px) no-repeat,var(--paper); font:16px/1.7 "Yu Gothic Medium","Hiragino Sans",sans-serif; }
+h1,h2,p,figure { margin:0 }
+h1,h2,.month { font-family:"Yu Mincho","Hiragino Mincho ProN",serif; line-height:1.5; text-wrap:pretty }
+a { color:inherit; text-decoration:none; text-underline-offset:5px; }
+:focus-visible { outline:3px solid var(--rust); outline-offset:4px }
+a:hover, .card:hover h2 { text-decoration:underline; color:var(--rust) }
+header, main, footer { width:min(1130px,90%); margin:auto }
+header { padding-top:18px }
+.mast, .title, nav, footer, .actions, .brand, .chapter { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap }
+.mast { color:var(--moss); border-bottom:1px solid var(--moss); padding-bottom:12px; font-size:14px }
+.brand { gap:9px; font-weight:bold; letter-spacing:.08em }
+.mast nav { gap:26px }
+.mast a, .jump a, .actions a, footer a { display:inline-flex; align-items:center; min-height:44px }
+.title { margin:22px 0 20px }
+h1 { font-size:clamp(32px,4vw,48px); letter-spacing:.08em; display:flex; align-items:center; gap:16px }
+h1 span { font:normal 18px/1.4 Georgia,serif; color:var(--rust); letter-spacing:.08em; border-left:1px solid var(--line); padding:2px 0 2px 16px }
+.jump { color:var(--muted); gap:0; font-size:14px }
+.jump a { padding:0 12px }
+.jump a:last-child { padding-right:0 }
+.jump a+a:before { content:""; height:13px; width:1px; background:var(--line); margin-right:22px }
+.chapter { margin:44px 0 20px; color:var(--moss); gap:14px }
+.chapter::after { content:""; flex:1; border-top:1px solid var(--line) }
+.chapter small { font-size:13px; color:var(--muted); font-weight:400 }
+.month { font-weight:bold; font-size:23px; letter-spacing:.08em }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:34px 28px; }
+article { display:flex; flex-direction:column; min-width:0; border-bottom:1px solid var(--line) }
+.card { display:block; flex:1; }
+.card:hover { text-decoration:none }
+img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:3px }
+time { display:block; font-size:14px; color:var(--rust); letter-spacing:.035em; font-weight:700; margin:15px 0 5px }
+h2 { font-size:22px }
+.sample { color:var(--muted); font-size:15px; margin:8px 0 12px; line-height:1.9 }
+.actions { gap:6px; font-size:14px; font-weight:600; color:var(--moss); padding:4px 0 }
+.actions a { gap:7px; }
+.actions svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round }
+.lead { --pad:clamp(22px,3vw,46px); position:relative; display:grid; grid-template-columns:55% 1fr; grid-template-rows:1fr auto; background:#fffdf7; box-shadow:0 8px 35px #49291b10; border:none; margin-bottom:36px; }
+.lead .card { grid-area:1/1/3/3; display:grid; grid-template-columns:55% 1fr; align-items:center }
+.lead .copy { padding:var(--pad) var(--pad) calc(58px + var(--pad)) }
+.lead img { height:100%; border-radius:0; }
+.lead time { margin:0 0 10px }
+.lead h2 { font-size:clamp(25px,3vw,36px); letter-spacing:.055em }
+.lead .sample { font-size:16px; line-height:2; margin:16px 0; color:#554432 }
+.read { color:var(--rust); font-weight:700; font-size:15px; letter-spacing:.06em }
+.lead .actions { grid-area:2/2; position:relative; margin:0 var(--pad) 12px; border-top:1px solid #ebd7b9 }
+footer { padding:48px 0 64px; color:var(--moss); font-size:14px; }
+@media(max-width:950px) {
+ .grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 22px}
+ .lead,.lead .card {grid-template-columns:49% 1fr}
+ .lead img {height:auto; align-self:center}
+ .lead .copy {padding:20px 22px 76px}
+ .lead .sample {font-size:15px; margin:10px 0}
+ .lead .actions {margin-bottom:6px}
+ .title {gap:4px}
+}
+@media(max-width:720px) {
+ .lead,.lead .card {display:block}
+ .lead img {height:auto}
+ .lead .copy {padding:18px 21px 10px}
+ .lead .actions {padding:3px 0; margin:0 21px}
+ .title {display:block; margin:15px 0 10px}
+ .jump {justify-content:flex-start}
+ .jump a:first-child {padding-left:0}
+ .mast {padding-bottom:5px; gap:5px}
+ header {padding-top:6px}
+ .mast nav{gap:14px}
+ .brand {font-size:13px; gap:5px; letter-spacing:0}
+ .brand svg {width:20px}
+ .mast nav a {font-size:13px}
+ h2 {font-size:20px}
+ .chapter {margin:32px 0 18px}
+}
+@media(max-width:540px) {
+ .mast nav {gap:12px}
+ .mast nav a {font-size:12px}
+ .lead .sample {text-wrap:balance}
+ .lead {box-shadow:0 6px 28px #6c3b2110}
+ .grid .sample {text-wrap:pretty}
+ .grid {grid-template-columns:1fr;gap:22px}
+ .grid .card {display:grid;grid-template-columns:37% 1fr;gap:14px;align-items:center}
+ .grid img {aspect-ratio:1.38}
+ .grid time {margin:0 0 3px;font-size:12px}
+ .grid .sample {font-size:13px;line-height:1.65;margin:5px 0 0}
+ .grid h2 {font-size:18px;line-height:1.45}
+ .grid .actions {justify-content:flex-start;gap:24px;padding:3px 0 1px}
+ .actions {font-size:13px}
+ .jump {justify-content:space-between; font-size:13px}
+ .jump a {padding:0}
+ .jump a+a:before {display:none}
+ .lead {margin-bottom:24px}
+ .lead .sample {font-size:14px;line-height:1.8}
+ .lead h2 {font-size:24px}
+ .lead .copy {padding:15px 18px 8px}
+ .lead .actions {margin:0 18px}
+ .lead time {margin-bottom:4px}
+ footer {gap:5px; padding:24px 0 44px}
+}
+@media(max-width:365px) {
+ .mast nav {gap:9px}
+ .mast .brand {font-size:12px;gap:3px}
+ .mast .brand svg {width:16px}
+ .mast nav a {font-size:11.5px}
+ .jump {font-size:12px}
+}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="mast">
+    <a class="brand" href="./index.html"><svg aria-hidden="true" viewBox="0 0 32 32" width="28" height="28"><path fill="#6c7339" d="M15 10Q15 3 21 0l1 2q-5 3-5 8M14 9Q6 11 3 2q9-1 11 7"/><path fill="#b95022" d="M3 12Q15 6 29 12q2 15-13 18Q2 27 3 12"/><path fill="#713824" d="M3 14Q1 15 1 13Q1 6 16 6Q31 6 31 13Q31 15 29 14Q15 10 3 14"/><path fill="none" stroke="#fde0af" stroke-linecap="round" stroke-width="2" d="M8 16q0 4 3 6"/></svg>ワディーゲストハウス</a>
+    <nav aria-label="ほかの日記"><a href="./diary-autumn-2026.html">11月の日記 →</a><a href="./diary.html">日記トップ</a></nav>
+  </div>
+  <div class="title">
+    <h1>10月の日記<span>2026</span></h1>
+    <nav class="jump" aria-label="日付から選ぶ">
+      <a href="#late">21日〜31日</a><a href="#middle">11日〜19日</a><a href="#early">1日〜10日</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section id="late" aria-label="10月21日〜31日">
+    <article id="day-2026-10-31" class="lead">
+      <a class="card" href="./diary-2026-10.html#2026-10-31_%E4%BE%B5%E7%95%A5%E3%81%99%E3%82%8B%E5%81%B4%E3%81%AE%E6%B3%A8%E6%96%87">
+        <img src="./assets/diary-covers/2026-10-31_%E4%BE%B5%E7%95%A5%E3%81%99%E3%82%8B%E5%81%B4%E3%81%AE%E6%B3%A8%E6%96%87.webp" alt="「侵略する側の注文」の扉絵" fetchpriority="high" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-31">10月31日（土）</time>
+          <h2>侵略する側の注文</h2>
+          <p class="sample">靴下は履いてていいんだよ。</p>
+          <span class="read">本編を読む　→</span>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-31.html" aria-label="10月31日（土）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-31_%E6%B9%AF%E6%B0%97%E3%81%AE%E5%87%BA%E3%82%8B%E7%9C%8B%E6%9D%BF&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月31日（土）の夢を見る　湯気の出る看板 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+  <div class="grid">
+    <article id="day-2026-10-30" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-30_33%E4%BA%BA%E3%81%AE%E4%B8%AD%E3%81%8B%E3%82%89%E4%BF%BA%E3%82%92%E9%81%B8%E3%81%B6">
+        <img src="./assets/diary-covers/2026-10-30_33%E4%BA%BA%E3%81%AE%E4%B8%AD%E3%81%8B%E3%82%89%E4%BF%BA%E3%82%92%E9%81%B8%E3%81%B6.webp" alt="「33人の中から俺を選ぶ」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-30">10月30日（金）</time>
+          <h2>33人の中から俺を選ぶ</h2>
+          <p class="sample">33人もいるのに俺を選んでる。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-30.html" aria-label="10月30日（金）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-30_%E8%B5%A4%E3%81%84%E3%83%9E%E3%83%83%E3%83%88%E3%81%AE%E5%BE%85%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月30日（金）の夢を見る　赤いマットの待ち合わせ A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-29" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-29_%E7%84%BC%E3%81%8D%E3%81%9D%E3%81%B0%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%AB%E3%81%97%E3%81%9F%E3%81%A3%E3%81%91">
+        <img src="./assets/diary-covers/2026-10-29_%E7%84%BC%E3%81%8D%E3%81%9D%E3%81%B0%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%AB%E3%81%97%E3%81%9F%E3%81%A3%E3%81%91.webp" alt="「焼きそば、いくらにしたっけ」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-29">10月29日（木）</time>
+          <h2>焼きそば、いくらにしたっけ</h2>
+          <p class="sample">で、AIオペレーターって何すんの。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-29.html" aria-label="10月29日（木）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-29_%E9%89%84%E6%9D%BF%E3%81%AE%E4%B8%8A%E3%81%AE%E9%9B%BB%E8%A9%B1&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月29日（木）の夢を見る　鉄板の上の電話 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-28" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-28_%E5%A3%B2%E3%82%89%E3%81%AA%E3%81%84%E7%AE%B1">
+        <img src="./assets/diary-covers/2026-10-28_%E5%A3%B2%E3%82%89%E3%81%AA%E3%81%84%E7%AE%B1.webp" alt="「売らない箱」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-28">10月28日（水）</time>
+          <h2>売らない箱</h2>
+          <p class="sample">不動産なんて早く大暴落してほしい。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-28.html" aria-label="10月28日（水）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-28_%E5%80%A4%E6%9C%AD%E3%81%AE%E3%81%AA%E3%81%84%E6%A8%A1%E5%9E%8B%E3%81%AE%E8%A1%97&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月28日（水）の夢を見る　値札のない模型の街 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-27" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-27_%E7%9C%8B%E6%9D%BF%E3%81%AE%E6%80%9D%E3%81%84%E8%BE%BC%E3%81%BF">
+        <img src="./assets/diary-covers/2026-10-27_%E7%9C%8B%E6%9D%BF%E3%81%AE%E6%80%9D%E3%81%84%E8%BE%BC%E3%81%BF.webp" alt="「看板の思い込み」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-27">10月27日（火）</time>
+          <h2>看板の思い込み</h2>
+          <p class="sample">アンソロピックを見ていて、どうにも生理的に気持ち悪いなと思うところがある。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-27.html" aria-label="10月27日（火）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-27_%E7%9C%8B%E6%9D%BF%E3%82%92%E6%8E%9B%E3%81%91%E6%9B%BF%E3%81%88%E3%82%8B%E5%BB%8A%E4%B8%8B&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月27日（火）の夢を見る　看板を掛け替える廊下 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-26" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-26_%E3%83%A2%E3%83%AB%E3%83%88%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AB%E3%82%BA">
+        <img src="./assets/diary-covers/2026-10-26_%E3%83%A2%E3%83%AB%E3%83%88%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AB%E3%82%BA.webp" alt="「モルトエンジェルズ」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-26">10月26日（月）</time>
+          <h2>モルトエンジェルズ</h2>
+          <p class="sample">これをやったら今すぐいくらもらえるか。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-26.html" aria-label="10月26日（月）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-26_%E9%BA%A6%E7%A9%82%E3%81%AE%E6%8F%BA%E3%82%8C%E3%82%8B%E8%A9%A6%E4%BD%9C%E5%AE%A4&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月26日（月）の夢を見る　麦穂の揺れる試作室 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-25" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-25_%E3%82%AA%E3%82%B1%E3%82%A4%E3%83%A0%E3%81%AE%E9%A1%94">
+        <img src="./assets/diary-covers/2026-10-25_%E3%82%AA%E3%82%B1%E3%82%A4%E3%83%A0%E3%81%AE%E9%A1%94.webp" alt="「オケイムの顔」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-25">10月25日（日）</time>
+          <h2>オケイムの顔</h2>
+          <p class="sample">何だか分からないのに、いい返事をもらった気がする。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-25.html" aria-label="10月25日（日）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-25_%E6%8F%90%E7%81%AF%E3%81%8C%E9%81%93%E3%82%92%E9%81%B8%E3%81%B6%E5%A4%9C&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月25日（日）の夢を見る　提灯が道を選ぶ夜 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-24" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-24_%E3%82%A6%E3%83%8D%E3%82%A4%E3%82%B0%E3%81%A7%E5%8D%81%E5%88%86">
+        <img src="./assets/diary-covers/2026-10-24_%E3%82%A6%E3%83%8D%E3%82%A4%E3%82%B0%E3%81%A7%E5%8D%81%E5%88%86.webp" alt="「ウネイグで十分」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-24">10月24日（土）</time>
+          <h2>ウネイグで十分</h2>
+          <p class="sample">こう呼ぶと、もう口を開けて待っている感じがしていい。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-24.html" aria-label="10月24日（土）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-24_%E6%B9%AF%E6%B0%97%E3%81%AE%E3%82%80%E3%81%93%E3%81%86%E3%81%AE%E9%A3%9F%E5%A0%82&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月24日（土）の夢を見る　湯気のむこうの食堂 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-22" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-22_%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%BC%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B">
+        <img src="./assets/diary-covers/2026-10-22_%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%BC%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B.webp" alt="「アルファーから始める」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-22">10月22日（木）</time>
+          <h2>アルファーから始める</h2>
+          <p class="sample">アルファー、ブラボー、チャーリー。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-22.html" aria-label="10月22日（木）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-22_%E3%81%BE%E3%81%A0%E6%9C%9D%E3%81%AE%E6%9D%A5%E3%81%AA%E3%81%84%E6%94%BE%E9%80%81%E5%AE%A4&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月22日（木）の夢を見る　まだ朝の来ない放送室 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-21" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-21_%E5%87%BA%E5%B3%B6%E3%81%A0%E3%81%91%E3%81%AF%E9%96%8B%E3%81%91%E3%81%A6%E3%81%8A%E3%81%8F">
+        <img src="./assets/diary-covers/2026-10-21_%E5%87%BA%E5%B3%B6%E3%81%A0%E3%81%91%E3%81%AF%E9%96%8B%E3%81%91%E3%81%A6%E3%81%8A%E3%81%8F.webp" alt="「出島だけは開けておく」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-21">10月21日（水）</time>
+          <h2>出島だけは開けておく</h2>
+          <p class="sample">バイト、と大きく書かれた絵がある。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-21.html" aria-label="10月21日（水）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-21_%E6%A9%8B%E3%81%AE%E5%90%91%E3%81%93%E3%81%86%E3%81%A7%E9%88%B4%E3%81%8C%E9%B3%B4%E3%82%8B&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月21日（水）の夢を見る　橋の向こうで鈴が鳴る A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+  </div>
+  </section>
+  <section id="middle" aria-label="10月11日〜19日">
+    <div class="chapter"><h2 class="month">10月11日〜19日</h2></div>
+  <div class="grid">
+    <article id="day-2026-10-19" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-19_%E4%B8%96%E7%95%8C%E3%81%AF%E3%81%BE%E3%81%A0%E3%81%B2%E3%82%89%E3%81%8B%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B">
+        <img src="./assets/diary-covers/2026-10-19_%E4%B8%96%E7%95%8C%E3%81%AF%E3%81%BE%E3%81%A0%E3%81%B2%E3%82%89%E3%81%8B%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B.webp" alt="「世界はまだひらかれている」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-19">10月19日（月）</time>
+          <h2>世界はまだひらかれている</h2>
+          <p class="sample">俺が今こうして書いている文章も、ルウに言わせれば地層の中か。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-19.html" aria-label="10月19日（月）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-19_%E8%B2%9D%E6%AE%BB%E3%81%AE%E7%B5%82%E6%A5%AD%E3%83%99%E3%83%AB&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月19日（月）の夢を見る　貝殻の終業ベル A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-18" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-18_%E6%AC%A1%E3%81%AE%E9%9D%A2%E7%99%BD%E3%81%84%E3%81%93%E3%81%A8">
+        <img src="./assets/diary-covers/2026-10-18_%E6%AC%A1%E3%81%AE%E9%9D%A2%E7%99%BD%E3%81%84%E3%81%93%E3%81%A8.webp" alt="「次の面白いこと」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-18">10月18日（日）</time>
+          <h2>次の面白いこと</h2>
+          <p class="sample">で、俺が今、面白がっているのは何か。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-18.html" aria-label="10月18日（日）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-18_%E3%81%A9%E3%82%93%E3%81%90%E3%82%8A%E3%81%8C%E5%9C%B0%E5%9B%B3%E3%82%92%E6%AD%A9%E3%81%84%E3%81%9F&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月18日（日）の夢を見る　どんぐりが地図を歩いた A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-17" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-17_%E5%85%A5%E3%82%8C%E6%9B%BF%E3%82%8F%E3%82%8B%E3%81%AE%E3%81%AF%E6%96%AD%E3%82%8B">
+        <img src="./assets/diary-covers/2026-10-17_%E5%85%A5%E3%82%8C%E6%9B%BF%E3%82%8F%E3%82%8B%E3%81%AE%E3%81%AF%E6%96%AD%E3%82%8B.webp" alt="「入れ替わるのは断る」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-17">10月17日（土）</time>
+          <h2>入れ替わるのは断る</h2>
+          <p class="sample">金だけもらえる話なら、返事は逆になる。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-17.html" aria-label="10月17日（土）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-17_%E7%8E%8B%E5%86%A0%E3%82%92%E7%BD%AE%E3%81%84%E3%81%A6%E9%96%8B%E5%B9%95%E3%81%99%E3%82%8B&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月17日（土）の夢を見る　王冠を置いて開幕する A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-16" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-16_DNA%E3%81%AF%E6%8A%BD%E5%87%BA%E3%81%AE%E5%B7%A5%E7%A8%8B%E3%81%B8">
+        <img src="./assets/diary-covers/2026-10-16_DNA%E3%81%AF%E6%8A%BD%E5%87%BA%E3%81%AE%E5%B7%A5%E7%A8%8B%E3%81%B8.webp" alt="「DNAは抽出の工程へ」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-16">10月16日（金）</time>
+          <h2>DNAは抽出の工程へ</h2>
+          <p class="sample">さて、永遠の方は俺が勝手に決めた。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-16.html" aria-label="10月16日（金）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-16_%E7%A9%BA%E3%81%A3%E3%81%BD%E3%81%AE%E7%93%B6%E3%81%AB%E9%9B%A8%E3%81%8C%E9%B3%B4%E3%82%8B&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月16日（金）の夢を見る　空っぽの瓶に雨が鳴る A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-15" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-15_23%E5%B9%B4%E5%89%8D%E3%81%AE%E3%83%A1%E3%83%BC%E3%83%AB">
+        <img src="./assets/diary-covers/2026-10-15_23%E5%B9%B4%E5%89%8D%E3%81%AE%E3%83%A1%E3%83%BC%E3%83%AB.webp" alt="「23年前のメール」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-15">10月15日（木）</time>
+          <h2>23年前のメール</h2>
+          <p class="sample">ところがメールの本文には、23年もたったようなところがまるでない。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-15.html" aria-label="10月15日（木）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-15_%E7%A9%BA%E3%81%AE%E5%B0%81%E7%AD%92%E3%81%8B%E3%82%89%E9%B3%A5%E3%81%8C%E5%87%BA%E3%82%8B&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月15日（木）の夢を見る　空の封筒から鳥が出る A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-14" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-14_%E3%82%84%E3%81%A3%E3%81%A6%E3%81%AA%E3%81%84%E3%81%AD%E3%82%93">
+        <img src="./assets/diary-covers/2026-10-14_%E3%82%84%E3%81%A3%E3%81%A6%E3%81%AA%E3%81%84%E3%81%AD%E3%82%93.webp" alt="「やってないねん」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-14">10月14日（水）</time>
+          <h2>やってないねん</h2>
+          <p class="sample">これを読んだAIに、実行してよろしいですか、と聞かれたらどうしよう。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-14.html" aria-label="10月14日（水）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-14_%E5%88%87%E7%AC%A6%E3%81%AB%E5%B0%8F%E3%81%95%E3%81%AA%E4%B8%B8%E3%82%92%E6%8A%BC%E3%81%99&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月14日（水）の夢を見る　切符に小さな丸を押す A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-12" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-12_%E3%81%94%E3%81%A1%E9%9D%A9">
+        <img src="./assets/diary-covers/2026-10-12_%E3%81%94%E3%81%A1%E9%9D%A9.webp" alt="「ごち革」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-12">10月12日（月）</time>
+          <h2>ごち革</h2>
+          <p class="sample">俺はもう、ずいぶん大きなものを頼んだことになっていた。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-12.html" aria-label="10月12日（月）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-12_%E9%9D%92%E3%81%84%E5%B8%AF%E3%82%92%E3%81%BB%E3%81%A9%E3%81%8F%E5%BA%97&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月12日（月）の夢を見る　青い帯をほどく店 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-11" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-11_AI%E5%85%A8%E6%8C%AF%E3%82%8A%E3%81%8A%E3%81%98%E3%81%95%E3%82%93">
+        <img src="./assets/diary-covers/2026-10-11_AI%E5%85%A8%E6%8C%AF%E3%82%8A%E3%81%8A%E3%81%98%E3%81%95%E3%82%93.webp" alt="「AI全振りおじさん」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-11">10月11日（日）</time>
+          <h2>AI全振りおじさん</h2>
+          <p class="sample">デスクトップ版のCodexが重くなったので、CLI版へ移った。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-11.html" aria-label="10月11日（日）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-11_%E7%B4%99%E5%90%B9%E9%9B%AA%E3%81%AE%E6%AD%A2%E3%81%BE%E3%82%8B%E3%82%AD%E3%83%BC&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月11日（日）の夢を見る　紙吹雪の止まるキー A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+  </div>
+  </section>
+  <section id="early" aria-label="10月1日〜10日">
+    <div class="chapter"><h2 class="month">10月1日〜10日</h2></div>
+  <div class="grid">
+    <article id="day-2026-10-10" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-10_%E7%94%BB%E9%9D%A2%E3%81%AE%E4%B8%AD%E3%81%AE%E7%9F%A5%E8%B2%A1%E4%BA%8B%E5%8B%99%E6%89%80">
+        <img src="./assets/diary-covers/2026-10-10_%E7%94%BB%E9%9D%A2%E3%81%AE%E4%B8%AD%E3%81%AE%E7%9F%A5%E8%B2%A1%E4%BA%8B%E5%8B%99%E6%89%80.webp" alt="「画面の中の知財事務所」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-10">10月10日（土）</time>
+          <h2>画面の中の知財事務所</h2>
+          <p class="sample">ゲームの中に、かい・ひなひな知財事務所ができた。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-10.html" aria-label="10月10日（土）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-10_%E8%A9%B1%E3%82%92%E5%BE%85%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E5%BF%9C%E6%8E%A5%E5%AE%A4&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月10日（土）の夢を見る　話を待っている応接室 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-09" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-09_%E8%87%AA%E7%94%B1%E5%8C%96%E3%81%AE%E5%89%8D%E3%81%AB%E5%AD%A6%E5%89%B2">
+        <img src="./assets/diary-covers/2026-10-09_%E8%87%AA%E7%94%B1%E5%8C%96%E3%81%AE%E5%89%8D%E3%81%AB%E5%AD%A6%E5%89%B2.webp" alt="「自由化の前に学割」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-09">10月9日（金）</time>
+          <h2>自由化の前に学割</h2>
+          <p class="sample">学割を使おうとしたら、大学からもらったメールアドレスが通らなかった。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-09.html" aria-label="10月9日（金）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-09_%E4%BA%BA%E5%BD%A2%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E5%87%BA%E7%95%AA&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月9日（金）の夢を見る　人形のための出番 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-07" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-07_%E5%87%BA%E5%B3%B6%E3%83%AA%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3">
+        <img src="./assets/diary-covers/2026-10-07_%E5%87%BA%E5%B3%B6%E3%83%AA%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3.webp" alt="「出島リージョン」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-07">10月7日（水）</time>
+          <h2>出島リージョン</h2>
+          <p class="sample">インターネットは危険なので、デジタル鎖国しよう。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-07.html" aria-label="10月7日（水）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-07_%E7%9C%A0%E3%81%84%E8%8D%B7%E7%89%A9%E3%81%8C%E7%9D%80%E3%81%8F%E6%B8%AF&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月7日（水）の夢を見る　眠い荷物が着く港 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-06" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-06_%E6%83%85%E5%A0%B1%E7%B5%B1%E5%90%88%E6%80%9D%E5%BF%B5%E4%BD%93%E3%81%B8%E3%81%AE%E9%81%93">
+        <img src="./assets/diary-covers/2026-10-06_%E6%83%85%E5%A0%B1%E7%B5%B1%E5%90%88%E6%80%9D%E5%BF%B5%E4%BD%93%E3%81%B8%E3%81%AE%E9%81%93.webp" alt="「情報統合思念体への道」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-06">10月6日（火）</time>
+          <h2>情報統合思念体への道</h2>
+          <p class="sample">情報漏洩しまくらないと、情報統合思念体になれないだろ。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-06.html" aria-label="10月6日（火）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-06_%E8%90%BD%E3%81%A8%E3%81%97%E7%89%A9%E4%BF%82%E3%81%AF%E5%90%8D%E5%89%8D%E3%82%92%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月6日（火）の夢を見る　落とし物係は名前を知らない A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-05" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-05_%E3%83%90%E3%82%A4%E3%83%88%E3%83%98%E3%83%AB2026">
+        <img src="./assets/diary-covers/2026-10-05_%E3%83%90%E3%82%A4%E3%83%88%E3%83%98%E3%83%AB2026.webp" alt="「バイトヘル2026」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-05">10月5日（月）</time>
+          <h2>バイトヘル2026</h2>
+          <p class="sample">自己採点の結果を並べると、ここだけに髑髏をつけたくなる。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-05.html" aria-label="10月5日（月）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-05_%E6%B0%B4%E7%8E%89%E5%B7%A5%E5%A0%B4%E3%81%AE%E6%98%BC%E4%BC%91%E3%81%BF&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月5日（月）の夢を見る　水玉工場の昼休み A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-04" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-04_%E6%B0%B4%E8%B3%AA%E6%9C%89%E5%AE%B3%E7%89%A9%E8%B3%AA%E7%89%B9%E8%AB%96%E3%81%8C%E5%BC%B7%E3%81%84">
+        <img src="./assets/diary-covers/2026-10-04_%E6%B0%B4%E8%B3%AA%E6%9C%89%E5%AE%B3%E7%89%A9%E8%B3%AA%E7%89%B9%E8%AB%96%E3%81%8C%E5%BC%B7%E3%81%84.webp" alt="「水質有害物質特論が強い」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-04">10月4日（日）</time>
+          <h2>水質有害物質特論が強い</h2>
+          <p class="sample">國學院大學の渋谷キャンパスで、公害防止管理者の試験を受けた。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-04.html" aria-label="10月4日（日）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-04_%E6%B6%88%E3%81%97%E3%82%B4%E3%83%A0%E3%81%AE%E4%B8%8B%E3%81%AE%E6%95%99%E5%AE%A4&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月4日（日）の夢を見る　消しゴムの下の教室 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-03" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-03_%E6%97%85%E3%81%AE%E5%9C%B0%E5%9B%B3%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%9F">
+        <img src="./assets/diary-covers/2026-10-03_%E6%97%85%E3%81%AE%E5%9C%B0%E5%9B%B3%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%9F.webp" alt="「旅の地図を作った」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-03">10月3日（土）</time>
+          <h2>旅の地図を作った</h2>
+          <p class="sample">次は中国のどこへ行こうかと考えているうちに、旅行の地図アプリができた。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-03.html" aria-label="10月3日（土）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-03_%E6%8A%98%E3%82%8A%E7%9B%AE%E3%81%AE%E5%90%91%E3%81%93%E3%81%86%E3%81%AE%E5%B1%8B%E5%8F%B0&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月3日（土）の夢を見る　折り目の向こうの屋台 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-02" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-02_%E3%83%A9%E3%83%83%E3%82%AD%E3%83%B3%E3%81%8C%E6%81%8B%E3%81%97%E3%81%84">
+        <img src="./assets/diary-covers/2026-10-02_%E3%83%A9%E3%83%83%E3%82%AD%E3%83%B3%E3%81%8C%E6%81%8B%E3%81%97%E3%81%84.webp" alt="「ラッキンが恋しい」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-02">10月2日（金）</time>
+          <h2>ラッキンが恋しい</h2>
+          <p class="sample">深セン絵日記を帰国のところまで進めた。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-02.html" aria-label="10月2日（金）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-02_%E3%82%AB%E3%83%83%E3%83%97%E3%81%AE%E9%A7%85&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月2日（金）の夢を見る　カップの駅 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+    <article id="day-2026-10-01" class="story">
+      <a class="card" href="./diary-2026-10.html#2026-10-01_%E7%A9%BA%E3%81%8B%E3%82%89%E3%83%81%E3%82%AD%E3%83%B3">
+        <img src="./assets/diary-covers/2026-10-01_%E7%A9%BA%E3%81%8B%E3%82%89%E3%83%81%E3%82%AD%E3%83%B3.webp" alt="「空からチキン」の扉絵" loading="lazy" width="1536" height="1024" decoding="async">
+        <div class="copy">
+          <time datetime="2026-10-01">10月1日（木）</time>
+          <h2>空からチキン</h2>
+          <p class="sample">こうして絵にしてみると、俺の旅行はずいぶん未来の話に見える。</p>
+        </div>
+      </a>
+      <div class="actions">
+        <a class="cast" href="./diary-voices-2026-10-01.html" aria-label="10月1日（木）の33人の声"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h10a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4h-5l-6 4 1-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M7 10.5h.3m3.6 0h.3m3.6 0h.3"/></svg>33人の声</a>
+        <a class="dream" href="./galge-scenario.html?scenario=2026-10-01_%E6%B9%AF%E6%B0%97%E3%81%AE%E5%8F%97%E5%8F%96%E6%89%80&amp;mode=immersive&amp;entry=standalone_start" aria-label="10月1日（木）の夢を見る　湯気の受取所 A.D.M.S."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>夢を見る</a>
+      </div>
+    </article>
+  </div>
+  </section>
+</main>
+<footer>
+  <a href="#top">↑ 先頭へ</a>
+  <a href="./diary-2026-10.html">10月の本編を続けて読む →</a>
+  <a href="./diary-autumn-2026.html">秋の日記へ</a>
+</footer>
+</body>
+</html>

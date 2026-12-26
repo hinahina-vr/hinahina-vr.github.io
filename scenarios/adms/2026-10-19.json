@@ -13,7 +13,7 @@
       "icon": "◇",
       "scenario": "2026-10-19_貝殻の終業ベル",
       "entry": "standalone_start",
-      "summary": "夕暮れの教室で、机の上の貝殻が鳴った。波の音かと思うと、最後に小さなベルが続く。紬は窓の海から、机へ顔を向けた。"
+      "summary": "夕暮れの教室で貝殻が終業ベルを鳴らす。"
     },
     {
       "id": "turn",
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-19_貝殻の終業ベル",
       "entry": "turn",
-      "summary": "呼びかけてみるのはいかがでしょうか。返事を待っている可能性もあります。"
+      "summary": "貝殻のそばへ耳を寄せると音がやむ。"
     },
     {
       "id": "choose",
-      "title": "ここから選ぶ",
+      "title": "ベルを聞いたら",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-19_貝殻の終業ベル",
       "entry": "choose",
-      "summary": "貝殻を窓辺へ運ぶ、または貝殻へ返事をする"
+      "summary": "紬の両手の中で貝殻が次の音を待っている。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-19_貝殻の終業ベル",
       "entry": "END_A",
-      "summary": "窓の外へ聞かせる音"
+      "summary": "教室のベルに沖の方から返事が来た。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-19_貝殻の終業ベル",
       "entry": "END_B",
-      "summary": "貝殻へ出席の返事"
+      "summary": "出席の返事をすると、波が教室へ遊びに来る。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "貝殻を窓辺へ運ぶ",
+      "choiceText": "窓辺で貝殻を海に向ける",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "貝殻へ返事をする",
+      "choiceText": "貝殻に出席の返事をする",
       "style": "kenkai"
     }
   ]

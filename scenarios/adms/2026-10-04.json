@@ -13,11 +13,11 @@
       "icon": "◇",
       "scenario": "2026-10-04_消しゴムの下の教室",
       "entry": "standalone_start",
-      "summary": "答案用紙の上に、小さな教室があった。机は升目に沿って並び、窓の外は真っ白だった。"
+      "summary": "消しゴムの下に、まだ帰っていない席がある。"
     },
     {
       "id": "turn",
-      "title": "最後の机が消えない",
+      "title": "引き出しの校庭",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 1,
@@ -25,11 +25,11 @@
       "icon": "◇",
       "scenario": "2026-10-04_消しゴムの下の教室",
       "entry": "turn",
-      "summary": "忘れ物のある机でしょうか。中を見てみますね。"
+      "summary": "引き出しの紙に描かれた木の葉が揺れる。"
     },
     {
       "id": "choose",
-      "title": "ここから選ぶ",
+      "title": "絵の窓と本物の窓",
       "realm": "kenkai",
       "kind": "branch",
       "layer": 2,
@@ -37,7 +37,7 @@
       "icon": "◇",
       "scenario": "2026-10-04_消しゴムの下の教室",
       "entry": "choose",
-      "summary": "最後の席に座る、または窓の絵を壁へ掛ける"
+      "summary": "白い窓のそばで、空いた椅子が揺れた。"
     },
     {
       "id": "END_A",
@@ -49,7 +49,7 @@
       "icon": "●",
       "scenario": "2026-10-04_消しゴムの下の教室",
       "entry": "END_A",
-      "summary": "放課後の1席"
+      "summary": "消しゴムの下に、2人だけの放課後が残る。"
     },
     {
       "id": "END_B",
@@ -61,7 +61,7 @@
       "icon": "●",
       "scenario": "2026-10-04_消しゴムの下の教室",
       "entry": "END_B",
-      "summary": "窓から帰る教室"
+      "summary": "絵の窓から校庭が広がり、教室の時計が動き出す。"
     }
   ],
   "edges": [
@@ -80,13 +80,13 @@
     {
       "from": "choose",
       "to": "END_A",
-      "choiceText": "最後の席に座る",
+      "choiceText": "最後の席で絵を見る",
       "style": "kenkai"
     },
     {
       "from": "choose",
       "to": "END_B",
-      "choiceText": "窓の絵を壁へ掛ける",
+      "choiceText": "絵を白い窓に重ねる",
       "style": "kenkai"
     }
   ]
